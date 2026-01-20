@@ -1,0 +1,229 @@
+/* =========================================
+   SASPS DASHBOARD — CLEAN MERGED VERSION
+   Single source of truth for layout + UI
+   ========================================= */
+
+/* GENERAL */
+html, body {
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+.sasps-app {
+    min-height: 100vh !important;
+    overflow-x: hidden !important;
+}
+
+.sasps-app, .sasps-app *, .sasps-app *:before, .sasps-app *:after {
+    box-sizing: border-box !important;
+}
+
+.sasps-app body,
+.sasps-app {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #394b59;
+    background: transparent;
+}
+
+.sasps-app h1, .sasps-app h2, .sasps-app h3, .sasps-app h4 {
+    font-weight: 700;
+    color: #1b3e73;
+}
+
+.sasps-app h5, .sasps-app h6 {
+    font-weight: 600;
+    color: #445b7c;
+}
+
+/* =========================================
+   HEADER
+   ========================================= */
+.sasps-app .main-header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 1000 !important;
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    padding: 10px 20px !important;
+}
+
+/* =========================================
+   SIDEBAR
+   ========================================= */
+.sasps-app .main-sidebar {
+    position: fixed !important;
+    top: 60px !important;
+    left: 20px !important;
+    width: 230px !important;
+    height: calc(100vh - 80px) !important;
+    background: #ffffff !important;
+    border-radius: 20px !important;
+    padding-top: 20px !important;
+    overflow-y: auto !important;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08) !important;
+    border: none !important;
+}
+
+/* Sidebar items */
+.sasps-app .sidebar-menu > li > a {
+    border-radius: 12px !important;
+    margin: 6px 14px !important;
+    padding: 12px 14px !important;
+    font-weight: 600 !important;
+    color: #4a5f7c !important;
+}
+.sasps-app .sidebar-menu > li > a:hover {
+    background: #e8efff !important;
+    color: #2563eb !important;
+}
+
+/* Active item */
+.sasps-app .sidebar-menu > li.active > a {
+    background: #d7e2ff !important;
+    color: #1e40af !important;
+}
+
+/* Logout button */
+.sasps-app .sidebar-menu > li.treeview:last-child > a {
+    background-color: #dc2626 !important;
+    color: #ffffff !important;
+    border-radius: 12px !important;
+}
+.sasps-app .sidebar-menu > li.treeview:last-child > a:hover {
+    background-color: #b91c1c !important;
+}
+
+/* =========================================
+   CONTENT WRAPPER
+   ========================================= */
+.sasps-app .content-wrapper,
+.sasps-app .right-side {
+    margin-left: 260px !important;
+    margin-top: 75px !important;
+    padding: 25px !important;
+    background: #f6f8fc !important;
+    border-radius: 18px !important;
+    min-height: calc(100vh - 90px) !important;
+    overflow-y: auto !important;
+    box-sizing: border-box !important;
+}
+
+/* =========================================
+   GRID ROWS FOR CARDS
+   ========================================= */
+.analytics-row,
+.charts-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Smaller screen */
+@media (max-width: 1100px) {
+    .analytics-row,
+    .charts-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 768px) {
+    .analytics-row,
+    .charts-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   UNIFIED CARD SYSTEM — .analytic-card ONLY
+   ========================================= */
+.analytic-card {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.3s ease;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.analytic-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+/* Titles */
+.analytic-card h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #374151;
+}
+
+/* KPI Value */
+.card-value {
+    font-size: 34px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+/* Icon circle */
+.card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:26px;
+    color:white;
+    margin-bottom:10px;
+}
+
+/* Icon colors */
+.icon-blue   { background: #2563eb; }
+.icon-green  { background: #10b981; }
+.icon-red    { background: #ef4444; }
+.icon-indigo { background: #6366f1; }
+
+/* =========================================
+   CHART CARDS
+   ========================================= */
+.chart-card {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.chart-card:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================================
+   TABLE WRAPPER
+   ========================================= */
+.table-wrapper {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* =========================================
+   DATATABLE FIXES
+   ========================================= */
+.table-wrapper .dataTables_wrapper {
+    overflow-x: auto !important;
+}
+
+table.dataTable {
+    width: 100% !important;
+    table-layout: auto !important;
+}
+
