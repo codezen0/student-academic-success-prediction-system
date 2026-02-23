@@ -16,103 +16,103 @@ mod_dean_predictions_ui <- function(id) {
   ns <- NS(id)
   
   tagList(
-    h2("Dean Dashboard – Continuing Students (Model 2 Predictions)"),
+    h2("Dean Dashboard – Department Analytics"),
+    p("Overview of continuing students (Model 2) in your department: at-risk rates, program comparison, and trends. Students are tracked from 1st to 3rd year per academic year.", class = "text-muted"),
     br(),
     
     # ====================== KPI CARDS ======================
     div(class = "analytics-row",
         div(class="analytic-card",
             h4("Total Students"),
-            tags$span(class="card-value value-blue",
-                      textOutput(ns("stat_total")))
+            tags$span(class="card-value value-blue", textOutput(ns("stat_total")))
         ),
         div(class="analytic-card",
-            h4("Fail"),
-            tags$span(class="card-value value-red",
-                      textOutput(ns("stat_fail")))
+            h4("Students at Risk"),
+            tags$span(class="card-value value-red", textOutput(ns("stat_fail")))
         ),
         div(class="analytic-card",
-            h4("Pass"),
-            tags$span(class="card-value value-green",
-                      textOutput(ns("stat_pass")))
+            h4("At-Risk Rate"),
+            tags$span(class="card-value value-orange", textOutput(ns("stat_risk_rate")))
         )
     ),
     
     br(),
     
-    # ====================== BASIC CHARTS ======================
-    h3("Basic Performance Overview"),
-    div(class="charts-row",
-        
+    # ====================== PROGRAM SUMMARY TABLE ======================
+    h3("Program Risk Summary"),
+    p("Compare programs by number of students and at-risk rate. Use this to prioritize support.", class = "text-muted"),
+    DTOutput(ns("tbl_program_summary")),
+    br(),
+    
+    # ====================== KEY CHARTS ======================
+    h3("Department Overview"),
+    fluidRow(
+      column(6,
         div(class="chart-card",
-            h4("Overall Pass / Fail Distribution"),
-            plotOutput(ns("chart_overall"), height="260px")
-        ),
-        
-        div(class="chart-card",
-            h4("Program Distribution"),
-            plotOutput(ns("chart_program"), height="260px")
-        ),
-        
-        div(class="chart-card",
-            h4("Year Level Distribution"),
-            plotOutput(ns("chart_yearlevel"), height="260px")
-        ),
-        
-        div(class="chart-card",
-            h4("Semester Distribution"),
-            plotOutput(ns("chart_semester"), height="260px")
+            h4("Pass vs At-Risk (Students)"),
+            plotOutput(ns("chart_overall"), height="280px")
         )
+      ),
+      column(6,
+        div(class="chart-card",
+            h4("At-Risk Rate by Program"),
+            plotOutput(ns("chart_program_risk"), height="280px")
+        )
+      )
     ),
+    br(),
     
-    br(), hr(), br(),
-    
-    # ====================== ADVANCED ANALYTICS ======================
-    h2("Advanced Analytics (Scroll to View)"),
-    
-    div(
-      style = "
-    max-height: 900px;
-    overflow-y: auto;
-    padding-right: 10px;
-  ",
-      
-      # ================= ADVANCED ANALYTICS CARDS =================
-      
-      div(class="chart-card",
-          style="margin-bottom:30px;",
-          h4("PASS vs FAIL per Academic Year"),
-          plotOutput(ns("aa_pass_fail_year"), height="420px")
+    fluidRow(
+      column(6,
+        div(class="chart-card",
+            h4("At-Risk Students by Year Level"),
+            plotOutput(ns("chart_yearlevel_risk"), height="280px")
+        )
       ),
-      
-      div(class="chart-card",
-          style="margin-bottom:30px;",
-          h4("PASS Students per Year by Program"),
-          plotOutput(ns("aa_pass_year_program"), height="420px")
-      ),
-      
-      div(class="chart-card",
-          style="margin-bottom:30px;",
-          h4("FAIL Students per Year by Program"),
-          plotOutput(ns("aa_fail_year_program"), height="420px")
-      ),
-      
-      div(class="chart-card",
-          style="margin-bottom:30px;",
-          h4("PASS & FAIL per Semester"),
-          plotOutput(ns("aa_semester_combined"), height="420px")
+      column(6,
+        div(class="chart-card",
+            h4("Trend: At-Risk Count by Academic Year"),
+            plotOutput(ns("chart_trend_year"), height="280px")
+        )
       )
     ),
     
     br(), hr(), br(),
     
-    # ====================== TABLES ======================
-    h3("PASS Students"),
-    DTOutput(ns("tbl_pass")),
-    br(),
+    # ====================== TRENDS ======================
+    h3("Trends Over Time"),
+    fluidRow(
+      column(12,
+        div(class="chart-card",
+            h4("Pass vs At-Risk by Academic Year"),
+            plotOutput(ns("aa_pass_fail_year"), height="320px")
+        )
+      )
+    ),
+    fluidRow(
+      column(6,
+        div(class="chart-card",
+            h4("At-Risk Students per Year by Program"),
+            plotOutput(ns("aa_fail_year_program"), height="320px")
+        )
+      ),
+      column(6,
+        div(class="chart-card",
+            h4("Pass vs At-Risk by Semester"),
+            plotOutput(ns("aa_semester_combined"), height="320px")
+        )
+      )
+    ),
     
-    h3("FAIL Students"),
-    DTOutput(ns("tbl_fail"))
+    br(), hr(), br(),
+    
+    # ====================== STUDENT TABLES ======================
+    h3("Student Lists"),
+    h4("Students at Risk"),
+    DTOutput(ns("tbl_fail")),
+    br(),
+    h4("Students Predicted to Pass"),
+    DTOutput(ns("tbl_pass"))
   )
 }
 
@@ -147,6 +147,7 @@ mod_dean_predictions_server <- function(id, db_pool, user_info) {
     
     # ============================================================
     # LOAD DATA (MODEL 2 ONLY)
+    # Year level computed from first academic year in history: 1st–3rd (capped); auto-updates each school year.
     # ============================================================
     raw_data <- reactive({
       dept_id <- dean_dept()
@@ -158,12 +159,18 @@ mod_dean_predictions_server <- function(id, db_pool, user_info) {
           s.program,
           s.gender,
           sc.age        AS age_cat,
-          sc.year_level AS yearlevel_cat,
+          ELT(LEAST(3, GREATEST(1, h.academic_year - LEAST(COALESCE(s.academic_year, fy.first_ay), fy.first_ay) + 1)), '1st', '2nd', '3rd') AS yearlevel_cat,
           sc.gwa        AS gwa_cat,
           h.academic_year,
           h.semester,
           h.predicted_risk AS risk_status
         FROM student_history h
+        LEFT JOIN (
+          SELECT student_id, MIN(academic_year) AS first_ay
+          FROM student_history
+          WHERE model_type = 'model2'
+          GROUP BY student_id
+        ) fy ON h.student_id = fy.student_id
         LEFT JOIN students s      ON h.student_id = s.student_id
         LEFT JOIN students_cat sc ON h.student_id = sc.student_id
         LEFT JOIN programs pr     ON s.program = pr.program_code
@@ -180,16 +187,10 @@ mod_dean_predictions_server <- function(id, db_pool, user_info) {
       df$risk_status[df$risk_status %in% c("fail","at-risk","at_risk")] <- "fail"
       df$risk_status <- factor(df$risk_status, levels = c("pass","fail"))
       
-      # Year level
-      df$yearlevel_cat <- case_when(
-        df$yearlevel_cat %in% c("1","1st") ~ "1st Year",
-        df$yearlevel_cat %in% c("2","2nd") ~ "2nd Year",
-        df$yearlevel_cat %in% c("3","3rd") ~ "3rd Year",
-        df$yearlevel_cat %in% c("4","4th") ~ "4th Year",
-        TRUE ~ as.character(df$yearlevel_cat)
-      )
+      # Year level display (1st, 2nd, 3rd only)
+      df$yearlevel_cat <- paste0(as.character(df$yearlevel_cat), " Year")
       df$yearlevel_cat <- factor(df$yearlevel_cat,
-                                 levels = c("1st Year","2nd Year","3rd Year","4th Year"))
+                                 levels = c("1st Year","2nd Year","3rd Year"))
       
       # Semester
       df$semester_cat <- factor(ifelse(df$semester == 1, "1st", "2nd"),
@@ -199,46 +200,114 @@ mod_dean_predictions_server <- function(id, db_pool, user_info) {
     })
     
     # ============================================================
-    # KPI CARDS
+    # KPI CARDS (distinct students, at-risk rate)
     # ============================================================
-    output$stat_total <- renderText(nrow(raw_data()))
-    output$stat_pass  <- renderText(sum(raw_data()$risk_status == "pass"))
-    output$stat_fail  <- renderText(sum(raw_data()$risk_status == "fail"))
-    
+    output$stat_total <- renderText({
+      df <- raw_data()
+      if (nrow(df) == 0) return("0")
+      n_distinct(df$student_id)
+    })
+    output$stat_fail <- renderText({
+      df <- raw_data()
+      if (nrow(df) == 0) return("0")
+      df %>% filter(risk_status == "fail") %>% pull(student_id) %>% n_distinct()
+    })
+    output$stat_risk_rate <- renderText({
+      df <- raw_data()
+      n_tot <- n_distinct(df$student_id)
+      if (n_tot == 0) return("0%")
+      n_at_risk <- df %>% filter(risk_status == "fail") %>% pull(student_id) %>% n_distinct()
+      paste0(round(n_at_risk / n_tot * 100, 1), "%")
+    })
+
     # ============================================================
-    # BASIC CHARTS
+    # PROGRAM SUMMARY TABLE
+    # ============================================================
+    program_summary <- reactive({
+      df <- raw_data()
+      if (nrow(df) == 0) return(data.frame())
+      df %>%
+        group_by(program) %>%
+        summarise(
+          total_students = n_distinct(student_id),
+          at_risk_students = n_distinct(student_id[risk_status == "fail"]),
+          .groups = "drop"
+        ) %>%
+        mutate(at_risk_pct = round(at_risk_students / total_students * 100, 1)) %>%
+        arrange(desc(at_risk_pct))
+    })
+
+    output$tbl_program_summary <- renderDT({
+      tbl <- program_summary()
+      if (nrow(tbl) == 0) return(datatable(data.frame(Message = "No data available")))
+      datatable(
+        tbl,
+        colnames = c("Program", "Total Students", "Students at Risk", "At-Risk %"),
+        rownames = FALSE,
+        options = list(pageLength = 12, dom = "tip"),
+        caption = "Sort by At-Risk % to see which programs need the most support."
+      ) %>%
+        formatStyle("at_risk_pct",
+                    backgroundColor = styleInterval(c(25, 50), c("#dcfce7", "#fef9c3", "#fee2e2")),
+                    fontWeight = "bold")
+    })
+
+    # ============================================================
+    # DEPARTMENT OVERVIEW CHARTS
     # ============================================================
     output$chart_overall <- renderPlot({
       df <- raw_data()
-      if (nrow(df)==0) return(plot_no_data())
-      pie(table(df$risk_status),
-          col=c(pass="#10b981", fail="#ef4444"))
-    })
-    
-    output$chart_program <- renderPlot({
-      df <- raw_data()
-      if (nrow(df)==0) return(plot_no_data())
-      ggplot(df, aes(program, fill=program)) +
-        geom_bar() +
-        scale_fill_manual(values=program_colors) +
+      if (nrow(df) == 0) return(plot_no_data())
+      tot <- n_distinct(df$student_id)
+      at_risk <- df %>% filter(risk_status == "fail") %>% pull(student_id) %>% n_distinct()
+      pass_count <- tot - at_risk
+      d <- data.frame(status = c("Pass", "At Risk"), n = c(pass_count, at_risk))
+      ggplot(d, aes(x = "", y = n, fill = status)) +
+        geom_col(width = 0.6) +
+        coord_flip() +
+        scale_fill_manual(values = c("Pass" = "#10b981", "At Risk" = "#ef4444")) +
+        labs(x = NULL, y = "Number of students", fill = NULL) +
         theme_minimal() +
-        theme(axis.text.x=element_text(angle=45,hjust=1),
-              legend.position="none")
+        theme(legend.position = "top", axis.text.y = element_blank())
     })
-    
-    output$chart_yearlevel <- renderPlot({
+
+    output$chart_program_risk <- renderPlot({
+      tbl <- program_summary()
+      if (nrow(tbl) == 0) return(plot_no_data())
+      ggplot(tbl, aes(x = reorder(program, at_risk_pct), y = at_risk_pct, fill = at_risk_pct)) +
+        geom_col() +
+        scale_fill_gradient(low = "#86efac", high = "#ef4444", name = "At-risk %") +
+        labs(x = "Program", y = "At-risk rate (%)", title = "Higher bars = more focus needed") +
+        theme_minimal() +
+        theme(axis.text.x = element_text(angle = 45, hjust = 1)) +
+        coord_flip()
+    })
+
+    output$chart_yearlevel_risk <- renderPlot({
       df <- raw_data()
-      if (nrow(df)==0) return(plot_no_data())
-      ggplot(df, aes(yearlevel_cat)) +
-        geom_bar(fill="#2563eb") +
+      if (nrow(df) == 0) return(plot_no_data())
+      df %>%
+        filter(risk_status == "fail") %>%
+        group_by(yearlevel_cat) %>%
+        summarise(n = n_distinct(student_id), .groups = "drop") %>%
+        ggplot(aes(x = yearlevel_cat, y = n, fill = yearlevel_cat)) +
+        geom_col(show.legend = FALSE) +
+        scale_fill_manual(values = c("1st Year" = "#3b82f6", "2nd Year" = "#8b5cf6", "3rd Year" = "#ec4899")) +
+        labs(x = "Year level", y = "Students at risk") +
         theme_minimal()
     })
-    
-    output$chart_semester <- renderPlot({
+
+    output$chart_trend_year <- renderPlot({
       df <- raw_data()
-      if (nrow(df)==0) return(plot_no_data())
-      ggplot(df, aes(semester_cat)) +
-        geom_bar(fill="#6366f1") +
+      if (nrow(df) == 0) return(plot_no_data())
+      df %>%
+        filter(risk_status == "fail") %>%
+        group_by(academic_year) %>%
+        summarise(n = n_distinct(student_id), .groups = "drop") %>%
+        ggplot(aes(x = factor(academic_year), y = n, fill = n)) +
+        geom_col() +
+        scale_fill_gradient(low = "#fecaca", high = "#ef4444", name = "At-risk count") +
+        labs(x = "Academic year", y = "Students at risk") +
         theme_minimal()
     })
     
@@ -248,57 +317,41 @@ mod_dean_predictions_server <- function(id, db_pool, user_info) {
     output$aa_pass_fail_year <- renderPlot({
       df <- raw_data()
       if (nrow(df)==0) return(plot_no_data())
-      
       df %>%
         group_by(academic_year, risk_status) %>%
-        summarise(n=n(), .groups="drop") %>%
-        ggplot(aes(factor(academic_year), n, fill=risk_status)) +
-        geom_col(position="dodge") +
-        scale_fill_manual(values=c(pass="#10b981", fail="#ef4444")) +
+        summarise(n = n_distinct(student_id), .groups = "drop") %>%
+        ggplot(aes(factor(academic_year), n, fill = risk_status)) +
+        geom_col(position = "dodge") +
+        scale_fill_manual(values = c(pass = "#10b981", fail = "#ef4444"), labels = c("Pass", "At Risk")) +
+        labs(x = "Academic year", y = "Number of students", fill = NULL) +
         theme_minimal()
     })
-    
-    output$aa_pass_year_program <- renderPlot({
-      df <- raw_data()
-      if (nrow(df)==0) return(plot_no_data())
-      
-      df %>%
-        filter(risk_status=="pass") %>%
-        group_by(academic_year, program) %>%
-        summarise(n=n(), .groups="drop") %>%
-        ggplot(aes(factor(academic_year), n, color=program, group=program)) +
-        geom_line() +
-        geom_point() +
-        scale_color_manual(values=program_colors) +
-        theme_minimal() +
-        theme(axis.text.x=element_text(angle=45,hjust=1))
-    })
-    
+
     output$aa_fail_year_program <- renderPlot({
       df <- raw_data()
       if (nrow(df)==0) return(plot_no_data())
-      
       df %>%
-        filter(risk_status=="fail") %>%
+        filter(risk_status == "fail") %>%
         group_by(academic_year, program) %>%
-        summarise(n=n(), .groups="drop") %>%
-        ggplot(aes(factor(academic_year), n, fill=program)) +
-        geom_col(position="dodge") +
-        scale_fill_manual(values=program_colors) +
+        summarise(n = n_distinct(student_id), .groups = "drop") %>%
+        ggplot(aes(factor(academic_year), n, fill = program)) +
+        geom_col(position = "dodge") +
+        scale_fill_manual(values = program_colors) +
+        labs(x = "Academic year", y = "Students at risk", fill = "Program") +
         theme_minimal() +
-        theme(axis.text.x=element_text(angle=45,hjust=1))
+        theme(axis.text.x = element_text(angle = 45, hjust = 1))
     })
-    
+
     output$aa_semester_combined <- renderPlot({
       df <- raw_data()
       if (nrow(df)==0) return(plot_no_data())
-      
       df %>%
         group_by(semester_cat, risk_status) %>%
-        summarise(n=n(), .groups="drop") %>%
-        ggplot(aes(semester_cat, n, fill=risk_status)) +
-        geom_col(position="dodge") +
-        scale_fill_manual(values=c(pass="#10b981", fail="#ef4444")) +
+        summarise(n = n_distinct(student_id), .groups = "drop") %>%
+        ggplot(aes(semester_cat, n, fill = risk_status)) +
+        geom_col(position = "dodge") +
+        scale_fill_manual(values = c(pass = "#10b981", fail = "#ef4444"), labels = c("Pass", "At Risk")) +
+        labs(x = "Semester", y = "Number of students", fill = NULL) +
         theme_minimal()
     })
     

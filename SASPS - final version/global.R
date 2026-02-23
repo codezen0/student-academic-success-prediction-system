@@ -117,7 +117,8 @@ authenticate_user <- function(email, password) {
       role             = user$role,
       department_id    = user$department_id,
       department_name  = user$department_name,
-      is_admin         = (user$role == "admin")
+      is_admin         = (user$role == "admin"),
+      adviser_id       = if (tolower(user$role) == "adviser") user$user_id else NULL
     )
   )
 }

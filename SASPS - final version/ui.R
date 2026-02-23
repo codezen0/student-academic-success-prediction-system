@@ -24,6 +24,9 @@ source("R/admin/mod_admin_model2_predictions.R")
 # Dean modules
 source("R/dean/mod_dean_predictions.R")
 
+#Adviser module
+source("R/adviser/mod_adviser.R")
+
 
 # ===============================
 # Global Dashboard CSS + Theme
@@ -188,6 +191,66 @@ dean_dashboard <- function(user) {
       tabItems(
         tabItem("dean_predictions",
                 mod_dean_predictions_ui("dean_pred"))
+      )
+    )
+  )
+}
+
+# ===============================
+# ADVISER DASHBOARD
+# ===============================
+# ============================================================
+# ADVISER DASHBOARD (Same Design as Admin and Dean)
+# ============================================================
+
+adviser_dashboard <- function(user) {
+  
+  dashboardPage(
+    skin = "blue",
+    
+    dashboardHeader(
+      title = span("SASPS – Adviser", style="font-weight:700;"),
+      
+      tags$li(
+        class = "dropdown user-menu",
+        tags$a(
+          href = "#",
+          class = "dropdown-toggle",
+          `data-toggle` = "dropdown",
+          tags$i(class = "fa fa-user-circle fa-2x")
+        ),
+        tags$ul(
+          class = "dropdown-menu",
+          style = "width:180px; padding:10px; text-align:center;",
+          
+          tags$li(
+            tags$a(
+              href = "#",
+              onclick = "Shiny.setInputValue('global_logout_btn', Math.random())",
+              style = "color:#dc2626; font-weight:600;",
+              icon("sign-out-alt"), " Logout"
+            )
+          )
+        )
+      )
+    ),
+    
+    dashboardSidebar(
+      width = 240,
+      sidebarMenu(
+        id = "adviser_menu",
+        
+        menuItem("PREDICTIONS", icon=icon("chart-line"), startExpanded = TRUE,
+                 menuSubItem("Student Predictions & Progress", tabName="adviser_predictions"))
+      )
+    ),
+    
+    dashboardBody(
+      dashboard_css_js,
+      
+      tabItems(
+        tabItem("adviser_predictions",
+                mod_adviser_predictions_ui("adviser_pred"))
       )
     )
   )

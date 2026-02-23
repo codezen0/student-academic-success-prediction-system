@@ -27,6 +27,8 @@ source("R/dean/mod_dean_predictions.R")
 #homepage module
 source("R/homepage.R")
 
+#adviser module
+source("R/adviser/mod_adviser.R")
 
 
 # ============================================================
@@ -72,6 +74,8 @@ server <- function(input, output, session) {
     
     if (isTRUE(u$is_admin)) {
       return(admin_dashboard)
+    } else if (tolower(u$role) == "adviser") {
+      return(adviser_dashboard())
     } else {
       return(dean_dashboard())
     }
@@ -112,15 +116,28 @@ server <- function(input, output, session) {
   
   
   # ------------------------------------------------------------
-  # DEAN MODULES (Non-admin)
+  # DEAN MODULES (Non-admin, Non-adviser)
   # ------------------------------------------------------------
   observeEvent(go_to_dashboard(), {
     req(go_to_dashboard())
     u <- user_info()
     req(u)
     
-    if (!u$is_admin) {
+    if (!u$is_admin && tolower(u$role) != "adviser") {
       mod_dean_predictions_server("dean_pred", db_pool, user_info = user_info)
+    }
+  })
+  
+  # ------------------------------------------------------------
+  # ADVISER MODULES
+  # ------------------------------------------------------------
+  observeEvent(go_to_dashboard(), {
+    req(go_to_dashboard())
+    u <- user_info()
+    req(u)
+    
+    if (tolower(u$role) == "adviser") {
+      mod_adviser_predictions_server("adviser_pred", db_pool, user_info = user_info)
     }
   })
   

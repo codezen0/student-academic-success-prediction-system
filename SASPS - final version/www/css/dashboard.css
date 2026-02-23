@@ -169,6 +169,10 @@ html, body {
     font-weight: 800;
     margin-top: 10px;
 }
+.card-value.value-blue   { color: #2563eb; }
+.card-value.value-green  { color: #10b981; }
+.card-value.value-red    { color: #ef4444; }
+.card-value.value-orange { color: #ea580c; }
 
 /* Icon circle */
 .card-icon {
