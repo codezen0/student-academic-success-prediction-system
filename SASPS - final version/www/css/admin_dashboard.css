@@ -3,7 +3,8 @@
    ========================================= */
 
 /* OVERRIDE shinydashboard scroll lock */
-html, body {
+html,
+body {
     overflow-x: hidden !important;
     overflow-y: auto !important;
 }
@@ -16,7 +17,10 @@ html, body {
 }
 
 /* Normalize box-sizing */
-.sasps-app, .sasps-app *, .sasps-app *:before, .sasps-app *:after {
+.sasps-app,
+.sasps-app *,
+.sasps-app *:before,
+.sasps-app *:after {
     box-sizing: border-box !important;
 }
 
@@ -30,12 +34,16 @@ html, body {
     background: transparent;
 }
 
-.sasps-app h1, .sasps-app h2, .sasps-app h3, .sasps-app h4 {
+.sasps-app h1,
+.sasps-app h2,
+.sasps-app h3,
+.sasps-app h4 {
     font-weight: 700;
     color: #1b3e73;
 }
 
-.sasps-app h5, .sasps-app h6 {
+.sasps-app h5,
+.sasps-app h6 {
     font-weight: 600;
     color: #445b7c;
 }
@@ -71,12 +79,12 @@ html, body {
     border-radius: 20px !important;
     padding-top: 20px !important;
     overflow-y: auto !important;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.08) !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08) !important;
     border: none !important;
 }
 
 /* Sidebar items */
-.sasps-app .sidebar-menu > li > a {
+.sasps-app .sidebar-menu>li>a {
     border-radius: 12px !important;
     margin: 6px 14px !important;
     padding: 12px 14px !important;
@@ -84,26 +92,29 @@ html, body {
     color: #4a5f7c !important;
 }
 
-.sasps-app .sidebar-menu > li > a:hover {
+.sasps-app .sidebar-menu>li>a:hover {
     background: #e8efff !important;
     color: #2563eb !important;
 }
 
-.sasps-app .sidebar-menu > li.active > a {
+.sasps-app .sidebar-menu>li.active>a {
     background: #d7e2ff !important;
     color: #1e40af !important;
 }
 
-.sasps-app .sidebar-toggle { display: none !important; }
+.sasps-app .sidebar-toggle {
+    display: none !important;
+}
 
 /* Logout Button */
-.sasps-app .sidebar-menu > li.treeview:last-child > a {
+.sasps-app .sidebar-menu>li.treeview:last-child>a {
     background-color: #dc2626 !important;
     color: #ffffff !important;
     border-radius: 12px !important;
     font-weight: 600 !important;
 }
-.sasps-app .sidebar-menu > li.treeview:last-child > a:hover {
+
+.sasps-app .sidebar-menu>li.treeview:last-child>a:hover {
     background-color: #b91c1c !important;
     color: #ffffff !important;
 }
@@ -127,7 +138,7 @@ html, body {
     background: linear-gradient(180deg, #f4f7fb 0%, #eef2fb 100%);
     border-radius: 20px;
     padding: 40px 50px;
-    max-width: 1200px;
+    max-width: 1600px;
     margin-left: auto;
     margin-right: auto;
     display: flex;
@@ -147,7 +158,7 @@ html, body {
     background: #ffffff !important;
     border-radius: 16px !important;
     padding: 20px !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
     border: none !important;
 }
 
@@ -155,9 +166,11 @@ html, body {
 .sasps-app .plot-box {
     transition: all 0.3s ease !important;
 }
+
 .sasps-app .plot-box:hover {
-    box-shadow: 0 8px 16px rgba(0,0,0,0.1) !important;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
 }
+
 .sasps-app .plot-box h3 {
     font-size: 18px !important;
     font-weight: 700 !important;
@@ -171,25 +184,28 @@ html, body {
 .sasps-app .admin-card {
     padding: 25px 20px !important;
     text-align: center !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
     margin-bottom: 20px !important;
     min-height: 150px !important;
     display: flex !important;
     flex-direction: column !important;
     justify-content: center !important;
     align-items: center !important;
-    transition: all 0.3s cubic-bezier(0.4,0,0.2,1) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
 }
+
 .sasps-app .admin-card:hover {
     transform: translateY(-6px) !important;
-    box-shadow: 0 12px 24px rgba(0,0,0,0.12) !important;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
 }
+
 .sasps-app .admin-card h4,
 .sasps-app .admin-card h3 {
     font-size: 32px !important;
     font-weight: 700 !important;
     color: #1b3e73 !important;
 }
+
 .sasps-app .admin-card p {
     color: #576b8a !important;
     margin-top: 8px !important;
@@ -203,13 +219,14 @@ html, body {
     margin-top: 10px;
     width: 100%;
 }
+
 .sasps-app .kpi-card {
     background: #ffffff;
     width: 240px;
     height: 150px;
     border-radius: 18px;
     padding: 25px 20px;
-    box-shadow: 0px 6px 18px rgba(0,0,0,0.06);
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.06);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -217,21 +234,25 @@ html, body {
     text-align: center;
     transition: all 0.25s ease;
 }
+
 .sasps-app .kpi-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0px 12px 22px rgba(0,0,0,0.10);
+    box-shadow: 0px 12px 22px rgba(0, 0, 0, 0.10);
 }
+
 .sasps-app .kpi-icon {
     font-size: 40px;
     color: #2563eb;
     margin-bottom: 12px;
 }
+
 .sasps-app .kpi-value {
     font-size: 32px;
     font-weight: 700;
     color: #1b3e73;
     margin: 0;
 }
+
 .sasps-app .kpi-label {
     margin-top: 4px;
     font-size: 15px;
@@ -246,6 +267,7 @@ html, body {
 .sasps-app .table-safe .dataTables_wrapper {
     overflow-x: auto !important;
 }
+
 .sasps-app .plot-box table.dataTable,
 .sasps-app .table-safe table.dataTable {
     width: 100% !important;
@@ -268,6 +290,7 @@ html, body {
     border-bottom: 1px solid #e5e7eb !important;
     color: #374151 !important;
 }
+
 .sasps-app table.dataTable tbody tr:hover {
     background-color: #f9fafb !important;
 }
@@ -281,24 +304,39 @@ html, body {
     border-radius: 8px !important;
     padding: 10px 12px !important;
 }
+
 .sasps-app .form-control:focus,
 .sasps-app .form-select:focus {
     border-color: #2563eb !important;
-    box-shadow: 0 0 0 3px rgba(37,99,235,0.08) !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08) !important;
 }
+
 .sasps-app .btn {
     border-radius: 8px !important;
     font-weight: 600 !important;
     padding: 10px 20px !important;
     border: none !important;
 }
-.sasps-app .btn-primary { background: #2563eb !important; color: #fff !important; }
-.sasps-app .btn-success { background: #10b981 !important; color: #fff !important; }
-.sasps-app .btn-danger  { background: #dc2626 !important; color: #fff !important; }
+
+.sasps-app .btn-primary {
+    background: #2563eb !important;
+    color: #fff !important;
+}
+
+.sasps-app .btn-success {
+    background: #10b981 !important;
+    color: #fff !important;
+}
+
+.sasps-app .btn-danger {
+    background: #dc2626 !important;
+    color: #fff !important;
+}
+
 .sasps-app .btn-primary:hover {
     background: #1d4ed8 !important;
     transform: translateY(-2px) !important;
-    box-shadow: 0 6px 12px rgba(37,99,235,0.3) !important;
+    box-shadow: 0 6px 12px rgba(37, 99, 235, 0.3) !important;
 }
 
 /* =============================
@@ -308,6 +346,7 @@ html, body {
     border-radius: 18px !important;
     padding: 10px !important;
 }
+
 .sasps-app .modal-title {
     font-weight: 700;
     color: #1b3e73;
@@ -317,16 +356,44 @@ html, body {
    RESPONSIVE
    ============================= */
 @media (max-width: 992px) {
-    .sasps-app .content-wrapper { margin-left: 0 !important; padding-top: 100px !important; padding: 20px !important; }
-    .sasps-app .main-sidebar { display: none !important; }
-    .sasps-app .admin-dashboard-container { padding: 24px; max-width: 100%; border-radius: 12px; }
-    .sasps-app .kpi-row { flex-wrap: wrap; gap: 16px; justify-content: center; }
-    .sasps-app .kpi-card { width: calc(50% - 18px); }
+    .sasps-app .content-wrapper {
+        margin-left: 0 !important;
+        padding-top: 100px !important;
+        padding: 20px !important;
+    }
+
+    .sasps-app .main-sidebar {
+        display: none !important;
+    }
+
+    .sasps-app .admin-dashboard-container {
+        padding: 24px;
+        max-width: 100%;
+        border-radius: 12px;
+    }
+
+    .sasps-app .kpi-row {
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .sasps-app .kpi-card {
+        width: calc(50% - 18px);
+    }
 }
+
 @media (max-width: 480px) {
-    .sasps-app .kpi-card { width: 100%; }
+    .sasps-app .kpi-card {
+        width: 100%;
+    }
 }
 
 /* small utility tweaks */
-.sasps-app .text-right { text-align: right !important; }
-.sasps-app .text-center { text-align: center !important; }
+.sasps-app .text-right {
+    text-align: right !important;
+}
+
+.sasps-app .text-center {
+    text-align: center !important;
+}

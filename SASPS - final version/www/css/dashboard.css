@@ -1,38 +1,42 @@
 /* =========================================
-   SASPS DASHBOARD — CLEAN MERGED VERSION
-   Single source of truth for layout + UI
+   SASPS DASHBOARD — DYNAMIC & RESPONSIVE VERSION
+   Optimized for fluidity and large data tables
    ========================================= */
 
+:root {
+    --header-height: 65px;
+    --sidebar-width: 240px;
+    --sidebar-collapsed-width: 60px;
+    --content-bg: #f6f8fc;
+    --primary-blue: #2563eb;
+    --border-color: #e5e7eb;
+    --transition-speed: 0.3s;
+}
+
 /* GENERAL */
-html, body {
+html,
+body {
     overflow-x: hidden !important;
-    overflow-y: auto !important;
+    height: 100%;
 }
 
 .sasps-app {
     min-height: 100vh !important;
-    overflow-x: hidden !important;
+    display: flex;
+    flex-direction: column;
 }
 
-.sasps-app, .sasps-app *, .sasps-app *:before, .sasps-app *:after {
+.sasps-app,
+.sasps-app *,
+.sasps-app *:before,
+.sasps-app *:after {
     box-sizing: border-box !important;
 }
 
-.sasps-app body,
-.sasps-app {
-    font-family: 'Inter', 'Segoe UI', sans-serif;
+body {
+    font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
     color: #394b59;
-    background: transparent;
-}
-
-.sasps-app h1, .sasps-app h2, .sasps-app h3, .sasps-app h4 {
-    font-weight: 700;
-    color: #1b3e73;
-}
-
-.sasps-app h5, .sasps-app h6 {
-    font-weight: 600;
-    color: #445b7c;
+    background: var(--content-bg);
 }
 
 /* =========================================
@@ -43,10 +47,19 @@ html, body {
     top: 0 !important;
     left: 0 !important;
     right: 0 !important;
+    height: var(--header-height) !important;
     z-index: 1000 !important;
     background: #ffffff !important;
-    border-bottom: 1px solid #e5e7eb !important;
-    padding: 10px 20px !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+.sasps-app .main-header .logo {
+    height: var(--header-height) !important;
+    line-height: var(--header-height) !important;
+    background-color: #ffffff !important;
+    color: #1b3e73 !important;
+    border-right: none !important;
 }
 
 /* =========================================
@@ -54,176 +67,271 @@ html, body {
    ========================================= */
 .sasps-app .main-sidebar {
     position: fixed !important;
-    top: 60px !important;
-    left: 20px !important;
-    width: 230px !important;
-    height: calc(100vh - 80px) !important;
+    top: calc(var(--header-height) + 15px) !important;
+    left: 15px !important;
+    width: var(--sidebar-width) !important;
+    height: calc(100vh - var(--header-height) - 30px) !important;
     background: #ffffff !important;
-    border-radius: 20px !important;
-    padding-top: 20px !important;
+    border-radius: 16px !important;
+    padding-top: 10px !important;
     overflow-y: auto !important;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.08) !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08) !important;
     border: none !important;
+    transition: width var(--transition-speed), left var(--transition-speed) !important;
 }
 
-/* Sidebar items */
-.sasps-app .sidebar-menu > li > a {
+/* Sidebar collapse state */
+body.sidebar-collapse .main-sidebar {
+    width: var(--sidebar-collapsed-width) !important;
+}
+
+/* Sidebar menu items */
+.sasps-app .sidebar-menu>li>a {
     border-radius: 12px !important;
     margin: 6px 14px !important;
-    padding: 12px 14px !important;
+    padding: 12px 18px !important;
+    font-weight: 500 !important;
+    color: #4b5563 !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.sasps-app .sidebar-menu>li>a:hover {
+    background: rgba(37, 99, 235, 0.08) !important;
+    color: var(--primary-blue) !important;
+    transform: translateX(5px) !important;
+}
+
+.sasps-app .sidebar-menu>li.active>a {
+    background: linear-gradient(90deg, #eff6ff 0%, #dbeafe 100%) !important;
+    color: var(--primary-blue) !important;
     font-weight: 600 !important;
-    color: #4a5f7c !important;
-}
-.sasps-app .sidebar-menu > li > a:hover {
-    background: #e8efff !important;
-    color: #2563eb !important;
+    border-left: 4px solid var(--primary-blue) !important;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1) !important;
 }
 
-/* Active item */
-.sasps-app .sidebar-menu > li.active > a {
-    background: #d7e2ff !important;
-    color: #1e40af !important;
+.sasps-app .sidebar-menu>li.active>a::after {
+    content: '';
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background: var(--primary-blue);
+    border-radius: 50%;
 }
 
-/* Logout button */
-.sasps-app .sidebar-menu > li.treeview:last-child > a {
-    background-color: #dc2626 !important;
-    color: #ffffff !important;
-    border-radius: 12px !important;
+.sasps-app .sidebar-menu>li>a i {
+    width: 20px;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
 }
-.sasps-app .sidebar-menu > li.treeview:last-child > a:hover {
-    background-color: #b91c1c !important;
+
+.sasps-app .sidebar-menu>li>a:hover i {
+    transform: scale(1.2);
+}
+
+/* Submenu items */
+.sasps-app .sidebar-menu .treeview-menu>li>a {
+    margin: 2px 14px 2px 35px !important;
+    border-radius: 8px !important;
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+}
+
+.sasps-app .sidebar-menu .treeview-menu>li.active>a {
+    color: var(--primary-blue) !important;
+    background: rgba(37, 99, 235, 0.05) !important;
 }
 
 /* =========================================
-   CONTENT WRAPPER
+   CONTENT WRAPPER (DYNAMIC DRAIN)
    ========================================= */
 .sasps-app .content-wrapper,
 .sasps-app .right-side {
-    margin-left: 260px !important;
-    margin-top: 75px !important;
-    padding: 25px !important;
-    background: #f6f8fc !important;
-    border-radius: 18px !important;
-    min-height: calc(100vh - 90px) !important;
-    overflow-y: auto !important;
-    box-sizing: border-box !important;
+    margin-left: calc(var(--sidebar-width) + 30px) !important;
+    margin-top: var(--header-height) !important;
+    padding: 30px !important;
+    background: var(--content-bg) !important;
+    min-height: calc(100vh - var(--header-height)) !important;
+    transition: margin-left var(--transition-speed) !important;
+}
+
+/* Adjust margin when sidebar is collapsed */
+body.sidebar-collapse .content-wrapper,
+body.sidebar-collapse .right-side {
+    margin-left: calc(var(--sidebar-collapsed-width) + 30px) !important;
+}
+
+/* Responsive Content for mobile */
+@media (max-width: 1024px) {
+    .sasps-app .main-sidebar {
+        left: -100% !important;
+    }
+
+    .sasps-app .content-wrapper,
+    .sasps-app .right-side {
+        margin-left: 0 !important;
+        padding: 10px !important;
+    }
+
+    body.sidebar-open .main-sidebar {
+        left: 0 !important;
+    }
+}
+
+/* Reclaim space on large screens too */
+.sasps-app .content-wrapper,
+.sasps-app .right-side {
+    padding: 15px 20px !important;
 }
 
 /* =========================================
-   GRID ROWS FOR CARDS
+   DASHBOARD CARDS & GRIDS
    ========================================= */
-.analytics-row,
-.charts-row {
+.analytics-row {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 20px;
+    margin-bottom: 30px;
 }
 
-/* Smaller screen */
-@media (max-width: 1100px) {
-    .analytics-row,
-    .charts-row {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-@media (max-width: 768px) {
-    .analytics-row,
-    .charts-row {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* =========================================
-   UNIFIED CARD SYSTEM — .analytic-card ONLY
-   ========================================= */
 .analytic-card {
     background: white;
-    border-radius: 14px;
-    padding: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    text-align: center;
-    transition: 0.3s ease;
-    min-height: 150px;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    text-align: left;
+    transition: transform 0.2s, box-shadow 0.2s;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
 }
 
 .analytic-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 }
 
-/* Titles */
-.analytic-card h4 {
-    font-size: 16px;
-    margin-bottom: 10px;
-    color: #374151;
-}
-
-/* KPI Value */
-.card-value {
-    font-size: 34px;
-    font-weight: 800;
-    margin-top: 10px;
-}
-
-/* Icon circle */
 .card-icon {
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    font-size:26px;
-    color:white;
-    margin-bottom:10px;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-bottom: 16px;
 }
 
-/* Icon colors */
-.icon-blue   { background: #2563eb; }
-.icon-green  { background: #10b981; }
-.icon-red    { background: #ef4444; }
-.icon-indigo { background: #6366f1; }
-
-/* =========================================
-   CHART CARDS
-   ========================================= */
-.chart-card {
-    background: white;
-    border-radius: 14px;
-    padding: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    transition: 0.3s ease;
-}
-
-.chart-card:hover {
-    transform: translateY(-5px);
+.card-value {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 5px 0;
 }
 
 /* =========================================
-   TABLE WRAPPER
+   DYNAMIC TABLES
    ========================================= */
 .table-wrapper {
     background: white;
-    border-radius: 14px;
+    border-radius: 16px;
     padding: 20px;
-    margin-top: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    /* Prevent child from bleeding */
 }
 
-/* =========================================
-   DATATABLE FIXES
-   ========================================= */
-.table-wrapper .dataTables_wrapper {
+/* Ensure DataTables are responsive */
+.dataTables_wrapper {
+    width: 100% !important;
     overflow-x: auto !important;
+    padding: 10px 0;
 }
 
 table.dataTable {
     width: 100% !important;
-    table-layout: auto !important;
+    margin: 0 !important;
+    border-collapse: collapse !important;
 }
 
+table.dataTable thead th {
+    background-color: #f9fafb !important;
+    color: #4b5563 !important;
+    font-weight: 600 !important;
+    padding: 6px 8px !important;
+    border-bottom: 2px solid #f3f4f6 !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    font-size: 12px !important;
+}
+
+table.dataTable tbody td {
+    padding: 5px 8px !important;
+    border-bottom: 1px solid #f3f4f6 !important;
+    vertical-align: middle !important;
+    text-align: center !important;
+    font-size: 12px !important;
+    white-space: nowrap !important;
+}
+
+/* Custom scrollbar for tables */
+.dataTables_wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.dataTables_wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.dataTables_wrapper::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 4px;
+}
+
+.dataTables_wrapper::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+/* =========================================
+   UTILITIES
+   ========================================= */
+.text-blue {
+    color: #2563eb;
+}
+
+.text-green {
+    color: #10b981;
+}
+
+.text-red {
+    color: #ef4444;
+}
+
+.text-orange {
+    color: #f59e0b;
+}
+
+.bg-blue-light {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.bg-green-light {
+    background: #ecfdf5;
+    color: #10b981;
+}
+
+.bg-red-light {
+    background: #fef2f2;
+    color: #ef4444;
+}
+
+.bg-orange-light {
+    background: #fffbeb;
+    color: #f59e0b;
+}

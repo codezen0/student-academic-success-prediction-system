@@ -197,13 +197,15 @@ login_server <- function(id, go_to_dashboard, user_info, show_homepage){
       go_to_dashboard(TRUE)
       
       # ROLE MESSAGE
-      role_msg <- if (user$is_admin) "Admin" else paste("Dean –", user$department)
+      role_msg <- if (user$is_admin) "Admin" else if (tolower(user$role) == "adviser") "Adviser" else paste("Dean –", user$department)
       
-      dept_label <- ifelse(
-        isTRUE(res$user$is_admin),
-        "Admin",
+      dept_label <- if (isTRUE(res$user$is_admin)) {
+        "Admin"
+      } else if (tolower(res$user$role) == "adviser") {
+        "Adviser"
+      } else {
         paste("Dean –", res$user$department_name)
-      )
+      }
       
       session$sendCustomMessage("sweetalert",
                                 list(

@@ -24,9 +24,11 @@ source("R/admin/mod_admin_model2_predictions.R")
 # Dean module
 source("R/dean/mod_dean_predictions.R")
 
-#homepage module
+# homepage module
 source("R/homepage.R")
 
+# adviser module
+source("R/adviser/mod_adviser.R")
 
 
 # ============================================================
@@ -34,19 +36,17 @@ source("R/homepage.R")
 # ============================================================
 
 server <- function(input, output, session) {
-  
   useShinyjs()
   
   show_homepage <- reactiveVal(TRUE)
   go_to_dashboard <- reactiveVal(FALSE)
-  user_info       <- reactiveVal(NULL)
+  user_info <- reactiveVal(NULL)
   
-  
+
   # ------------------------------------------------------------
   # MAIN UI ROUTER
   # ------------------------------------------------------------
   output$main_ui <- renderUI({
-    
     # HOMEPAGE (Full Screen, No Dashboard)
     if (show_homepage() && !isTRUE(go_to_dashboard())) {
       session$sendCustomMessage("restoreScroll", list())
@@ -56,7 +56,7 @@ server <- function(input, output, session) {
         )
       )
     }
-    
+
     # LOGIN PAGE (Full Screen)
     if (!isTRUE(go_to_dashboard())) {
       return(
@@ -66,23 +66,26 @@ server <- function(input, output, session) {
       )
     }
     
-    #DASHBOARD (Only after login)
+    # DASHBOARD (Only after login)
     u <- user_info()
-    if (is.null(u)) return(login_ui("login_module"))
+    if (is.null(u)) {
+      return(login_ui("login_module"))
+    }
     
     if (isTRUE(u$is_admin)) {
       return(admin_dashboard)
+    } else if (tolower(u$role) == "adviser") {
+      return(adviser_dashboard(u))
     } else {
-      return(dean_dashboard())
+      return(dean_dashboard(u))
     }
   })
-  
-  
+
 
   mod_homepage_server("homepage_module", function(show) {
-    show_homepage(FALSE)   # hides homepage → shows login
+    show_homepage(FALSE) # hides homepage → shows login
   })
-  
+
   # ------------------------------------------------------------
   # LOGIN MODULE
   # ------------------------------------------------------------
@@ -92,13 +95,8 @@ server <- function(input, output, session) {
     user_info = user_info,
     show_homepage = show_homepage
   )
-  
-  
-  
-  
-  
-  
-  
+
+
   # ------------------------------------------------------------
   # STORE LOGGED-IN USER ID FOR ALL MODULES
   # ------------------------------------------------------------
@@ -109,22 +107,35 @@ server <- function(input, output, session) {
       message("🔑 Active User ID:", u$id)
     }
   })
-  
-  
+
+
   # ------------------------------------------------------------
-  # DEAN MODULES (Non-admin)
+  # DEAN MODULES (Non-admin, Non-adviser)
   # ------------------------------------------------------------
   observeEvent(go_to_dashboard(), {
     req(go_to_dashboard())
     u <- user_info()
     req(u)
     
-    if (!u$is_admin) {
+    if (!u$is_admin && tolower(u$role) != "adviser") {
       mod_dean_predictions_server("dean_pred", db_pool, user_info = user_info)
     }
   })
-  
-  
+
+  # ------------------------------------------------------------
+  # ADVISER MODULES
+  # ------------------------------------------------------------
+  observeEvent(go_to_dashboard(), {
+    req(go_to_dashboard())
+    u <- user_info()
+    req(u)
+    
+    if (tolower(u$role) == "adviser") {
+      mod_adviser_predictions_server("adviser_pred", db_pool, user_info = user_info)
+    }
+  })
+
+
   # ------------------------------------------------------------
   # ADMIN MODULES
   # ------------------------------------------------------------
@@ -134,7 +145,6 @@ server <- function(input, output, session) {
     req(u)
     
     if (u$is_admin) {
-      
       # Model 1 Predictions (No GWA)
       mod_admin_model1_predictions_server("m1", db_pool)
       
@@ -149,13 +159,12 @@ server <- function(input, output, session) {
       mod_admin_uploads_server("admin_uploads_module", db_pool)
     }
   })
-  
-  
+
+
   # ------------------------------------------------------------
   # LOGOUT HANDLER
   # ------------------------------------------------------------
   observeEvent(input$global_logout_btn, {
-    
     # Clear session values
     user_info(NULL)
     go_to_dashboard(FALSE)
@@ -166,9 +175,9 @@ server <- function(input, output, session) {
     
     # SweetAlert notify
     session$sendCustomMessage("sweetalert", list(
-      type="info",
-      title="Logged out",
-      text="You have been signed out."
+      type = "info",
+      title = "Logged out",
+      text = "You have been signed out."
     ))
     
     # Reset login
@@ -177,9 +186,4 @@ server <- function(input, output, session) {
     # Reload UI
     session$reload()
   })
-  
 }
-
-# ============================================================
-# END SERVER
-# ============================================================
