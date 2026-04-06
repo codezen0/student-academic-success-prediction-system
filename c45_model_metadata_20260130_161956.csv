@@ -1,0 +1,2 @@
+"model_type","algorithm","features","target_variable","training_records","test_records","total_records","accuracy","precision","recall","f1_score","confidence_factor","min_leaf_instances","generated_at"
+"C4.5 Decision Tree","J48","gwa, shs_grade, family_income, admission_test_result","predicted_risk (PASS / AT_RISK)",1400,600,2000,1,1,1,1,0.25,2,2026-01-30 16:19:56.76892

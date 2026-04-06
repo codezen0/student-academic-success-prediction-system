@@ -1,0 +1,1501 @@
+academic_year,semester,program,gender,age,shs_grade,family_income,admission_test_result,shs_strand,shs_type,parent_education,commute_distance,is_first_gen,academic_success
+2022,1,bit,male,18,92.45,35000,93,STEM,Public,College Graduate,Near,No,pass
+2022,1,bscome,male,19,93.1,35000,70,ABM,Public,Elementary,Near,No,fail
+2022,1,bsit,male,18,85.15,18000,86,ABM,Private,High School,Near,No,fail
+2022,1,bsit,female,17,86.44,35000,95,HUMSS,Public,College Graduate,Moderate,No,pass
+2022,1,bit,male,20,82.5,18000,88,STEM,Public,High School,Near,No,pass
+2022,1,bsit,male,20,92.85,35000,66,TVL,Public,High School,Moderate,No,pass
+2022,1,bsce,male,18,85.44,25000,97,ABM,Public,Elementary,Moderate,No,fail
+2022,1,bsft,female,19,83.04,18000,94,GAS,Public,High School,Far,No,pass
+2022,1,bsed,female,19,95.6,8000,86,TVL,Public,Post-Graduate,Moderate,No,pass
+2022,1,bsed,female,17,94.58,18000,74,HUMSS,Public,College Graduate,Near,No,pass
+2022,1,btled,female,19,89.35,35000,96,STEM,Private,Post-Graduate,Far,No,pass
+2022,1,bit,male,19,92.48,25000,66,TVL,Private,High School,Moderate,Yes,pass
+2022,1,bsme,female,19,91.45,25000,99,TVL,Public,College Graduate,Moderate,Yes,pass
+2022,1,bsit,male,17,92.3,25000,91,TVL,Private,High School,Near,No,fail
+2022,1,bsce,female,19,83.58,25000,92,ABM,Public,Post-Graduate,Near,Yes,pass
+2022,1,bshm,male,19,91.2,8000,95,ABM,Public,High School,Far,Yes,pass
+2022,1,bit,male,19,86.95,12000,73,TVL,Public,Post-Graduate,Near,No,fail
+2022,1,bstm,male,18,80.58,12000,98,HUMSS,Public,Post-Graduate,Far,No,fail
+2022,1,bsce,male,20,81.51,8000,96,TVL,Private,Elementary,Moderate,No,pass
+2022,1,btled,male,18,94.84,12000,92,HUMSS,Public,High School,Moderate,No,pass
+2022,1,bsce,male,19,94.49,12000,88,STEM,Public,High School,Near,No,pass
+2022,1,btled,male,19,97.71,25000,84,TVL,Public,College Graduate,Near,Yes,pass
+2022,1,bsce,male,19,94.47,18000,68,HUMSS,Private,High School,Far,Yes,pass
+2022,1,bshm,male,20,92.38,8000,76,GAS,Public,Post-Graduate,Moderate,No,pass
+2022,1,bstm,male,20,84.31,25000,70,HUMSS,Public,Post-Graduate,Moderate,No,pass
+2022,1,bstm,male,18,82.41,25000,92,ABM,Private,High School,Moderate,No,pass
+2022,1,bit,female,18,81.17,18000,82,STEM,Public,High School,Far,No,pass
+2022,1,btled,male,18,88.65,18000,94,GAS,Private,High School,Moderate,Yes,pass
+2022,1,bsee,male,20,88.84,12000,84,STEM,Public,College Graduate,Moderate,Yes,pass
+2022,1,bsce,female,19,80.71,12000,80,GAS,Public,Post-Graduate,Near,Yes,fail
+2022,1,bsit,female,18,87.13,50000,76,HUMSS,Public,College Graduate,Near,No,fail
+2022,1,bit,female,17,93.17,25000,67,HUMSS,Public,College Graduate,Near,Yes,pass
+2022,1,bsit,male,17,97.89,25000,66,HUMSS,Private,Elementary,Near,Yes,pass
+2022,1,btled,male,19,84.08,25000,87,STEM,Public,Post-Graduate,Near,No,pass
+2022,1,bstm,male,18,83.91,25000,91,TVL,Public,Elementary,Near,No,pass
+2022,1,bsce,female,19,80.41,12000,82,GAS,Public,College Graduate,Near,No,pass
+2022,1,bscrim,female,18,84.18,18000,75,TVL,Public,College Graduate,Far,Yes,pass
+2022,1,bsce,female,18,97.11,18000,73,STEM,Public,College Graduate,Moderate,Yes,pass
+2022,1,btled,female,18,84.37,25000,77,STEM,Private,Post-Graduate,Near,No,pass
+2022,1,bscome,female,19,90.18,25000,83,STEM,Private,High School,Near,Yes,pass
+2022,1,btled,female,18,90.11,12000,90,STEM,Public,College Graduate,Near,Yes,pass
+2022,1,bit,male,20,90.54,18000,80,STEM,Public,College Graduate,Far,Yes,pass
+2022,1,bscrim,male,18,89.63,8000,78,TVL,Public,High School,Far,No,fail
+2022,1,bstm,male,18,81.64,12000,74,ABM,Private,High School,Moderate,Yes,fail
+2022,1,btled,female,19,94.44,25000,81,HUMSS,Public,College Graduate,Moderate,No,pass
+2022,1,bsee,male,20,87.67,12000,66,HUMSS,Public,High School,Moderate,Yes,fail
+2022,1,bsft,male,21,97.23,25000,71,GAS,Public,College Graduate,Moderate,No,pass
+2022,1,bsme,male,18,85.07,18000,73,GAS,Public,College Graduate,Far,No,pass
+2022,1,bshm,male,19,95.05,18000,92,GAS,Public,High School,Near,No,pass
+2022,1,bsce,male,20,92.31,35000,99,GAS,Private,High School,Far,No,pass
+2022,1,bstm,male,19,86.8,12000,76,ABM,Private,College Graduate,Moderate,No,fail
+2022,1,bscome,male,18,90.98,18000,100,GAS,Public,College Graduate,Near,No,pass
+2022,1,bsme,male,18,91.98,50000,83,TVL,Public,Elementary,Far,Yes,pass
+2022,1,bit,female,20,95.77,18000,72,STEM,Public,College Graduate,Moderate,Yes,pass
+2022,1,bsit,female,20,87.2,12000,88,TVL,Public,Post-Graduate,Moderate,Yes,pass
+2022,1,bsce,male,18,82.42,18000,72,ABM,Public,High School,Moderate,Yes,fail
+2022,1,bstm,male,18,83.23,12000,68,STEM,Public,College Graduate,Moderate,Yes,fail
+2022,1,bsme,female,19,84.41,25000,100,HUMSS,Private,Elementary,Near,Yes,fail
+2022,1,bsme,female,20,90.1,12000,89,GAS,Private,Post-Graduate,Near,Yes,pass
+2022,1,bsee,male,17,88.39,35000,71,ABM,Private,Post-Graduate,Moderate,No,fail
+2022,1,bsft,female,18,95.26,12000,89,ABM,Private,High School,Far,No,pass
+2022,1,bsit,male,18,82.23,25000,81,TVL,Public,High School,Moderate,Yes,fail
+2022,1,bsit,male,18,84.39,35000,69,GAS,Private,College Graduate,Far,Yes,pass
+2022,1,bsme,female,19,81.79,25000,82,ABM,Public,College Graduate,Near,Yes,pass
+2022,1,bsed,female,20,83.07,18000,99,TVL,Public,High School,Moderate,No,pass
+2022,1,bstm,female,17,80.97,18000,70,STEM,Public,College Graduate,Moderate,No,pass
+2022,1,btled,male,21,95.19,12000,66,HUMSS,Public,High School,Moderate,No,pass
+2022,1,bscome,female,20,88.23,25000,72,GAS,Public,Elementary,Far,No,fail
+2022,1,bit,female,18,97.94,35000,69,GAS,Public,Elementary,Near,No,pass
+2022,1,bsee,female,19,86.77,35000,81,GAS,Public,College Graduate,Near,Yes,pass
+2022,1,bshm,male,18,81.25,35000,97,STEM,Public,High School,Far,No,fail
+2022,1,bsce,female,19,86.94,12000,89,HUMSS,Public,College Graduate,Moderate,No,fail
+2022,1,bsme,male,19,96,25000,71,TVL,Private,High School,Near,No,pass
+2022,1,bsme,female,19,93.5,25000,80,GAS,Private,Elementary,Moderate,No,pass
+2022,1,btled,male,18,83.24,25000,82,ABM,Public,High School,Moderate,Yes,fail
+2022,1,bsce,male,17,91.63,18000,71,HUMSS,Private,Elementary,Far,No,fail
+2022,1,bit,female,19,84.46,18000,81,TVL,Public,Post-Graduate,Far,No,fail
+2022,1,bsce,male,18,81.24,25000,100,STEM,Public,High School,Near,No,pass
+2022,1,bscrim,female,19,80.7,18000,83,TVL,Public,College Graduate,Far,No,pass
+2022,1,bsft,female,18,93.36,12000,82,TVL,Public,College Graduate,Moderate,No,fail
+2022,1,bstm,female,19,86.53,8000,83,STEM,Public,Elementary,Moderate,No,fail
+2022,1,bsit,female,19,92.07,18000,98,TVL,Private,High School,Far,Yes,pass
+2022,1,bscome,female,18,89.49,12000,71,STEM,Public,High School,Moderate,No,pass
+2022,1,bsce,male,20,81.79,18000,73,HUMSS,Public,High School,Far,No,fail
+2022,1,bstm,female,18,97.13,18000,73,STEM,Private,Elementary,Far,Yes,fail
+2022,1,bsft,female,17,85.97,25000,98,HUMSS,Public,High School,Near,No,fail
+2022,1,bsed,male,18,87.71,35000,73,STEM,Private,High School,Near,No,pass
+2022,1,btled,female,18,84.54,50000,79,ABM,Public,Post-Graduate,Near,No,pass
+2022,1,bscome,male,18,95.1,25000,72,HUMSS,Private,College Graduate,Moderate,No,pass
+2022,1,bscrim,male,18,97.15,50000,73,TVL,Private,Elementary,Moderate,No,pass
+2022,1,bsce,male,17,97.8,18000,75,TVL,Public,College Graduate,Near,No,pass
+2022,1,bsft,male,19,81.92,50000,99,HUMSS,Private,High School,Near,No,pass
+2022,1,bstm,female,18,83.96,25000,81,GAS,Public,College Graduate,Moderate,Yes,fail
+2022,1,bscome,female,18,87.32,18000,81,TVL,Private,Elementary,Near,No,pass
+2022,1,bsme,female,20,86.65,12000,76,GAS,Public,Elementary,Far,No,fail
+2022,1,bscome,male,19,90.59,25000,89,STEM,Public,College Graduate,Moderate,No,pass
+2022,1,bscome,female,18,80.22,25000,86,ABM,Public,Elementary,Moderate,Yes,pass
+2022,1,bsit,male,18,89.85,12000,82,STEM,Public,High School,Far,No,pass
+2022,1,bsft,female,18,84.68,25000,72,HUMSS,Public,High School,Moderate,No,pass
+2022,1,bit,female,19,80.72,8000,71,TVL,Public,Elementary,Moderate,Yes,fail
+2022,1,bstm,male,18,82.94,35000,98,ABM,Public,High School,Moderate,Yes,pass
+2022,1,bscrim,male,18,84.95,25000,88,HUMSS,Public,High School,Moderate,Yes,pass
+2022,1,bscome,male,21,82.19,8000,90,GAS,Public,High School,Moderate,No,fail
+2022,1,bsed,female,18,93.26,25000,71,TVL,Private,High School,Moderate,No,pass
+2022,1,bshm,female,19,88.47,25000,85,STEM,Private,College Graduate,Moderate,No,fail
+2022,1,bsed,female,17,90.14,12000,89,HUMSS,Private,High School,Moderate,No,pass
+2022,1,bshm,male,19,89.2,8000,80,STEM,Public,Post-Graduate,Near,Yes,fail
+2022,1,bsme,male,19,80.11,12000,85,ABM,Public,High School,Moderate,No,pass
+2022,1,bit,female,18,92.59,25000,80,GAS,Private,Post-Graduate,Near,Yes,fail
+2022,1,bsft,female,18,86.86,35000,88,TVL,Private,High School,Far,Yes,pass
+2022,1,bsft,male,18,93.57,18000,70,GAS,Public,College Graduate,Near,Yes,fail
+2022,1,bsme,female,19,88.77,25000,85,STEM,Public,High School,Moderate,Yes,pass
+2022,1,bsit,male,19,96.96,50000,84,STEM,Public,High School,Far,Yes,pass
+2022,1,bshm,female,21,86.93,12000,81,ABM,Public,High School,Moderate,No,fail
+2022,1,bsme,male,19,83.25,25000,96,ABM,Public,Post-Graduate,Moderate,No,fail
+2022,1,bsce,male,17,95.08,25000,80,GAS,Public,High School,Far,No,fail
+2022,1,bsme,male,18,89.44,12000,81,ABM,Public,Elementary,Near,Yes,pass
+2022,1,bsme,male,21,83.91,25000,79,ABM,Private,Elementary,Near,Yes,fail
+2022,1,bsed,female,19,97.95,8000,92,GAS,Public,Post-Graduate,Near,No,pass
+2022,1,bscrim,male,18,94.88,25000,99,STEM,Public,College Graduate,Near,No,pass
+2022,1,bsit,female,20,81.37,25000,83,STEM,Public,College Graduate,Near,Yes,pass
+2022,1,bscome,male,18,86.16,35000,98,STEM,Private,Post-Graduate,Moderate,No,fail
+2022,1,bscome,female,18,93.44,35000,88,TVL,Public,College Graduate,Far,No,fail
+2022,1,bscrim,female,19,87.99,12000,79,TVL,Private,High School,Near,Yes,pass
+2022,1,bsed,female,19,91.62,35000,84,STEM,Private,Elementary,Moderate,Yes,pass
+2022,1,bsed,female,20,87.47,18000,86,TVL,Private,College Graduate,Near,No,pass
+2022,1,bshm,male,18,95.93,50000,69,ABM,Public,Post-Graduate,Far,No,pass
+2022,1,bshm,female,19,82.15,12000,85,GAS,Public,High School,Far,No,pass
+2022,1,bsme,male,20,93.45,12000,82,GAS,Public,College Graduate,Far,No,pass
+2022,1,bsed,male,18,91.52,25000,99,TVL,Public,College Graduate,Far,No,pass
+2022,1,bsce,male,19,90.08,18000,94,GAS,Public,College Graduate,Near,No,pass
+2022,1,bscome,male,18,83.56,18000,95,TVL,Private,High School,Near,No,fail
+2022,1,bsce,male,20,92.84,35000,98,HUMSS,Private,High School,Near,No,pass
+2022,1,bshm,male,20,86.55,25000,89,TVL,Public,High School,Near,No,pass
+2022,1,bsed,male,19,93.3,18000,74,STEM,Public,College Graduate,Moderate,Yes,pass
+2022,1,bsed,male,19,81.19,12000,70,HUMSS,Public,Post-Graduate,Far,No,fail
+2022,1,bscome,male,17,96.23,25000,75,STEM,Public,Elementary,Moderate,No,pass
+2022,1,bit,male,19,86.75,12000,71,HUMSS,Private,Elementary,Near,Yes,pass
+2022,1,bscome,male,19,95.78,18000,76,HUMSS,Public,College Graduate,Near,Yes,fail
+2022,1,bsce,male,18,93.61,50000,80,HUMSS,Public,High School,Near,No,pass
+2022,1,bsft,male,19,83.88,25000,80,GAS,Public,Post-Graduate,Moderate,Yes,fail
+2022,1,bsed,female,19,88.85,50000,70,HUMSS,Private,College Graduate,Moderate,No,pass
+2022,1,bsme,female,19,97.55,8000,77,ABM,Public,Post-Graduate,Moderate,Yes,pass
+2022,1,bsee,female,18,88.93,8000,71,STEM,Public,Post-Graduate,Far,No,fail
+2022,1,bsme,female,21,87.08,25000,74,STEM,Public,Elementary,Moderate,No,pass
+2022,1,bshm,male,18,85.42,18000,85,ABM,Public,High School,Near,Yes,pass
+2022,1,bshm,male,20,92.08,12000,67,HUMSS,Public,High School,Near,No,pass
+2022,1,bit,male,19,97.34,8000,97,TVL,Public,College Graduate,Moderate,Yes,pass
+2022,1,btled,female,18,91.57,12000,92,GAS,Public,Elementary,Near,No,pass
+2022,1,bsee,male,18,94.87,12000,83,GAS,Public,Elementary,Near,No,fail
+2022,1,bsed,male,17,94.87,18000,78,ABM,Public,College Graduate,Far,No,pass
+2022,1,bsft,male,18,86.1,18000,69,HUMSS,Public,High School,Near,No,pass
+2022,1,bshm,female,19,94.18,12000,67,STEM,Public,Post-Graduate,Near,No,fail
+2022,1,bsme,male,19,90.24,8000,96,ABM,Public,High School,Moderate,No,pass
+2022,1,bit,female,20,92.76,25000,76,HUMSS,Public,College Graduate,Near,No,pass
+2022,1,bsed,male,19,90.75,12000,91,ABM,Public,High School,Near,Yes,fail
+2022,1,bsce,male,19,81.36,18000,87,ABM,Public,High School,Far,Yes,fail
+2022,1,bscrim,female,18,93.7,12000,74,TVL,Public,High School,Moderate,No,pass
+2022,1,bsce,male,18,92.96,25000,83,HUMSS,Private,College Graduate,Near,No,pass
+2022,1,bscrim,male,18,95.25,18000,95,STEM,Private,High School,Far,Yes,fail
+2022,1,bsee,female,18,89.22,25000,73,HUMSS,Private,Elementary,Far,No,pass
+2022,1,bsee,male,17,88.05,35000,89,GAS,Private,High School,Moderate,No,pass
+2022,1,bit,male,18,92.72,12000,85,GAS,Private,College Graduate,Moderate,No,pass
+2022,1,bscrim,female,21,94.29,12000,93,HUMSS,Public,Elementary,Near,Yes,fail
+2022,1,bit,male,19,91.2,8000,98,HUMSS,Private,Elementary,Moderate,Yes,pass
+2022,1,bstm,female,19,82.7,25000,69,HUMSS,Public,College Graduate,Far,No,fail
+2022,1,bstm,male,20,92.53,8000,82,TVL,Public,High School,Near,No,pass
+2022,1,bsed,female,18,90.22,12000,72,ABM,Public,Post-Graduate,Moderate,No,pass
+2022,1,bsee,female,19,82.7,25000,90,GAS,Public,Elementary,Near,Yes,fail
+2022,1,btled,male,18,91.57,25000,83,ABM,Public,High School,Near,No,pass
+2022,1,bit,female,21,89.62,35000,71,STEM,Public,High School,Near,No,pass
+2022,1,bit,female,19,91.4,18000,86,TVL,Private,College Graduate,Moderate,No,pass
+2022,1,bscome,female,18,95.89,25000,68,STEM,Public,High School,Near,Yes,fail
+2022,1,bscrim,male,18,97.7,12000,86,GAS,Public,College Graduate,Moderate,Yes,pass
+2022,1,bsme,female,21,90.02,35000,66,STEM,Public,College Graduate,Near,No,pass
+2022,1,bshm,male,20,86.15,12000,92,HUMSS,Public,High School,Moderate,Yes,pass
+2022,1,bshm,female,18,80.13,18000,91,STEM,Public,High School,Moderate,Yes,pass
+2022,1,bsit,female,17,92.83,18000,94,GAS,Public,High School,Far,No,pass
+2022,1,btled,female,20,85.19,25000,78,STEM,Private,College Graduate,Near,No,pass
+2022,1,bscrim,female,18,83.09,18000,78,TVL,Public,High School,Near,No,fail
+2022,1,bscome,male,18,96.06,18000,82,STEM,Public,High School,Moderate,No,pass
+2022,1,bscrim,male,18,81.89,18000,79,HUMSS,Private,Elementary,Moderate,Yes,pass
+2022,1,bsce,male,21,93.03,18000,80,TVL,Public,Post-Graduate,Near,No,pass
+2022,1,btled,female,19,91.08,35000,86,TVL,Public,High School,Near,Yes,pass
+2022,1,bsee,male,19,89.66,8000,72,STEM,Private,Elementary,Near,No,fail
+2022,1,btled,female,18,82.76,8000,74,ABM,Private,High School,Near,No,pass
+2022,1,bscome,female,21,81.46,12000,77,HUMSS,Public,College Graduate,Moderate,Yes,fail
+2022,1,bscome,male,18,85.34,25000,77,STEM,Public,Elementary,Moderate,No,pass
+2022,1,bstm,male,18,97.26,50000,81,ABM,Public,Elementary,Near,Yes,pass
+2022,1,bsit,female,19,84.94,35000,66,TVL,Private,Post-Graduate,Near,No,fail
+2022,1,bsce,male,19,90.85,18000,100,STEM,Public,High School,Moderate,No,pass
+2022,1,bsme,male,18,88.43,18000,73,TVL,Public,Elementary,Far,Yes,fail
+2022,1,bshm,female,19,83.67,18000,87,STEM,Public,High School,Near,No,pass
+2022,1,bsit,female,20,90.18,8000,91,GAS,Public,College Graduate,Near,Yes,pass
+2022,1,bsft,male,20,94.46,25000,100,GAS,Private,High School,Moderate,No,pass
+2022,1,bscome,male,18,89.55,12000,65,STEM,Public,Post-Graduate,Near,Yes,pass
+2022,1,btled,female,19,85.42,18000,90,STEM,Private,High School,Moderate,No,pass
+2022,1,bsit,female,18,85.53,18000,95,TVL,Public,Elementary,Moderate,Yes,fail
+2022,1,bsme,male,18,93.6,12000,69,ABM,Private,Elementary,Moderate,Yes,pass
+2022,1,btled,female,18,83.31,18000,71,TVL,Private,Post-Graduate,Far,Yes,fail
+2022,1,bsme,female,19,86.3,12000,69,TVL,Public,Elementary,Near,Yes,fail
+2022,1,bsce,male,18,93.86,12000,77,HUMSS,Public,High School,Moderate,No,pass
+2022,1,bsme,male,18,84.49,8000,84,GAS,Public,College Graduate,Far,No,fail
+2022,1,bsft,male,18,91.83,12000,97,GAS,Public,Elementary,Moderate,No,pass
+2022,1,bscome,male,18,97.98,18000,68,GAS,Public,High School,Moderate,No,pass
+2022,1,bit,female,21,84.86,18000,74,HUMSS,Public,Elementary,Moderate,Yes,fail
+2022,1,bscrim,male,18,96.25,18000,87,HUMSS,Public,Elementary,Moderate,No,pass
+2022,1,bsce,female,19,84.52,25000,66,HUMSS,Public,College Graduate,Near,Yes,fail
+2022,1,bsme,male,18,85.59,12000,77,STEM,Public,Elementary,Near,No,pass
+2022,1,bsee,male,17,92.2,12000,91,TVL,Public,College Graduate,Near,Yes,pass
+2022,1,bsft,male,19,83.49,18000,98,STEM,Private,High School,Moderate,No,pass
+2022,1,bsft,male,18,95.3,25000,69,TVL,Public,College Graduate,Moderate,No,pass
+2022,1,btled,female,18,80.61,25000,85,TVL,Public,High School,Near,Yes,pass
+2022,1,bit,female,19,85.32,12000,65,GAS,Private,College Graduate,Moderate,Yes,pass
+2022,1,bsit,female,19,85.84,25000,70,STEM,Public,Elementary,Moderate,No,pass
+2022,1,bsce,male,19,96.28,25000,84,STEM,Public,College Graduate,Near,Yes,pass
+2022,1,bstm,female,18,83.08,35000,93,TVL,Public,Post-Graduate,Moderate,Yes,fail
+2022,1,bstm,female,18,90.62,8000,69,ABM,Public,College Graduate,Near,No,pass
+2022,1,bit,female,18,82.41,12000,80,STEM,Public,College Graduate,Moderate,No,fail
+2022,1,bsce,male,17,83.85,18000,68,STEM,Private,High School,Moderate,Yes,fail
+2022,1,bsee,male,18,83.73,25000,84,GAS,Public,College Graduate,Far,No,fail
+2022,1,btled,female,19,94.06,8000,86,GAS,Private,Elementary,Moderate,Yes,pass
+2022,1,bsee,female,20,84.55,18000,71,GAS,Public,High School,Moderate,No,fail
+2022,1,bsft,female,19,83.21,18000,93,HUMSS,Public,Post-Graduate,Moderate,Yes,fail
+2022,1,bsee,female,18,97.05,18000,78,TVL,Public,College Graduate,Near,Yes,pass
+2022,1,bit,male,18,82.2,12000,69,TVL,Public,High School,Moderate,Yes,fail
+2022,1,bsed,female,20,84,18000,92,HUMSS,Public,High School,Moderate,No,pass
+2022,1,bshm,male,19,96.63,12000,65,HUMSS,Public,Elementary,Near,Yes,pass
+2022,1,bsme,female,17,80.56,35000,75,STEM,Private,College Graduate,Near,Yes,pass
+2022,1,btled,female,19,82.15,50000,95,GAS,Public,Elementary,Moderate,No,pass
+2022,1,bscome,female,18,96.15,25000,77,HUMSS,Public,High School,Near,No,pass
+2022,1,bit,female,19,84.98,12000,91,GAS,Private,High School,Moderate,No,pass
+2022,1,bstm,female,20,87.09,35000,70,HUMSS,Public,College Graduate,Moderate,Yes,fail
+2022,1,bit,female,18,97.3,35000,87,ABM,Public,College Graduate,Near,Yes,pass
+2022,1,bsed,female,17,91.32,50000,65,TVL,Private,High School,Near,Yes,pass
+2022,1,btled,male,19,81.89,18000,71,STEM,Public,College Graduate,Moderate,Yes,fail
+2022,1,bscome,male,20,86.09,8000,75,HUMSS,Private,High School,Near,Yes,fail
+2022,1,bshm,female,18,92.28,50000,91,HUMSS,Private,College Graduate,Moderate,No,pass
+2022,1,bsce,male,20,82.92,18000,69,ABM,Public,Post-Graduate,Near,Yes,pass
+2022,1,bsme,male,21,82.09,25000,84,STEM,Public,College Graduate,Moderate,Yes,pass
+2022,1,bsme,female,18,86.09,18000,96,TVL,Private,Elementary,Moderate,No,pass
+2022,1,bscrim,female,18,87.26,50000,69,HUMSS,Public,Elementary,Far,No,pass
+2022,1,bstm,male,20,82.51,8000,93,TVL,Public,College Graduate,Near,No,fail
+2022,1,bsme,female,19,86.23,18000,79,GAS,Private,High School,Near,No,pass
+2022,1,bsme,male,20,96.08,25000,71,ABM,Public,High School,Near,Yes,pass
+2022,1,bit,female,18,85.11,25000,70,HUMSS,Private,Elementary,Far,Yes,fail
+2022,1,bsit,female,19,92.07,18000,79,TVL,Public,College Graduate,Near,No,fail
+2022,1,bsed,female,18,90.22,18000,85,GAS,Private,College Graduate,Near,No,pass
+2022,1,bit,male,18,83.78,8000,66,GAS,Public,College Graduate,Moderate,Yes,fail
+2022,1,btled,female,18,94.2,25000,98,STEM,Public,College Graduate,Near,Yes,fail
+2022,1,bsit,female,18,80.59,25000,90,STEM,Public,High School,Near,No,fail
+2022,1,bsit,male,18,86.32,18000,93,GAS,Public,High School,Far,No,fail
+2022,1,btled,male,20,81.15,18000,90,ABM,Private,College Graduate,Near,Yes,pass
+2022,1,bscrim,male,20,87.11,8000,93,GAS,Private,High School,Moderate,Yes,pass
+2022,1,bscrim,female,19,94.8,18000,88,ABM,Private,High School,Near,Yes,pass
+2022,1,bscome,male,19,91.72,18000,77,GAS,Public,High School,Near,Yes,pass
+2022,1,bsft,male,18,97.85,12000,93,HUMSS,Public,High School,Far,No,pass
+2022,1,bit,female,18,90.64,35000,100,TVL,Private,High School,Moderate,No,pass
+2022,1,bsft,female,19,84.21,35000,66,TVL,Public,College Graduate,Far,No,pass
+2022,1,bsit,male,18,94.67,8000,66,STEM,Public,Post-Graduate,Near,No,pass
+2022,1,bsee,male,17,93.93,18000,100,HUMSS,Public,High School,Moderate,No,pass
+2022,1,bsee,male,18,93.73,35000,90,HUMSS,Public,High School,Moderate,No,fail
+2022,1,bscrim,female,20,92.85,35000,65,ABM,Private,College Graduate,Moderate,No,pass
+2022,1,bsed,female,19,84.99,25000,88,HUMSS,Public,High School,Near,Yes,pass
+2022,1,bshm,male,18,96.91,25000,72,ABM,Public,High School,Far,No,pass
+2022,1,bstm,female,18,87.27,18000,74,HUMSS,Public,College Graduate,Near,No,fail
+2022,1,btled,female,17,93.84,35000,79,HUMSS,Public,High School,Far,Yes,fail
+2022,1,bsme,female,18,88.95,25000,75,HUMSS,Public,High School,Moderate,No,fail
+2022,1,bsit,male,18,82.51,12000,88,STEM,Public,College Graduate,Far,Yes,pass
+2022,1,bsit,male,19,81.58,18000,73,ABM,Public,College Graduate,Moderate,No,pass
+2022,1,bshm,female,18,93.02,8000,81,GAS,Public,Elementary,Near,Yes,pass
+2022,1,bscome,female,18,81.23,12000,73,GAS,Public,College Graduate,Far,Yes,fail
+2022,1,bit,female,18,92.53,18000,92,HUMSS,Private,High School,Near,No,fail
+2022,1,bit,male,18,80.78,50000,85,HUMSS,Public,High School,Near,No,fail
+2022,1,bit,male,18,84.55,25000,70,GAS,Private,Elementary,Moderate,Yes,pass
+2022,1,bsit,female,19,92.74,8000,97,HUMSS,Public,High School,Moderate,Yes,pass
+2022,1,bscrim,male,18,93.22,12000,99,HUMSS,Private,Elementary,Near,Yes,pass
+2022,1,bstm,female,18,86.16,12000,97,TVL,Public,Post-Graduate,Near,No,fail
+2022,1,bit,male,18,93.14,12000,71,GAS,Public,High School,Near,No,pass
+2022,1,bsee,female,19,87.22,18000,99,GAS,Public,Elementary,Moderate,No,pass
+2022,1,bscome,male,18,92.81,12000,67,TVL,Public,High School,Near,Yes,fail
+2022,1,bscome,female,20,82.26,25000,71,TVL,Public,High School,Far,No,fail
+2022,1,bsft,male,18,88.74,8000,72,ABM,Public,College Graduate,Moderate,No,pass
+2022,1,bsit,female,18,96.96,18000,97,ABM,Public,College Graduate,Moderate,No,pass
+2022,1,bsed,male,19,88.47,18000,81,TVL,Private,College Graduate,Near,No,pass
+2022,1,btled,male,18,94.55,8000,87,ABM,Public,High School,Near,No,fail
+2022,1,btled,male,17,82.26,12000,79,GAS,Public,High School,Near,Yes,fail
+2022,1,bscrim,male,18,80.85,12000,89,ABM,Private,Elementary,Moderate,No,pass
+2022,1,bsit,male,18,96.13,12000,81,HUMSS,Private,High School,Near,No,pass
+2022,1,bsed,female,17,86.49,8000,66,STEM,Private,College Graduate,Moderate,Yes,fail
+2022,1,bsee,female,18,84.06,12000,96,GAS,Public,High School,Moderate,No,fail
+2022,1,btled,female,19,86.25,35000,91,ABM,Private,High School,Moderate,Yes,pass
+2022,1,bsee,male,18,80.09,18000,70,STEM,Public,High School,Moderate,No,fail
+2022,1,bsed,female,20,97.17,25000,89,GAS,Public,High School,Far,Yes,pass
+2022,1,bscrim,female,19,82.98,18000,83,GAS,Public,Post-Graduate,Far,No,fail
+2022,1,bstm,female,18,88.07,25000,72,ABM,Public,Post-Graduate,Moderate,No,pass
+2022,1,bsft,male,21,81.5,8000,77,STEM,Public,College Graduate,Moderate,No,fail
+2022,1,bsee,female,18,92.94,25000,65,STEM,Public,College Graduate,Moderate,No,pass
+2022,1,bsed,male,19,85.13,18000,89,HUMSS,Private,College Graduate,Far,Yes,fail
+2022,1,bscome,male,18,84.46,25000,84,HUMSS,Public,High School,Moderate,Yes,fail
+2022,1,bsme,female,20,91.2,12000,85,HUMSS,Public,High School,Near,Yes,pass
+2022,1,bsce,male,18,92.59,18000,93,HUMSS,Public,High School,Moderate,Yes,pass
+2022,1,bsee,female,17,90.08,12000,100,GAS,Public,Post-Graduate,Moderate,No,pass
+2022,1,bscome,male,20,95.98,18000,89,HUMSS,Public,Elementary,Moderate,No,fail
+2022,1,bsft,male,18,88.57,18000,89,STEM,Public,Elementary,Far,Yes,pass
+2022,1,bsit,female,18,88.52,25000,74,STEM,Public,College Graduate,Moderate,No,fail
+2022,1,bsee,female,18,83.54,35000,67,GAS,Public,College Graduate,Far,No,fail
+2022,1,bsft,male,20,83.64,12000,89,TVL,Public,High School,Near,No,fail
+2022,1,bsee,female,17,97.66,25000,78,STEM,Public,High School,Near,No,pass
+2022,1,bsed,male,18,91.67,12000,84,TVL,Public,High School,Near,No,fail
+2022,1,bstm,male,19,87.3,18000,84,STEM,Private,High School,Near,Yes,pass
+2022,1,bsme,male,18,84.8,18000,92,ABM,Public,Post-Graduate,Near,Yes,fail
+2022,1,bstm,male,19,94.75,12000,84,TVL,Public,Elementary,Far,Yes,pass
+2022,1,bsit,female,18,93.14,35000,79,GAS,Public,Elementary,Near,No,pass
+2022,1,btled,female,18,97.02,12000,96,TVL,Public,High School,Near,No,pass
+2022,1,bscrim,male,18,82.98,8000,93,ABM,Public,Elementary,Moderate,No,fail
+2022,1,bsft,male,20,90.31,18000,67,STEM,Private,High School,Near,No,pass
+2022,1,bstm,male,20,90.15,25000,66,TVL,Public,College Graduate,Moderate,Yes,pass
+2022,1,bsee,female,19,90.54,18000,82,STEM,Public,College Graduate,Near,No,pass
+2022,1,bsed,male,18,91.91,18000,70,GAS,Public,College Graduate,Moderate,No,pass
+2022,1,bshm,male,18,81.78,12000,97,GAS,Private,Post-Graduate,Near,No,pass
+2022,1,bit,female,18,89.16,18000,80,GAS,Public,High School,Far,Yes,fail
+2022,1,bstm,female,18,81.58,35000,71,STEM,Public,College Graduate,Far,No,fail
+2022,1,bit,male,18,89.46,25000,85,GAS,Private,High School,Moderate,No,pass
+2022,1,bsce,female,19,87.66,18000,74,HUMSS,Public,High School,Moderate,Yes,pass
+2022,1,bsed,male,19,92.91,8000,77,TVL,Public,Elementary,Far,No,fail
+2022,1,btled,female,20,89.18,18000,100,TVL,Public,Elementary,Moderate,Yes,pass
+2022,1,bsce,male,20,81.64,18000,83,HUMSS,Public,College Graduate,Near,Yes,fail
+2022,1,btled,male,19,82.87,35000,98,STEM,Private,High School,Moderate,Yes,pass
+2022,1,bscome,male,19,86.47,18000,93,TVL,Public,College Graduate,Near,No,fail
+2022,1,bit,female,19,86.12,12000,87,HUMSS,Public,College Graduate,Moderate,Yes,pass
+2022,1,bshm,female,17,80.64,8000,76,HUMSS,Public,High School,Far,No,fail
+2022,1,bstm,female,18,83.04,8000,93,ABM,Private,College Graduate,Moderate,No,fail
+2022,1,bsit,male,18,90.76,12000,99,HUMSS,Private,High School,Near,No,pass
+2022,1,bsce,male,17,83.08,12000,77,STEM,Private,College Graduate,Near,No,fail
+2022,1,bsit,male,20,87.8,8000,72,STEM,Public,High School,Near,No,pass
+2022,1,bsee,female,19,82.89,50000,67,GAS,Public,High School,Far,No,fail
+2022,1,bsee,male,20,85.63,8000,92,GAS,Private,College Graduate,Moderate,No,pass
+2022,1,bsit,female,19,87.4,8000,66,GAS,Public,Elementary,Moderate,No,fail
+2022,1,bscrim,male,19,93.19,8000,65,GAS,Public,College Graduate,Near,No,pass
+2022,1,bsme,male,20,85.26,50000,65,ABM,Public,College Graduate,Near,No,fail
+2022,1,bstm,male,18,96.52,8000,69,TVL,Public,Post-Graduate,Near,Yes,pass
+2022,1,bstm,female,18,93.56,12000,86,STEM,Public,High School,Near,No,pass
+2022,1,btled,male,19,96.81,8000,74,ABM,Public,Post-Graduate,Moderate,Yes,pass
+2022,1,bscrim,female,17,84.11,8000,77,TVL,Private,College Graduate,Moderate,No,pass
+2022,1,bsft,female,18,93.73,50000,97,HUMSS,Public,High School,Moderate,Yes,pass
+2022,1,bscrim,female,18,81.03,25000,70,GAS,Public,High School,Moderate,No,fail
+2022,1,bstm,female,19,85.47,18000,91,GAS,Public,College Graduate,Moderate,Yes,fail
+2022,1,bsed,male,19,90.18,18000,77,STEM,Public,Post-Graduate,Near,Yes,pass
+2022,1,bstm,male,20,84.27,12000,82,TVL,Private,College Graduate,Moderate,No,pass
+2022,1,bit,male,20,94.47,12000,98,STEM,Private,High School,Moderate,No,pass
+2022,1,btled,male,18,81.54,50000,69,STEM,Public,High School,Near,No,fail
+2022,1,bit,male,20,81.23,25000,84,HUMSS,Public,Post-Graduate,Near,No,fail
+2022,1,bsft,male,18,84.13,25000,95,GAS,Private,High School,Moderate,No,pass
+2022,1,bsed,female,18,89.92,35000,89,STEM,Public,High School,Moderate,No,pass
+2022,1,bsit,male,20,93.11,35000,65,STEM,Public,High School,Far,Yes,pass
+2022,1,bsce,male,18,72.26,18000,51,ABM,Private,High School,Far,No,fail
+2022,1,bsme,female,18,74.3,12000,47,HUMSS,Public,College Graduate,Near,No,fail
+2022,1,bstm,female,18,75.67,8000,45,STEM,Private,High School,Near,Yes,fail
+2022,1,bscrim,female,19,75.47,35000,59,ABM,Public,College Graduate,Near,No,fail
+2022,1,bscrim,female,18,72.7,12000,62,STEM,Public,Elementary,Far,No,fail
+2022,1,bsft,male,18,77.43,25000,49,STEM,Public,High School,Moderate,No,fail
+2022,1,bsme,female,19,69.46,35000,65,ABM,Private,High School,Far,Yes,fail
+2022,1,bshm,male,21,74.26,8000,62,HUMSS,Public,High School,Near,Yes,fail
+2022,1,bit,male,20,69.56,18000,42,STEM,Private,High School,Near,No,fail
+2022,1,bstm,male,21,74.65,12000,41,STEM,Public,College Graduate,Far,Yes,fail
+2022,1,bshm,male,18,76.26,12000,62,HUMSS,Public,High School,Moderate,Yes,fail
+2022,1,bsce,female,18,73.84,8000,51,ABM,Public,College Graduate,Near,No,fail
+2022,1,bsee,female,17,76.17,35000,54,TVL,Public,Elementary,Moderate,No,fail
+2023,1,bsed,female,19,93.63,18000,87,GAS,Public,College Graduate,Moderate,No,pass
+2023,1,bsee,female,19,95.41,12000,76,STEM,Public,College Graduate,Moderate,No,fail
+2023,1,bsed,male,18,87.64,25000,85,STEM,Public,Post-Graduate,Moderate,No,pass
+2023,1,bsce,female,20,91.36,25000,97,STEM,Public,Elementary,Moderate,Yes,pass
+2023,1,bstm,male,18,97.29,18000,77,GAS,Public,College Graduate,Near,No,pass
+2023,1,bsft,male,18,80.06,50000,87,STEM,Public,High School,Moderate,No,pass
+2023,1,bsit,male,20,91.07,8000,96,STEM,Public,High School,Far,Yes,fail
+2023,1,bsft,male,19,83.44,12000,94,TVL,Private,High School,Far,No,fail
+2023,1,bsee,female,19,94.01,18000,75,STEM,Public,College Graduate,Near,No,pass
+2023,1,bscrim,male,19,88.76,12000,73,HUMSS,Public,High School,Moderate,No,pass
+2023,1,bsed,female,20,82.37,25000,77,ABM,Private,High School,Moderate,Yes,fail
+2023,1,bsed,female,20,94.67,12000,77,HUMSS,Public,High School,Near,No,pass
+2023,1,bsed,male,18,89.53,25000,88,STEM,Public,Elementary,Near,No,pass
+2023,1,bscrim,male,21,90.46,25000,75,STEM,Public,High School,Near,Yes,pass
+2023,1,bstm,female,18,93.72,25000,77,STEM,Private,College Graduate,Far,No,pass
+2023,1,bstm,male,20,92.8,25000,87,GAS,Private,Elementary,Moderate,No,pass
+2023,1,bsed,female,18,88.33,8000,98,HUMSS,Private,College Graduate,Far,No,pass
+2023,1,bsft,male,18,90.67,12000,98,HUMSS,Public,College Graduate,Moderate,Yes,pass
+2023,1,bscrim,male,20,93.23,25000,89,STEM,Private,High School,Moderate,No,pass
+2023,1,bsft,male,19,90.97,12000,77,GAS,Public,College Graduate,Far,No,fail
+2023,1,bsme,male,18,87.6,18000,96,GAS,Private,College Graduate,Near,Yes,pass
+2023,1,bsme,female,18,83.25,35000,88,STEM,Public,Post-Graduate,Near,No,pass
+2023,1,bsed,male,20,83.05,8000,78,TVL,Private,High School,Near,Yes,pass
+2023,1,bsme,female,20,80.82,25000,98,GAS,Public,College Graduate,Moderate,No,pass
+2023,1,bsed,female,19,96.83,12000,76,STEM,Public,High School,Moderate,No,fail
+2023,1,bsee,female,18,88.28,18000,83,ABM,Private,College Graduate,Moderate,No,pass
+2023,1,bscome,male,19,86.13,50000,87,TVL,Public,Elementary,Far,No,fail
+2023,1,bstm,female,19,85.9,35000,75,TVL,Private,College Graduate,Near,Yes,fail
+2023,1,bsft,male,17,96.61,12000,65,TVL,Public,High School,Near,No,pass
+2023,1,bsce,male,19,84.79,25000,76,TVL,Public,High School,Near,Yes,fail
+2023,1,bstm,female,18,82.88,18000,74,ABM,Public,College Graduate,Moderate,No,fail
+2023,1,bscome,male,19,84.1,18000,100,TVL,Public,High School,Moderate,No,fail
+2023,1,bsft,female,18,87.03,12000,72,STEM,Public,High School,Moderate,No,fail
+2023,1,bscome,female,19,93.42,35000,65,TVL,Public,High School,Far,No,fail
+2023,1,bsft,female,19,87.64,8000,92,GAS,Public,Post-Graduate,Near,Yes,fail
+2023,1,bscrim,male,17,87.16,8000,82,HUMSS,Public,High School,Near,No,pass
+2023,1,bscome,female,18,95.3,35000,71,STEM,Private,Post-Graduate,Far,No,pass
+2023,1,bshm,female,20,87.35,18000,79,GAS,Public,College Graduate,Far,Yes,fail
+2023,1,bit,male,17,90.86,25000,73,TVL,Private,Elementary,Moderate,Yes,pass
+2023,1,bsme,male,19,85.93,18000,71,GAS,Public,Elementary,Near,No,fail
+2023,1,bsft,female,19,86.33,25000,85,HUMSS,Public,College Graduate,Near,Yes,fail
+2023,1,bscome,female,20,86.98,12000,88,GAS,Public,College Graduate,Near,Yes,fail
+2023,1,btled,male,20,80.22,12000,73,HUMSS,Public,Elementary,Near,No,fail
+2023,1,bsft,female,18,91.71,25000,95,ABM,Public,High School,Near,No,fail
+2023,1,btled,male,19,88.69,18000,70,ABM,Public,Elementary,Near,Yes,fail
+2023,1,bscrim,female,17,93.87,18000,66,ABM,Public,High School,Moderate,Yes,fail
+2023,1,btled,male,18,91.96,50000,90,ABM,Public,Post-Graduate,Near,No,pass
+2023,1,bsft,female,17,83.52,12000,90,ABM,Public,College Graduate,Near,No,fail
+2023,1,bsed,male,19,89.18,12000,77,GAS,Public,Post-Graduate,Moderate,Yes,fail
+2023,1,bstm,female,20,83.03,50000,97,STEM,Public,High School,Moderate,Yes,pass
+2023,1,bsee,female,20,93.77,8000,70,GAS,Public,High School,Moderate,No,pass
+2023,1,bscrim,male,19,92.76,25000,96,ABM,Public,College Graduate,Far,Yes,pass
+2023,1,bshm,male,18,80.63,12000,70,STEM,Public,Elementary,Far,No,fail
+2023,1,bsee,male,17,91.7,25000,97,GAS,Public,College Graduate,Moderate,No,fail
+2023,1,bshm,female,17,80.35,8000,71,GAS,Public,High School,Far,No,pass
+2023,1,bsft,female,19,88.47,50000,92,ABM,Public,High School,Near,No,pass
+2023,1,bshm,male,18,94.19,12000,68,GAS,Public,High School,Moderate,No,fail
+2023,1,bshm,female,19,88.28,18000,66,GAS,Public,High School,Far,Yes,fail
+2023,1,bsee,female,21,94.75,50000,92,GAS,Private,Post-Graduate,Near,Yes,fail
+2023,1,btled,male,21,89.62,8000,93,ABM,Public,Elementary,Near,No,fail
+2023,1,bshm,female,21,87.77,18000,75,HUMSS,Public,High School,Far,No,pass
+2023,1,bsft,male,19,91.54,12000,70,ABM,Public,High School,Moderate,No,pass
+2023,1,bsft,female,17,87.95,18000,65,STEM,Public,High School,Moderate,No,pass
+2023,1,bscome,male,18,92.37,25000,99,HUMSS,Public,Elementary,Far,Yes,fail
+2023,1,btled,female,18,88.32,25000,89,TVL,Public,High School,Near,Yes,pass
+2023,1,bshm,male,18,81.84,12000,66,STEM,Private,College Graduate,Far,No,fail
+2023,1,bsee,male,19,85.88,12000,85,ABM,Public,Elementary,Moderate,Yes,pass
+2023,1,bscome,female,19,89.05,25000,94,GAS,Public,College Graduate,Near,No,pass
+2023,1,bsme,female,18,82.94,18000,91,STEM,Public,High School,Near,No,pass
+2023,1,btled,male,19,88.91,25000,96,TVL,Public,Post-Graduate,Moderate,Yes,fail
+2023,1,bshm,male,19,97.3,18000,95,ABM,Private,High School,Moderate,Yes,pass
+2023,1,bstm,male,18,87.21,35000,91,HUMSS,Public,High School,Near,Yes,pass
+2023,1,bsce,female,18,86.97,18000,97,GAS,Public,High School,Far,No,fail
+2023,1,bsed,female,20,89.95,18000,72,STEM,Public,High School,Moderate,No,pass
+2023,1,bsed,female,17,83.41,18000,86,GAS,Private,Post-Graduate,Near,Yes,fail
+2023,1,bsed,female,19,86.3,18000,69,GAS,Public,College Graduate,Moderate,Yes,pass
+2023,1,bstm,male,18,82.46,18000,77,ABM,Public,College Graduate,Far,Yes,fail
+2023,1,bshm,male,18,86.1,18000,88,HUMSS,Private,High School,Moderate,Yes,fail
+2023,1,bsit,male,19,96.8,50000,86,ABM,Public,Elementary,Moderate,No,pass
+2023,1,bshm,female,18,87.03,12000,81,GAS,Public,College Graduate,Near,No,pass
+2023,1,bshm,male,20,84.56,18000,70,ABM,Public,Post-Graduate,Near,Yes,fail
+2023,1,bsee,female,18,81.47,35000,98,TVL,Public,High School,Moderate,Yes,pass
+2023,1,bsee,female,18,96.23,12000,75,TVL,Public,High School,Moderate,Yes,pass
+2023,1,bstm,female,19,95.46,12000,85,STEM,Public,Elementary,Near,No,pass
+2023,1,bsme,female,17,86.07,8000,78,GAS,Public,College Graduate,Near,No,pass
+2023,1,bit,male,18,90.7,25000,82,GAS,Public,College Graduate,Moderate,Yes,fail
+2023,1,bstm,male,19,92.27,12000,85,GAS,Public,Elementary,Near,Yes,pass
+2023,1,bshm,female,18,94.63,8000,96,TVL,Public,High School,Near,No,pass
+2023,1,bsed,female,19,82.45,18000,75,HUMSS,Public,High School,Moderate,No,fail
+2023,1,bstm,female,18,89.06,18000,81,TVL,Private,High School,Far,Yes,pass
+2023,1,bsit,female,18,95.47,25000,76,GAS,Private,College Graduate,Moderate,No,pass
+2023,1,bsee,female,20,95.75,35000,98,STEM,Public,High School,Near,No,pass
+2023,1,bsce,female,18,93.97,12000,70,TVL,Private,Elementary,Far,No,fail
+2023,1,bsft,female,20,96.74,8000,95,STEM,Public,High School,Moderate,Yes,pass
+2023,1,bsed,male,18,88.31,18000,78,HUMSS,Private,High School,Moderate,No,pass
+2023,1,bsft,female,20,90.48,25000,73,ABM,Public,College Graduate,Moderate,No,pass
+2023,1,bsee,female,18,97.14,12000,83,STEM,Public,High School,Near,No,fail
+2023,1,bit,male,19,96.53,25000,75,TVL,Public,High School,Far,No,fail
+2023,1,bstm,male,19,91.83,18000,88,STEM,Private,Elementary,Moderate,No,fail
+2023,1,bsce,male,19,96.77,35000,69,HUMSS,Private,High School,Moderate,No,fail
+2023,1,bsed,female,17,88.62,8000,68,GAS,Private,Post-Graduate,Near,No,fail
+2023,1,bsit,female,18,88.62,35000,87,GAS,Private,High School,Near,Yes,pass
+2023,1,bsce,male,19,93.28,18000,92,TVL,Private,Elementary,Moderate,No,pass
+2023,1,bsft,male,19,96.82,8000,72,TVL,Public,High School,Moderate,No,pass
+2023,1,bsed,male,18,82.16,35000,79,HUMSS,Public,High School,Moderate,Yes,pass
+2023,1,bsee,male,17,86.9,18000,73,STEM,Public,Post-Graduate,Moderate,No,fail
+2023,1,bsce,male,18,95.28,8000,95,GAS,Public,High School,Near,No,fail
+2023,1,btled,female,18,86.03,8000,81,STEM,Public,College Graduate,Far,Yes,fail
+2023,1,bshm,female,19,95.1,12000,65,TVL,Private,High School,Far,Yes,fail
+2023,1,bshm,female,19,81.76,12000,77,ABM,Private,College Graduate,Moderate,Yes,fail
+2023,1,bsme,male,20,96.86,35000,88,GAS,Public,Elementary,Moderate,Yes,fail
+2023,1,bsed,male,19,85.33,18000,94,TVL,Public,Post-Graduate,Far,No,fail
+2023,1,bsed,male,18,83.32,25000,89,HUMSS,Public,High School,Moderate,Yes,pass
+2023,1,bshm,male,20,88.77,50000,84,TVL,Public,College Graduate,Near,No,fail
+2023,1,bsme,male,18,80.42,25000,72,TVL,Public,Elementary,Moderate,Yes,fail
+2023,1,bscrim,female,18,84.35,25000,68,STEM,Public,College Graduate,Near,Yes,fail
+2023,1,bstm,male,19,85.2,12000,93,TVL,Private,High School,Moderate,No,fail
+2023,1,bsit,female,19,80.82,35000,92,GAS,Public,High School,Near,No,fail
+2023,1,bstm,female,18,92.21,25000,75,ABM,Public,College Graduate,Near,Yes,pass
+2023,1,bsce,male,18,96.58,18000,69,HUMSS,Public,Post-Graduate,Near,No,pass
+2023,1,bsce,female,19,93.08,18000,73,TVL,Private,Post-Graduate,Near,No,pass
+2023,1,bscrim,female,21,82.35,50000,72,ABM,Private,High School,Far,No,fail
+2023,1,bsit,female,20,97.99,25000,70,HUMSS,Public,High School,Far,No,pass
+2023,1,bsft,male,18,89.77,12000,95,STEM,Private,High School,Moderate,Yes,pass
+2023,1,bsee,female,20,86.88,12000,88,TVL,Public,High School,Near,No,fail
+2023,1,bsee,male,17,90.63,18000,77,STEM,Public,Elementary,Near,No,pass
+2023,1,bsed,female,18,97.97,8000,99,TVL,Private,High School,Near,No,pass
+2023,1,bshm,male,18,91.8,12000,91,GAS,Private,High School,Near,Yes,fail
+2023,1,bsme,female,20,83.09,50000,86,GAS,Public,High School,Near,Yes,fail
+2023,1,bstm,female,19,89.1,25000,65,TVL,Public,Post-Graduate,Moderate,Yes,fail
+2023,1,bsce,male,18,90.06,18000,73,HUMSS,Public,College Graduate,Moderate,Yes,fail
+2023,1,bsce,male,19,93.68,35000,89,TVL,Private,High School,Moderate,No,pass
+2023,1,bit,female,19,92.18,25000,69,ABM,Public,College Graduate,Far,No,pass
+2023,1,bsft,female,21,89.03,18000,96,TVL,Public,Elementary,Near,No,pass
+2023,1,btled,male,19,80.49,25000,78,HUMSS,Private,College Graduate,Moderate,No,pass
+2023,1,bsce,male,19,93.63,8000,96,ABM,Public,High School,Near,No,pass
+2023,1,bit,female,19,95.98,12000,98,TVL,Public,College Graduate,Near,No,pass
+2023,1,bsce,male,18,95.17,35000,80,HUMSS,Public,Elementary,Near,No,pass
+2023,1,bsme,female,18,96.1,50000,66,TVL,Public,High School,Moderate,No,pass
+2023,1,bsee,female,18,90.34,25000,90,ABM,Public,Elementary,Far,Yes,pass
+2023,1,bsce,female,18,97.75,50000,71,HUMSS,Private,College Graduate,Moderate,Yes,pass
+2023,1,bscome,female,18,93.99,25000,68,HUMSS,Private,High School,Near,Yes,pass
+2023,1,bshm,female,20,92.59,12000,87,STEM,Public,Post-Graduate,Moderate,Yes,pass
+2023,1,bstm,male,18,91.12,12000,80,STEM,Public,Elementary,Moderate,Yes,pass
+2023,1,bsft,male,18,88.58,8000,86,GAS,Public,Elementary,Near,Yes,fail
+2023,1,bsit,male,20,89.49,12000,97,STEM,Private,High School,Far,No,pass
+2023,1,bscrim,male,19,95.29,35000,89,GAS,Public,Post-Graduate,Moderate,Yes,pass
+2023,1,bshm,male,20,87.72,12000,91,HUMSS,Private,High School,Near,No,pass
+2023,1,bsce,female,18,80.73,8000,78,GAS,Public,College Graduate,Near,No,fail
+2023,1,bit,female,18,91.18,12000,87,STEM,Public,College Graduate,Moderate,Yes,pass
+2023,1,bsme,male,18,88.7,12000,86,ABM,Public,High School,Near,No,fail
+2023,1,btled,male,18,86.8,8000,80,GAS,Public,Elementary,Near,Yes,fail
+2023,1,bshm,male,19,84.12,12000,89,HUMSS,Private,High School,Moderate,Yes,pass
+2023,1,bsft,male,19,82.02,12000,95,TVL,Public,College Graduate,Moderate,No,fail
+2023,1,bsed,male,18,83.67,12000,90,HUMSS,Private,Post-Graduate,Moderate,No,pass
+2023,1,bsme,male,20,95.89,18000,68,ABM,Private,Post-Graduate,Moderate,Yes,fail
+2023,1,bscome,male,19,82.91,8000,73,HUMSS,Private,High School,Moderate,No,pass
+2023,1,bsce,female,18,81.76,18000,77,TVL,Private,College Graduate,Moderate,No,fail
+2023,1,bsee,female,17,88.57,8000,80,STEM,Public,College Graduate,Near,No,fail
+2023,1,bstm,female,20,89.92,18000,82,TVL,Private,High School,Far,No,pass
+2023,1,bsme,female,18,97.72,18000,75,TVL,Public,Elementary,Moderate,No,pass
+2023,1,bscrim,female,20,84.71,12000,68,STEM,Private,Elementary,Near,No,fail
+2023,1,bsme,male,19,80.99,25000,92,ABM,Public,College Graduate,Moderate,No,fail
+2023,1,bsme,female,19,89.89,25000,81,HUMSS,Public,High School,Moderate,No,pass
+2023,1,bsce,female,20,83.83,35000,82,STEM,Public,High School,Near,No,pass
+2023,1,btled,male,17,97.92,18000,95,TVL,Private,High School,Moderate,Yes,pass
+2023,1,bit,female,18,94.27,12000,88,TVL,Private,Post-Graduate,Near,No,pass
+2023,1,bscome,male,18,87.89,18000,98,ABM,Public,College Graduate,Far,No,pass
+2023,1,bit,female,18,97.05,25000,69,GAS,Private,Elementary,Near,No,pass
+2023,1,bsit,female,20,80.15,25000,73,GAS,Public,High School,Moderate,No,fail
+2023,1,bsce,male,19,85.61,18000,78,HUMSS,Public,College Graduate,Near,No,pass
+2023,1,bsit,female,17,91.6,18000,83,TVL,Private,College Graduate,Far,No,fail
+2023,1,bstm,male,18,83.12,18000,93,STEM,Public,Elementary,Moderate,No,pass
+2023,1,bsit,female,20,96.05,12000,66,HUMSS,Public,High School,Moderate,No,pass
+2023,1,bsce,male,18,80.88,18000,68,TVL,Public,Post-Graduate,Far,No,fail
+2023,1,bstm,male,19,96.04,50000,67,GAS,Public,College Graduate,Far,Yes,fail
+2023,1,bit,female,18,91.58,8000,86,STEM,Public,Post-Graduate,Moderate,Yes,pass
+2023,1,bstm,male,19,92.66,18000,77,ABM,Public,High School,Moderate,No,pass
+2023,1,btled,female,18,86.33,35000,99,STEM,Public,College Graduate,Moderate,No,pass
+2023,1,bstm,male,18,94.64,35000,93,HUMSS,Private,Elementary,Moderate,Yes,pass
+2023,1,btled,male,18,97.78,35000,85,STEM,Private,Elementary,Near,No,pass
+2023,1,bscrim,male,19,87.42,18000,100,GAS,Public,College Graduate,Near,No,pass
+2023,1,bsce,male,20,83.19,25000,93,TVL,Public,High School,Moderate,Yes,fail
+2023,1,bsit,female,19,84.92,8000,78,GAS,Public,College Graduate,Near,Yes,fail
+2023,1,bsee,female,19,93.94,12000,70,STEM,Private,High School,Moderate,Yes,pass
+2023,1,bstm,male,20,96.68,35000,85,GAS,Public,College Graduate,Moderate,Yes,pass
+2023,1,bshm,male,18,81.72,12000,93,GAS,Public,Post-Graduate,Near,No,pass
+2023,1,bsce,female,21,97.8,18000,89,HUMSS,Public,High School,Near,No,pass
+2023,1,bscome,male,20,90.03,18000,82,TVL,Public,Elementary,Moderate,No,pass
+2023,1,bscome,female,20,83.99,8000,76,GAS,Public,College Graduate,Near,Yes,fail
+2023,1,bscrim,female,19,85.8,18000,96,STEM,Private,College Graduate,Moderate,No,pass
+2023,1,bscome,female,19,89.58,25000,92,ABM,Private,College Graduate,Near,Yes,pass
+2023,1,bit,female,19,92.9,35000,79,GAS,Public,High School,Moderate,Yes,pass
+2023,1,bscrim,male,19,82.37,18000,96,HUMSS,Public,High School,Moderate,Yes,fail
+2023,1,bshm,female,19,83.79,35000,67,STEM,Private,Elementary,Moderate,No,pass
+2023,1,bsce,female,18,96.74,18000,87,HUMSS,Public,Elementary,Near,No,fail
+2023,1,bsee,male,20,97.64,35000,93,STEM,Private,Post-Graduate,Moderate,No,pass
+2023,1,bsee,female,17,88.47,18000,95,TVL,Private,High School,Moderate,No,pass
+2023,1,bsme,female,18,80.14,18000,77,HUMSS,Public,Post-Graduate,Moderate,No,fail
+2023,1,bsee,female,19,94.24,35000,73,GAS,Public,High School,Near,No,fail
+2023,1,bsme,female,19,92.7,12000,75,STEM,Public,High School,Far,Yes,pass
+2023,1,bscrim,male,18,94.12,18000,78,STEM,Public,Post-Graduate,Near,Yes,fail
+2023,1,bshm,female,18,93.75,12000,96,GAS,Public,High School,Moderate,No,pass
+2023,1,bsee,male,17,92.09,18000,85,GAS,Public,High School,Near,No,pass
+2023,1,bsee,male,20,83.21,25000,94,TVL,Public,Elementary,Moderate,No,fail
+2023,1,bscrim,female,17,86.21,12000,92,TVL,Private,Elementary,Moderate,No,pass
+2023,1,bsft,female,18,96.8,25000,75,HUMSS,Public,Elementary,Moderate,No,pass
+2023,1,bit,female,18,97.14,8000,82,TVL,Public,Post-Graduate,Moderate,No,pass
+2023,1,bsft,male,18,88.23,25000,71,ABM,Public,College Graduate,Far,No,fail
+2023,1,bit,male,20,94.04,8000,67,ABM,Private,Elementary,Far,Yes,pass
+2023,1,bstm,male,20,84.83,25000,78,STEM,Public,High School,Moderate,Yes,fail
+2023,1,bscrim,female,19,94.17,12000,91,HUMSS,Private,College Graduate,Near,No,pass
+2023,1,bsee,male,18,83.35,35000,94,GAS,Public,College Graduate,Near,No,fail
+2023,1,bsed,female,19,91.1,25000,82,GAS,Public,High School,Moderate,No,fail
+2023,1,bit,male,19,91.65,35000,76,GAS,Public,High School,Far,Yes,fail
+2023,1,bscome,female,18,92.92,8000,73,STEM,Public,Elementary,Far,No,fail
+2023,1,bit,male,19,89.53,18000,78,ABM,Private,Elementary,Near,Yes,pass
+2023,1,bsme,female,18,85.23,50000,74,ABM,Public,High School,Near,No,fail
+2023,1,bscrim,female,17,86.85,25000,74,GAS,Private,High School,Moderate,Yes,pass
+2023,1,bsft,female,18,92.75,8000,68,STEM,Private,Post-Graduate,Near,No,fail
+2023,1,bsed,male,19,80.49,25000,99,TVL,Private,High School,Near,No,pass
+2023,1,bsit,female,21,91.96,8000,68,STEM,Public,High School,Near,Yes,pass
+2023,1,bsee,male,20,82.03,12000,76,STEM,Public,High School,Near,No,pass
+2023,1,bsee,male,20,84.9,25000,88,TVL,Public,High School,Near,No,pass
+2023,1,bsit,male,18,88.32,12000,84,STEM,Public,College Graduate,Moderate,No,pass
+2023,1,bsce,male,18,92.71,25000,73,GAS,Public,High School,Far,Yes,pass
+2023,1,bstm,male,19,94.52,8000,100,HUMSS,Public,Elementary,Far,No,pass
+2023,1,bshm,female,18,91.95,12000,67,TVL,Public,College Graduate,Near,No,pass
+2023,1,bsce,male,20,84.56,8000,83,HUMSS,Private,Elementary,Moderate,No,fail
+2023,1,bstm,female,18,89.41,50000,91,STEM,Public,College Graduate,Moderate,No,fail
+2023,1,bsee,male,19,88.28,25000,93,HUMSS,Public,College Graduate,Near,Yes,fail
+2023,1,bsee,male,19,83.5,12000,69,HUMSS,Public,College Graduate,Far,Yes,fail
+2023,1,bshm,female,19,90.48,18000,81,TVL,Public,High School,Moderate,Yes,pass
+2023,1,bsit,female,19,95.54,50000,92,STEM,Public,High School,Moderate,Yes,pass
+2023,1,bsft,male,19,82.09,18000,80,HUMSS,Public,College Graduate,Moderate,Yes,pass
+2023,1,bscrim,female,18,94.1,35000,66,STEM,Private,Elementary,Near,Yes,fail
+2023,1,bsce,female,20,90.22,12000,79,GAS,Public,Post-Graduate,Near,Yes,fail
+2023,1,bsit,male,20,84.62,50000,84,GAS,Public,Post-Graduate,Near,No,pass
+2023,1,btled,male,20,89.24,12000,88,STEM,Public,College Graduate,Far,No,fail
+2023,1,bsit,male,19,92.54,18000,72,STEM,Public,College Graduate,Far,No,fail
+2023,1,bshm,female,19,88.12,25000,81,ABM,Public,Elementary,Moderate,Yes,fail
+2023,1,bsee,female,17,91.22,18000,85,ABM,Public,College Graduate,Far,Yes,fail
+2023,1,bsed,male,18,86.63,50000,82,STEM,Private,High School,Near,Yes,fail
+2023,1,bsed,female,19,96.09,18000,79,HUMSS,Private,High School,Moderate,No,fail
+2023,1,bscrim,female,18,95.35,25000,70,STEM,Public,High School,Near,Yes,pass
+2023,1,bsme,male,19,92.34,12000,79,HUMSS,Private,Elementary,Near,No,fail
+2023,1,bshm,male,18,97.49,18000,94,GAS,Private,Elementary,Moderate,No,pass
+2023,1,bsce,male,18,90.35,8000,66,STEM,Public,Elementary,Near,Yes,fail
+2023,1,bit,female,18,92.73,18000,91,ABM,Public,High School,Moderate,Yes,pass
+2023,1,bsit,male,17,86.8,50000,75,HUMSS,Public,Elementary,Moderate,No,pass
+2023,1,bsce,female,18,82.23,18000,96,ABM,Private,High School,Moderate,No,pass
+2023,1,bsit,female,18,82.91,8000,71,TVL,Public,College Graduate,Near,Yes,pass
+2023,1,bscome,male,17,85.08,25000,92,STEM,Private,Elementary,Near,No,pass
+2023,1,bstm,male,18,92.07,18000,65,STEM,Public,High School,Near,No,fail
+2023,1,bsft,male,20,91.08,25000,90,STEM,Public,College Graduate,Moderate,Yes,fail
+2023,1,bsed,female,19,88.76,12000,80,TVL,Public,College Graduate,Near,No,pass
+2023,1,bshm,female,20,91.45,50000,98,TVL,Public,Post-Graduate,Near,Yes,pass
+2023,1,bsce,female,18,89.82,12000,74,STEM,Public,High School,Near,No,pass
+2023,1,bsme,female,18,84.9,12000,65,TVL,Public,Elementary,Moderate,Yes,fail
+2023,1,bit,female,18,91.53,18000,87,TVL,Public,Post-Graduate,Near,No,pass
+2023,1,bsce,female,21,85.35,25000,66,GAS,Private,College Graduate,Near,No,fail
+2023,1,bsee,male,19,85.26,8000,93,STEM,Private,High School,Moderate,No,pass
+2023,1,bshm,male,18,97.97,25000,98,HUMSS,Public,Elementary,Moderate,Yes,pass
+2023,1,bscome,female,17,80.24,35000,86,TVL,Public,High School,Near,No,fail
+2023,1,bsee,male,19,82.7,25000,79,TVL,Public,High School,Far,No,fail
+2023,1,bscome,male,18,90.99,12000,92,ABM,Public,Elementary,Moderate,Yes,pass
+2023,1,bsme,female,20,93.41,50000,99,GAS,Private,College Graduate,Moderate,Yes,pass
+2023,1,bshm,female,20,80.59,18000,90,TVL,Public,Elementary,Near,No,fail
+2023,1,btled,female,18,86.21,8000,94,TVL,Public,High School,Near,No,pass
+2023,1,bsme,female,20,87.08,25000,97,STEM,Public,College Graduate,Far,Yes,pass
+2023,1,bshm,female,17,82.42,12000,86,TVL,Public,College Graduate,Far,No,pass
+2023,1,bscome,male,19,95.21,35000,84,STEM,Private,College Graduate,Moderate,No,pass
+2023,1,bsce,male,19,84.36,35000,75,GAS,Public,High School,Moderate,No,pass
+2023,1,bsit,female,21,97.7,8000,93,HUMSS,Private,Elementary,Moderate,No,pass
+2023,1,bit,female,18,95.63,18000,94,HUMSS,Public,Elementary,Near,Yes,pass
+2023,1,bsme,female,18,84.78,8000,71,TVL,Private,Elementary,Far,No,fail
+2023,1,bsit,female,18,92.45,8000,98,STEM,Public,Elementary,Far,No,pass
+2023,1,bsft,male,19,96.35,25000,74,STEM,Public,Post-Graduate,Moderate,No,pass
+2023,1,btled,male,18,82.82,12000,70,HUMSS,Public,High School,Moderate,No,fail
+2023,1,bsft,male,21,96.37,12000,85,ABM,Private,College Graduate,Far,No,fail
+2023,1,bsit,female,18,80.05,12000,76,STEM,Public,High School,Near,Yes,pass
+2023,1,bsee,male,19,84.73,18000,82,GAS,Public,College Graduate,Far,Yes,fail
+2023,1,bsee,male,20,85.88,12000,100,HUMSS,Public,Elementary,Far,Yes,pass
+2023,1,bscome,female,18,81.31,35000,84,HUMSS,Public,College Graduate,Moderate,No,fail
+2023,1,btled,female,18,84.51,50000,73,ABM,Private,High School,Moderate,No,fail
+2023,1,bsee,male,18,93.95,25000,96,HUMSS,Public,Elementary,Near,No,pass
+2023,1,bsce,female,18,86.93,12000,82,HUMSS,Public,Post-Graduate,Far,No,fail
+2023,1,bsft,male,20,84.91,25000,90,ABM,Public,College Graduate,Far,Yes,fail
+2023,1,bsit,female,19,94.2,12000,100,GAS,Public,High School,Far,No,fail
+2023,1,bsit,female,18,93.91,8000,89,TVL,Public,Post-Graduate,Moderate,Yes,fail
+2023,1,bsit,male,18,87.29,25000,82,ABM,Public,Elementary,Moderate,No,pass
+2023,1,bstm,female,19,88.92,18000,98,HUMSS,Public,High School,Moderate,No,pass
+2023,1,bshm,male,17,91.99,25000,94,TVL,Public,Elementary,Moderate,No,pass
+2023,1,bsft,female,20,92.35,25000,65,ABM,Private,Elementary,Near,Yes,pass
+2023,1,bsft,male,21,85.46,8000,97,TVL,Public,High School,Moderate,Yes,pass
+2023,1,bscome,male,18,87.83,18000,87,GAS,Private,High School,Moderate,No,pass
+2023,1,bshm,female,20,80.49,18000,66,TVL,Public,College Graduate,Near,No,pass
+2023,1,bsit,male,18,96.41,8000,95,STEM,Public,Post-Graduate,Moderate,Yes,fail
+2023,1,bshm,male,19,88.51,18000,88,HUMSS,Public,High School,Far,Yes,fail
+2023,1,bshm,female,20,80.14,25000,74,TVL,Public,College Graduate,Near,No,fail
+2023,1,bstm,male,20,87.54,18000,73,ABM,Public,High School,Moderate,No,pass
+2023,1,bscrim,female,18,82.48,12000,98,STEM,Public,High School,Near,No,pass
+2023,1,bsce,male,18,87.07,12000,74,TVL,Public,College Graduate,Moderate,No,fail
+2023,1,bsee,male,19,80.45,35000,81,ABM,Public,Elementary,Near,No,fail
+2023,1,bsit,male,18,97.28,12000,69,GAS,Public,College Graduate,Far,Yes,pass
+2023,1,bsme,female,21,80.06,8000,71,TVL,Private,Elementary,Moderate,Yes,fail
+2023,1,bit,male,19,84.72,8000,94,HUMSS,Public,College Graduate,Near,No,fail
+2023,1,bsce,female,21,96.75,18000,83,STEM,Public,College Graduate,Moderate,Yes,pass
+2023,1,bstm,female,21,94.81,18000,88,TVL,Public,Elementary,Moderate,No,pass
+2023,1,bshm,male,17,96.2,12000,86,TVL,Private,College Graduate,Moderate,No,pass
+2023,1,bsit,male,18,92.08,18000,70,STEM,Public,High School,Near,Yes,fail
+2023,1,bsme,male,18,94.52,18000,79,STEM,Public,High School,Moderate,Yes,pass
+2023,1,bsit,female,19,88.73,12000,99,GAS,Private,High School,Far,No,fail
+2023,1,bsed,male,19,81.98,12000,72,ABM,Private,Post-Graduate,Far,No,pass
+2023,1,bsit,male,20,85.36,18000,80,STEM,Public,High School,Far,No,pass
+2023,1,bsed,female,19,92.78,8000,95,HUMSS,Public,College Graduate,Near,No,fail
+2023,1,bsed,female,18,85.73,18000,81,GAS,Public,College Graduate,Moderate,No,fail
+2023,1,btled,male,19,81.91,12000,66,GAS,Public,College Graduate,Near,No,fail
+2023,1,bsce,male,18,86.75,25000,73,ABM,Public,High School,Near,No,pass
+2023,1,bstm,male,18,88.59,18000,80,GAS,Public,Post-Graduate,Moderate,No,fail
+2023,1,bsit,female,19,82.71,12000,81,TVL,Public,Elementary,Far,No,fail
+2023,1,bsce,female,18,91.08,25000,84,GAS,Public,Elementary,Near,Yes,pass
+2023,1,bit,male,18,81.44,18000,89,STEM,Public,High School,Near,No,fail
+2023,1,bsed,male,18,93.07,12000,87,HUMSS,Public,College Graduate,Near,Yes,pass
+2023,1,bsed,male,19,91.04,18000,79,TVL,Public,College Graduate,Moderate,No,fail
+2023,1,bscome,male,20,88.79,25000,88,ABM,Private,College Graduate,Far,No,fail
+2023,1,bsee,male,18,95.97,50000,65,GAS,Public,Post-Graduate,Moderate,Yes,fail
+2023,1,bscrim,male,18,86.74,12000,97,HUMSS,Public,College Graduate,Moderate,Yes,fail
+2023,1,bscome,female,18,80.16,25000,97,STEM,Public,College Graduate,Near,No,pass
+2023,1,bsft,male,17,90.72,8000,65,ABM,Public,Elementary,Near,No,pass
+2023,1,bsed,female,17,92.8,35000,68,ABM,Public,Elementary,Far,No,fail
+2023,1,bit,female,18,97.06,8000,71,STEM,Public,Post-Graduate,Far,No,fail
+2023,1,bscome,male,18,90.72,12000,98,HUMSS,Public,Elementary,Moderate,No,pass
+2023,1,bsce,male,20,81.93,12000,76,TVL,Private,High School,Near,No,pass
+2023,1,bsce,male,20,95.71,25000,77,ABM,Public,High School,Far,No,pass
+2023,1,bshm,female,19,96.11,12000,96,GAS,Public,High School,Near,No,pass
+2023,1,bsit,female,19,80.84,8000,76,HUMSS,Public,College Graduate,Moderate,No,fail
+2023,1,bsed,male,18,83.9,8000,92,TVL,Private,College Graduate,Near,No,pass
+2023,1,btled,female,17,83.2,12000,68,TVL,Private,College Graduate,Near,No,pass
+2023,1,bsme,male,17,97.35,18000,93,STEM,Public,College Graduate,Far,Yes,pass
+2023,1,bsft,male,19,81.01,8000,97,ABM,Private,Elementary,Near,No,pass
+2023,1,bsit,male,21,86.75,18000,67,ABM,Public,College Graduate,Near,No,pass
+2023,1,bshm,male,19,96.81,50000,76,TVL,Public,College Graduate,Moderate,Yes,pass
+2023,1,bshm,male,18,86.49,25000,76,HUMSS,Private,Post-Graduate,Near,No,pass
+2023,1,bscrim,male,18,94.47,8000,97,STEM,Public,College Graduate,Far,No,pass
+2023,1,bit,male,18,89.29,8000,99,ABM,Private,Post-Graduate,Near,Yes,pass
+2023,1,bsce,female,17,97.89,18000,69,STEM,Private,High School,Far,No,pass
+2023,1,bstm,male,19,97.69,8000,66,STEM,Public,High School,Far,Yes,pass
+2023,1,bsme,female,18,86.63,8000,82,ABM,Public,Elementary,Moderate,Yes,fail
+2023,1,bscrim,female,17,84.14,18000,100,TVL,Private,Elementary,Moderate,Yes,pass
+2023,1,bsce,male,20,93.6,8000,98,HUMSS,Public,Post-Graduate,Far,No,pass
+2023,1,bit,female,18,96.17,50000,99,HUMSS,Public,Elementary,Moderate,Yes,pass
+2023,1,bsit,male,20,81.95,8000,78,HUMSS,Public,College Graduate,Moderate,No,fail
+2023,1,bsed,female,18,92.27,18000,69,GAS,Public,Elementary,Far,No,pass
+2023,1,bsed,female,19,85.88,25000,98,STEM,Private,College Graduate,Near,No,pass
+2023,1,bscrim,male,18,93.42,8000,87,GAS,Public,High School,Near,No,pass
+2023,1,bstm,female,18,89.53,18000,72,HUMSS,Public,College Graduate,Moderate,No,fail
+2023,1,bsed,male,19,87.42,8000,84,TVL,Public,College Graduate,Far,No,fail
+2023,1,bsme,male,18,81.31,8000,79,STEM,Private,College Graduate,Moderate,No,pass
+2023,1,bsed,male,18,90.38,12000,72,HUMSS,Public,Post-Graduate,Far,No,fail
+2023,1,bsft,male,17,80.01,12000,71,TVL,Public,Post-Graduate,Far,No,fail
+2023,1,bsit,female,19,97.56,50000,65,TVL,Public,College Graduate,Near,No,fail
+2023,1,bsee,male,18,95.47,18000,97,TVL,Public,High School,Near,No,pass
+2023,1,bscome,female,18,90.61,12000,99,STEM,Public,College Graduate,Near,Yes,fail
+2023,1,bsme,female,18,85.31,25000,69,HUMSS,Public,High School,Moderate,No,fail
+2023,1,bsee,female,18,88.5,18000,99,TVL,Private,College Graduate,Near,No,pass
+2023,1,bsme,male,20,95.26,18000,88,STEM,Private,High School,Near,No,pass
+2023,1,bsed,female,21,83.32,8000,79,HUMSS,Private,High School,Near,Yes,pass
+2023,1,bsit,female,19,94.44,25000,87,ABM,Private,High School,Moderate,No,pass
+2023,1,bsft,male,19,91.99,18000,84,HUMSS,Public,High School,Near,No,pass
+2023,1,bsed,female,21,92.82,25000,67,ABM,Public,High School,Moderate,No,fail
+2023,1,bsme,male,18,96.39,8000,96,GAS,Public,Post-Graduate,Moderate,No,pass
+2023,1,bit,male,18,90.72,18000,85,TVL,Public,High School,Near,No,pass
+2023,1,bsee,male,17,95.22,35000,86,GAS,Public,High School,Near,Yes,pass
+2023,1,bsit,female,21,95.85,50000,100,GAS,Public,High School,Near,No,fail
+2023,1,bsft,female,18,96.75,18000,99,GAS,Private,High School,Near,Yes,fail
+2023,1,bsee,female,20,97.35,8000,98,GAS,Public,College Graduate,Near,No,pass
+2023,1,bsce,female,18,93.84,12000,92,GAS,Public,High School,Near,Yes,fail
+2023,1,bit,female,18,82.42,18000,100,HUMSS,Public,College Graduate,Near,No,pass
+2023,1,bsed,female,18,88.22,18000,96,GAS,Private,College Graduate,Near,No,fail
+2023,1,bsce,male,18,96.57,12000,70,STEM,Public,Elementary,Far,Yes,fail
+2023,1,bstm,male,21,87.05,35000,93,GAS,Private,Elementary,Moderate,No,fail
+2023,1,bsee,female,19,70.49,12000,44,HUMSS,Public,High School,Moderate,No,fail
+2023,1,bit,male,18,73.65,12000,41,HUMSS,Private,College Graduate,Moderate,Yes,fail
+2023,1,bscome,male,19,72.29,35000,46,TVL,Private,College Graduate,Far,No,fail
+2023,1,bsed,female,20,75.18,18000,42,ABM,Public,High School,Near,No,fail
+2023,1,bsft,female,18,75.55,18000,43,TVL,Public,High School,Near,No,fail
+2023,1,bsce,female,19,74.87,25000,40,ABM,Private,College Graduate,Near,Yes,fail
+2023,1,bsit,male,19,74.09,50000,40,HUMSS,Public,College Graduate,Moderate,Yes,fail
+2023,1,bscome,female,21,70.91,18000,60,TVL,Public,College Graduate,Near,Yes,fail
+2023,1,bstm,female,18,76.67,25000,42,STEM,Public,College Graduate,Moderate,Yes,fail
+2024,1,bsft,male,21,82.01,35000,96,TVL,Public,High School,Far,No,pass
+2024,1,bsce,female,17,88.88,8000,93,STEM,Private,College Graduate,Moderate,No,pass
+2024,1,bsce,male,20,86.47,12000,93,HUMSS,Private,College Graduate,Moderate,Yes,pass
+2024,1,bshm,female,17,88.98,12000,76,STEM,Private,Elementary,Moderate,Yes,fail
+2024,1,bsed,male,18,80.54,8000,81,TVL,Public,High School,Moderate,Yes,pass
+2024,1,btled,female,20,86.15,12000,100,TVL,Public,High School,Near,No,pass
+2024,1,bshm,female,18,87.91,18000,81,ABM,Private,Post-Graduate,Near,Yes,pass
+2024,1,bsit,female,21,81.17,8000,98,GAS,Public,College Graduate,Far,No,pass
+2024,1,bit,female,19,92.05,18000,73,TVL,Public,College Graduate,Moderate,No,pass
+2024,1,bsit,male,20,95.2,35000,82,ABM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsed,male,18,92.92,25000,93,ABM,Private,High School,Moderate,Yes,pass
+2024,1,bsit,female,18,87.43,12000,80,ABM,Public,Elementary,Near,No,fail
+2024,1,bit,male,18,82.9,18000,91,GAS,Public,High School,Near,Yes,pass
+2024,1,bstm,male,19,82.66,35000,74,HUMSS,Private,Post-Graduate,Near,Yes,pass
+2024,1,bsce,female,17,96.43,12000,68,ABM,Private,College Graduate,Moderate,No,fail
+2024,1,bsit,male,20,87.24,35000,100,GAS,Public,High School,Near,Yes,pass
+2024,1,bshm,female,20,90.85,12000,95,GAS,Private,High School,Far,Yes,pass
+2024,1,bsft,male,18,81.07,8000,100,TVL,Private,College Graduate,Moderate,Yes,pass
+2024,1,bsit,male,18,88.95,25000,99,TVL,Public,High School,Moderate,Yes,fail
+2024,1,bit,female,18,84.28,35000,93,TVL,Public,High School,Far,No,pass
+2024,1,bsit,female,19,87.75,18000,95,GAS,Private,College Graduate,Far,Yes,fail
+2024,1,bscome,female,17,83.35,8000,92,HUMSS,Public,College Graduate,Moderate,No,fail
+2024,1,bit,female,18,85.62,8000,89,STEM,Public,College Graduate,Far,No,pass
+2024,1,bscome,male,20,81.1,18000,92,TVL,Public,Elementary,Far,Yes,fail
+2024,1,bscome,female,20,84.07,8000,77,STEM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsme,female,20,82.45,18000,86,GAS,Public,College Graduate,Near,No,fail
+2024,1,bstm,female,20,88.04,8000,93,HUMSS,Private,Elementary,Moderate,No,fail
+2024,1,bsme,male,19,97.3,18000,88,STEM,Public,College Graduate,Moderate,No,pass
+2024,1,bsft,female,21,94.5,8000,70,STEM,Private,College Graduate,Near,Yes,pass
+2024,1,bscrim,female,19,81.51,18000,82,HUMSS,Public,College Graduate,Far,No,fail
+2024,1,bsit,female,18,90.88,12000,99,ABM,Private,High School,Near,No,pass
+2024,1,bsed,male,20,93.39,8000,88,GAS,Public,High School,Moderate,No,pass
+2024,1,btled,female,17,88.04,8000,74,GAS,Public,Post-Graduate,Near,Yes,fail
+2024,1,bscrim,male,18,95.25,25000,89,ABM,Public,Elementary,Moderate,No,pass
+2024,1,bsed,female,20,96.29,8000,79,ABM,Public,Post-Graduate,Far,No,fail
+2024,1,bshm,female,19,84.74,18000,96,STEM,Private,College Graduate,Near,Yes,pass
+2024,1,bsee,female,18,82.75,12000,85,ABM,Private,College Graduate,Near,Yes,fail
+2024,1,bshm,female,19,90.9,18000,70,ABM,Public,Post-Graduate,Near,Yes,pass
+2024,1,bstm,male,18,81.38,35000,85,ABM,Private,College Graduate,Near,No,pass
+2024,1,bscome,male,18,83.12,18000,96,HUMSS,Public,College Graduate,Moderate,No,pass
+2024,1,bscome,female,18,80.19,25000,74,STEM,Public,High School,Far,No,pass
+2024,1,bscrim,female,21,83.04,18000,83,STEM,Private,College Graduate,Near,Yes,pass
+2024,1,bscome,male,19,89.7,8000,65,STEM,Private,College Graduate,Far,Yes,pass
+2024,1,bsed,male,19,84.88,18000,79,ABM,Public,College Graduate,Near,Yes,fail
+2024,1,bsme,female,18,96.31,18000,87,STEM,Public,High School,Moderate,Yes,pass
+2024,1,bsee,male,18,88.79,12000,90,TVL,Private,College Graduate,Moderate,No,pass
+2024,1,bscome,male,18,84.53,25000,90,TVL,Private,Post-Graduate,Moderate,No,pass
+2024,1,btled,female,19,89.72,18000,75,HUMSS,Private,Elementary,Near,No,fail
+2024,1,bsme,female,19,80.97,8000,87,HUMSS,Public,High School,Near,No,fail
+2024,1,bit,male,19,89.11,8000,98,GAS,Public,College Graduate,Moderate,No,fail
+2024,1,bsft,male,19,82.45,18000,66,GAS,Public,Elementary,Near,No,fail
+2024,1,bscome,male,19,81.16,25000,66,GAS,Public,High School,Near,No,fail
+2024,1,bshm,female,17,94.09,25000,76,HUMSS,Public,Elementary,Moderate,Yes,pass
+2024,1,bscrim,male,18,83.88,35000,79,HUMSS,Public,High School,Moderate,No,pass
+2024,1,bsft,female,20,97.48,18000,79,GAS,Public,High School,Near,No,pass
+2024,1,bscome,female,19,81.52,8000,77,HUMSS,Public,College Graduate,Far,No,pass
+2024,1,bsee,male,18,86.22,18000,79,TVL,Private,High School,Near,No,pass
+2024,1,bscome,female,17,85.91,18000,97,HUMSS,Public,Elementary,Near,Yes,fail
+2024,1,bsme,female,20,80.15,18000,74,TVL,Public,College Graduate,Far,No,pass
+2024,1,bsce,male,17,80.03,12000,70,GAS,Private,Post-Graduate,Far,Yes,fail
+2024,1,bsit,male,19,85.12,25000,95,ABM,Public,High School,Moderate,Yes,pass
+2024,1,bsee,female,18,86.31,25000,88,STEM,Private,Elementary,Moderate,No,pass
+2024,1,bsme,male,20,93.21,18000,77,TVL,Public,Elementary,Moderate,No,fail
+2024,1,bscrim,male,19,89.99,8000,92,TVL,Public,High School,Far,Yes,pass
+2024,1,bsce,male,19,93.51,18000,74,ABM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsee,male,18,94.43,8000,89,GAS,Public,High School,Near,Yes,fail
+2024,1,bsee,female,21,90.94,25000,76,HUMSS,Public,College Graduate,Near,Yes,pass
+2024,1,bsft,male,18,81.98,12000,68,TVL,Public,Post-Graduate,Moderate,No,pass
+2024,1,btled,female,19,96.97,25000,74,TVL,Public,College Graduate,Near,Yes,pass
+2024,1,bshm,male,18,92.83,18000,75,TVL,Public,College Graduate,Far,No,pass
+2024,1,bsce,female,19,85.16,25000,80,GAS,Public,High School,Moderate,Yes,fail
+2024,1,bscrim,male,21,93.81,8000,75,GAS,Public,High School,Moderate,No,fail
+2024,1,bsce,male,18,90.11,35000,78,ABM,Public,High School,Near,Yes,pass
+2024,1,bit,male,18,92.7,8000,69,TVL,Public,Post-Graduate,Moderate,Yes,fail
+2024,1,bit,male,19,94.04,18000,66,TVL,Public,Post-Graduate,Near,No,pass
+2024,1,bshm,male,18,82.06,12000,82,GAS,Private,High School,Near,No,pass
+2024,1,btled,female,19,83,18000,83,TVL,Public,College Graduate,Moderate,No,fail
+2024,1,bscrim,female,21,96.57,18000,88,GAS,Public,High School,Moderate,Yes,pass
+2024,1,bstm,female,18,89.49,12000,72,GAS,Public,High School,Moderate,No,pass
+2024,1,bit,female,19,82.4,18000,69,GAS,Private,High School,Near,No,pass
+2024,1,bshm,female,18,93.05,12000,77,ABM,Public,High School,Far,Yes,pass
+2024,1,bscrim,male,18,94.32,12000,75,ABM,Private,High School,Far,Yes,pass
+2024,1,bsed,male,19,82.68,18000,68,STEM,Public,Elementary,Near,Yes,pass
+2024,1,bshm,male,19,88.93,12000,66,STEM,Private,College Graduate,Near,Yes,pass
+2024,1,bshm,female,18,95.16,50000,100,HUMSS,Public,Post-Graduate,Near,No,fail
+2024,1,bsce,female,18,84.32,25000,66,TVL,Private,High School,Moderate,Yes,fail
+2024,1,bsme,male,17,80.57,25000,92,STEM,Public,College Graduate,Far,No,fail
+2024,1,btled,male,17,88.05,12000,100,HUMSS,Public,College Graduate,Near,No,pass
+2024,1,bsme,male,20,89.98,25000,92,ABM,Public,College Graduate,Far,No,pass
+2024,1,bsce,male,20,85.74,12000,85,STEM,Private,High School,Moderate,No,pass
+2024,1,bsme,female,18,90.86,18000,100,GAS,Public,College Graduate,Near,No,pass
+2024,1,btled,male,19,86.83,25000,80,GAS,Public,College Graduate,Near,No,fail
+2024,1,bsft,male,19,80.79,25000,93,TVL,Public,Elementary,Moderate,No,pass
+2024,1,bscome,female,18,87.65,18000,77,GAS,Public,High School,Near,Yes,fail
+2024,1,bsed,male,19,87.81,12000,80,HUMSS,Public,Post-Graduate,Moderate,No,fail
+2024,1,bshm,male,18,85.32,12000,65,TVL,Private,High School,Far,No,fail
+2024,1,bsce,male,18,89.93,8000,100,STEM,Public,College Graduate,Far,No,pass
+2024,1,bstm,female,18,87.6,12000,80,STEM,Private,High School,Moderate,No,pass
+2024,1,bsce,male,18,82.93,8000,99,HUMSS,Public,College Graduate,Near,No,fail
+2024,1,bsit,female,18,81.46,8000,81,GAS,Private,Elementary,Near,No,pass
+2024,1,btled,female,18,89.49,12000,92,STEM,Public,Post-Graduate,Near,Yes,pass
+2024,1,btled,male,21,84.94,18000,73,STEM,Private,College Graduate,Far,Yes,pass
+2024,1,bsft,male,19,80.42,25000,86,STEM,Public,Post-Graduate,Far,No,fail
+2024,1,bit,male,19,92.52,12000,82,TVL,Private,College Graduate,Near,Yes,pass
+2024,1,bsce,female,19,88.43,25000,90,TVL,Private,Elementary,Near,Yes,pass
+2024,1,bit,female,19,91.72,18000,68,ABM,Public,Elementary,Moderate,No,pass
+2024,1,bstm,male,19,90.17,8000,78,STEM,Private,High School,Far,No,pass
+2024,1,bsee,male,18,94.17,8000,100,ABM,Public,Elementary,Far,No,fail
+2024,1,bit,female,19,84.18,12000,100,HUMSS,Private,High School,Near,No,pass
+2024,1,bsed,female,19,96.53,35000,89,TVL,Public,High School,Near,Yes,pass
+2024,1,bsit,male,18,81.87,8000,73,GAS,Public,College Graduate,Moderate,No,fail
+2024,1,bshm,male,18,86.46,35000,80,GAS,Public,Elementary,Moderate,No,pass
+2024,1,bstm,female,18,94.78,25000,91,STEM,Public,Elementary,Near,No,pass
+2024,1,btled,female,19,96.02,25000,95,TVL,Public,Post-Graduate,Moderate,Yes,fail
+2024,1,bshm,female,18,82.14,12000,68,GAS,Private,College Graduate,Far,Yes,pass
+2024,1,bsed,male,17,86.46,8000,71,HUMSS,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsit,male,18,82.51,12000,91,GAS,Public,Post-Graduate,Moderate,No,pass
+2024,1,bscrim,female,19,91.84,18000,93,GAS,Public,College Graduate,Far,Yes,pass
+2024,1,bscome,male,21,89.65,8000,86,TVL,Public,Elementary,Moderate,No,fail
+2024,1,bit,male,18,92.32,25000,95,TVL,Private,High School,Near,Yes,pass
+2024,1,bscome,male,18,88.7,35000,82,GAS,Private,College Graduate,Far,Yes,pass
+2024,1,bsit,male,17,81.61,8000,100,STEM,Public,Elementary,Near,Yes,pass
+2024,1,bsee,male,18,92.12,35000,79,GAS,Public,College Graduate,Near,Yes,pass
+2024,1,bscome,female,21,88.71,25000,71,TVL,Private,College Graduate,Near,No,pass
+2024,1,btled,male,18,80.13,35000,91,GAS,Public,High School,Near,No,pass
+2024,1,bsee,male,19,96.23,25000,75,STEM,Public,High School,Far,Yes,pass
+2024,1,bsft,female,17,97.18,12000,83,HUMSS,Public,High School,Near,Yes,pass
+2024,1,bsme,female,20,94.99,8000,89,ABM,Public,College Graduate,Near,No,fail
+2024,1,bscrim,male,18,83.22,35000,70,HUMSS,Public,High School,Far,No,fail
+2024,1,bsme,female,19,96.56,25000,75,HUMSS,Public,High School,Moderate,Yes,pass
+2024,1,bsme,male,18,80.99,18000,75,ABM,Private,College Graduate,Near,Yes,pass
+2024,1,btled,female,19,86.19,8000,68,HUMSS,Private,High School,Moderate,Yes,fail
+2024,1,bsft,female,18,96.86,18000,69,HUMSS,Private,Post-Graduate,Moderate,Yes,fail
+2024,1,bit,male,17,91.73,8000,80,GAS,Public,High School,Near,Yes,fail
+2024,1,bscrim,male,18,95.42,18000,91,HUMSS,Public,Elementary,Far,Yes,pass
+2024,1,bsee,female,17,83.14,35000,99,HUMSS,Private,High School,Near,No,pass
+2024,1,bsce,male,19,80.37,25000,70,STEM,Public,High School,Moderate,No,fail
+2024,1,bsce,male,19,91.36,35000,92,TVL,Private,College Graduate,Far,No,pass
+2024,1,bstm,female,18,88.86,35000,89,ABM,Private,High School,Moderate,Yes,pass
+2024,1,bstm,male,18,93.78,18000,79,STEM,Public,College Graduate,Near,No,pass
+2024,1,btled,male,18,84.06,12000,70,HUMSS,Private,Elementary,Near,Yes,fail
+2024,1,bsit,male,20,92.88,35000,75,GAS,Public,College Graduate,Near,No,fail
+2024,1,bshm,male,21,83.28,12000,75,HUMSS,Private,High School,Far,No,pass
+2024,1,bsit,male,17,96.82,8000,91,TVL,Private,College Graduate,Moderate,Yes,pass
+2024,1,bstm,male,19,90.33,25000,81,HUMSS,Public,High School,Near,Yes,pass
+2024,1,bsme,male,20,82.79,12000,81,ABM,Private,College Graduate,Near,Yes,pass
+2024,1,bsee,female,18,91.65,8000,77,HUMSS,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsee,male,17,92.75,35000,83,STEM,Public,Post-Graduate,Near,No,pass
+2024,1,btled,female,19,96.62,12000,73,TVL,Public,Elementary,Near,Yes,pass
+2024,1,bsee,male,18,87.73,35000,83,ABM,Public,College Graduate,Far,Yes,pass
+2024,1,bsce,male,19,88.8,12000,77,STEM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsce,male,21,92.61,50000,90,ABM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsft,male,19,93.71,12000,95,TVL,Public,College Graduate,Near,No,pass
+2024,1,bsee,female,18,83.62,18000,96,STEM,Public,Elementary,Near,No,fail
+2024,1,bscrim,female,19,96.55,18000,86,STEM,Public,High School,Near,No,fail
+2024,1,bscrim,male,19,84.95,18000,73,GAS,Private,Post-Graduate,Moderate,Yes,fail
+2024,1,bsit,female,18,89.28,8000,91,STEM,Public,Elementary,Near,No,pass
+2024,1,bscrim,male,21,87.56,12000,94,TVL,Public,High School,Near,No,pass
+2024,1,bshm,female,18,81.65,50000,98,HUMSS,Public,High School,Near,Yes,fail
+2024,1,bstm,male,18,90.07,25000,96,GAS,Public,College Graduate,Moderate,No,pass
+2024,1,bsme,female,19,87.42,8000,88,ABM,Private,Post-Graduate,Far,No,pass
+2024,1,btled,female,18,96.6,12000,73,HUMSS,Public,College Graduate,Far,Yes,fail
+2024,1,bscrim,male,19,91.58,12000,83,STEM,Public,High School,Far,No,fail
+2024,1,bshm,male,17,88.52,12000,71,HUMSS,Private,College Graduate,Far,No,pass
+2024,1,bsce,female,19,83.69,8000,73,ABM,Private,College Graduate,Moderate,Yes,fail
+2024,1,bsed,female,19,86.66,25000,94,HUMSS,Public,High School,Near,No,pass
+2024,1,bit,male,19,87.39,35000,88,ABM,Public,High School,Moderate,No,pass
+2024,1,bsed,female,18,95.02,8000,96,GAS,Public,High School,Far,No,pass
+2024,1,bscome,female,19,97.74,25000,79,STEM,Private,High School,Near,Yes,pass
+2024,1,bsit,female,19,84.89,18000,67,ABM,Public,Elementary,Near,No,fail
+2024,1,bsed,female,18,83.07,12000,97,STEM,Public,Elementary,Near,No,fail
+2024,1,bsme,male,18,89.23,8000,83,HUMSS,Public,High School,Moderate,No,fail
+2024,1,bscrim,male,18,82.44,12000,93,STEM,Private,High School,Near,No,fail
+2024,1,bstm,male,18,90.61,18000,69,TVL,Public,College Graduate,Near,Yes,pass
+2024,1,bscrim,male,18,82.16,25000,70,HUMSS,Private,High School,Moderate,No,pass
+2024,1,bscrim,female,19,96.13,12000,72,HUMSS,Private,High School,Far,No,pass
+2024,1,bscome,male,19,87.25,35000,83,HUMSS,Public,High School,Near,No,pass
+2024,1,bsft,female,20,92.63,18000,92,HUMSS,Public,High School,Moderate,Yes,pass
+2024,1,bsee,male,18,81.23,35000,67,ABM,Public,Post-Graduate,Moderate,Yes,fail
+2024,1,bscome,female,20,88.08,12000,65,GAS,Public,Post-Graduate,Far,No,fail
+2024,1,bsed,male,19,84.94,18000,83,GAS,Public,High School,Moderate,No,pass
+2024,1,bsce,male,19,82.97,18000,90,TVL,Private,Elementary,Near,No,fail
+2024,1,bshm,male,19,82.43,8000,77,ABM,Public,High School,Far,No,fail
+2024,1,bsee,female,19,87.16,12000,83,STEM,Public,College Graduate,Moderate,No,fail
+2024,1,bscrim,male,19,92.8,12000,90,HUMSS,Public,Elementary,Near,Yes,pass
+2024,1,bsme,female,19,90.24,12000,100,STEM,Public,Elementary,Near,Yes,pass
+2024,1,bsft,male,18,80.14,35000,73,HUMSS,Public,College Graduate,Near,No,fail
+2024,1,bscome,male,18,82.98,12000,75,GAS,Private,College Graduate,Moderate,No,fail
+2024,1,bsce,male,18,97.6,35000,99,HUMSS,Public,Elementary,Moderate,Yes,pass
+2024,1,bsce,male,19,95.11,25000,88,ABM,Public,College Graduate,Near,No,fail
+2024,1,bsme,male,19,84.22,35000,80,GAS,Private,High School,Near,Yes,pass
+2024,1,bsft,male,20,90.26,18000,77,HUMSS,Public,Post-Graduate,Near,Yes,pass
+2024,1,btled,male,18,87.8,25000,65,TVL,Public,Elementary,Near,Yes,pass
+2024,1,btled,male,19,91.11,8000,89,HUMSS,Public,College Graduate,Moderate,No,pass
+2024,1,bscrim,female,21,86.33,35000,72,TVL,Public,High School,Moderate,Yes,fail
+2024,1,bstm,male,21,92.95,18000,68,ABM,Private,College Graduate,Near,No,pass
+2024,1,bsce,male,18,84.3,12000,96,STEM,Private,College Graduate,Far,No,pass
+2024,1,bscome,male,18,85.57,25000,82,ABM,Public,High School,Moderate,No,fail
+2024,1,bshm,female,18,96.62,25000,91,HUMSS,Private,College Graduate,Moderate,No,pass
+2024,1,bscome,male,19,87.78,18000,68,GAS,Public,College Graduate,Near,No,pass
+2024,1,bsme,male,20,93.84,35000,79,TVL,Public,High School,Far,No,pass
+2024,1,bscome,female,18,91.61,12000,94,ABM,Private,High School,Moderate,No,pass
+2024,1,bscrim,female,19,90.68,18000,65,GAS,Public,College Graduate,Far,Yes,fail
+2024,1,bsed,female,19,83.38,25000,83,ABM,Private,High School,Moderate,No,fail
+2024,1,bsme,female,19,87.33,12000,90,HUMSS,Public,High School,Moderate,No,pass
+2024,1,bscome,female,19,95.44,12000,71,ABM,Public,Elementary,Near,No,pass
+2024,1,bsed,male,19,92.91,8000,74,ABM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bsce,male,19,92.38,35000,75,STEM,Public,High School,Near,No,pass
+2024,1,bsit,male,19,91.66,18000,70,GAS,Private,Elementary,Moderate,No,pass
+2024,1,bstm,female,18,84.68,18000,91,TVL,Public,High School,Near,Yes,pass
+2024,1,bstm,male,20,93.44,25000,78,GAS,Private,High School,Near,Yes,fail
+2024,1,bsed,male,20,80.2,12000,73,GAS,Private,College Graduate,Far,No,fail
+2024,1,bscrim,male,21,88.13,12000,80,STEM,Public,Elementary,Near,No,fail
+2024,1,bscome,male,18,88.36,25000,94,ABM,Public,Elementary,Far,No,fail
+2024,1,bstm,female,17,93.11,12000,76,STEM,Public,College Graduate,Moderate,No,fail
+2024,1,bscrim,male,18,94.56,35000,67,HUMSS,Public,Elementary,Near,Yes,pass
+2024,1,bsee,male,18,81.57,35000,96,HUMSS,Public,High School,Moderate,No,pass
+2024,1,bshm,male,18,85.47,18000,68,ABM,Private,High School,Near,No,pass
+2024,1,bscome,female,18,85.46,35000,73,STEM,Public,High School,Moderate,Yes,pass
+2024,1,bsft,female,18,84.93,12000,72,ABM,Private,Elementary,Moderate,Yes,fail
+2024,1,bsce,male,19,86.88,12000,85,HUMSS,Public,Elementary,Near,No,pass
+2024,1,bsme,female,19,91.02,25000,93,STEM,Private,High School,Moderate,No,pass
+2024,1,bsed,female,17,88.79,25000,70,GAS,Public,High School,Moderate,Yes,pass
+2024,1,bsce,female,20,81.82,25000,85,GAS,Public,Elementary,Moderate,No,fail
+2024,1,bit,female,20,80.88,25000,67,TVL,Public,High School,Moderate,Yes,fail
+2024,1,bsit,female,19,96.59,18000,69,ABM,Public,College Graduate,Moderate,No,pass
+2024,1,bscome,female,18,88.85,8000,95,HUMSS,Private,High School,Moderate,Yes,pass
+2024,1,bit,female,18,91.2,12000,75,STEM,Public,Elementary,Near,Yes,pass
+2024,1,bsft,female,19,80.33,18000,92,STEM,Private,College Graduate,Near,No,pass
+2024,1,btled,male,18,91.67,12000,92,ABM,Public,Post-Graduate,Far,No,pass
+2024,1,bit,male,18,82.84,8000,98,STEM,Private,College Graduate,Near,Yes,fail
+2024,1,bsce,male,18,86.64,18000,78,HUMSS,Public,High School,Far,No,pass
+2024,1,bscome,male,18,92.49,12000,65,TVL,Public,Post-Graduate,Near,No,pass
+2024,1,bsit,female,20,84.84,50000,79,ABM,Private,College Graduate,Moderate,Yes,pass
+2024,1,bsee,female,18,86.04,35000,86,TVL,Public,Post-Graduate,Near,Yes,fail
+2024,1,bscrim,male,19,87.45,8000,74,ABM,Public,Elementary,Far,Yes,fail
+2024,1,bshm,male,18,90.82,12000,93,TVL,Public,High School,Far,Yes,pass
+2024,1,bsme,male,17,84.92,18000,75,GAS,Public,Elementary,Moderate,Yes,pass
+2024,1,bstm,male,18,97.16,18000,87,STEM,Private,Elementary,Moderate,No,pass
+2024,1,bstm,female,19,86.01,8000,67,HUMSS,Public,Elementary,Near,No,pass
+2024,1,bsit,female,18,97.18,35000,86,ABM,Private,Elementary,Moderate,No,pass
+2024,1,bsit,female,18,82.62,18000,75,TVL,Private,College Graduate,Far,Yes,fail
+2024,1,bscome,male,19,83.83,50000,83,TVL,Public,High School,Moderate,Yes,pass
+2024,1,bsit,male,18,96.52,18000,85,STEM,Private,Post-Graduate,Near,No,pass
+2024,1,bscrim,female,19,85.09,25000,81,STEM,Public,High School,Moderate,No,pass
+2024,1,bstm,female,19,95.12,25000,76,STEM,Public,College Graduate,Near,No,pass
+2024,1,bsit,female,19,92.72,12000,89,TVL,Public,High School,Moderate,No,pass
+2024,1,bsit,female,18,89.93,18000,86,TVL,Public,Elementary,Far,No,pass
+2024,1,bsit,male,17,83.36,35000,98,TVL,Private,Post-Graduate,Moderate,No,pass
+2024,1,bsee,male,19,95.45,50000,66,HUMSS,Public,College Graduate,Near,No,pass
+2024,1,bit,female,19,91.63,25000,84,GAS,Private,High School,Moderate,No,pass
+2024,1,bsce,female,18,95.21,12000,85,ABM,Public,High School,Near,Yes,pass
+2024,1,bsce,male,17,82.63,35000,89,ABM,Public,High School,Moderate,Yes,fail
+2024,1,bsce,female,18,85.11,12000,96,ABM,Private,High School,Near,No,pass
+2024,1,bsft,male,18,83.86,18000,79,TVL,Public,College Graduate,Moderate,No,fail
+2024,1,bsee,male,18,90.27,8000,82,GAS,Private,High School,Moderate,No,pass
+2024,1,bsit,male,19,82.48,8000,85,GAS,Private,High School,Moderate,No,fail
+2024,1,bsft,female,18,90.61,18000,86,STEM,Private,College Graduate,Far,Yes,fail
+2024,1,bsce,female,17,93.95,35000,70,HUMSS,Public,Elementary,Near,Yes,pass
+2024,1,bsme,male,19,81.93,18000,100,HUMSS,Public,High School,Near,Yes,pass
+2024,1,bsed,female,18,95.86,12000,79,ABM,Private,College Graduate,Near,Yes,pass
+2024,1,bshm,female,18,87.48,12000,97,STEM,Public,High School,Near,Yes,pass
+2024,1,bscome,male,18,88.22,8000,86,STEM,Public,Elementary,Moderate,No,pass
+2024,1,bit,male,20,97.37,18000,100,TVL,Public,College Graduate,Moderate,No,pass
+2024,1,bit,female,19,95.11,12000,75,TVL,Public,College Graduate,Near,No,pass
+2024,1,bscome,male,19,86.46,8000,85,TVL,Private,High School,Moderate,No,fail
+2024,1,bsft,male,20,85.62,8000,83,HUMSS,Private,High School,Near,No,pass
+2024,1,bit,male,20,94.06,25000,91,HUMSS,Public,High School,Moderate,Yes,pass
+2024,1,bshm,female,21,95.47,18000,76,GAS,Public,High School,Near,No,fail
+2024,1,btled,male,19,81.42,8000,75,STEM,Public,Elementary,Moderate,Yes,pass
+2024,1,bsit,male,18,89.01,35000,67,ABM,Private,College Graduate,Far,No,pass
+2024,1,bscome,female,19,82.56,35000,94,GAS,Private,High School,Moderate,No,fail
+2024,1,bscrim,male,21,95.94,18000,70,STEM,Private,Elementary,Moderate,No,pass
+2024,1,bshm,female,18,88.43,25000,92,STEM,Public,Elementary,Far,Yes,fail
+2024,1,btled,female,20,86.09,50000,65,STEM,Public,Elementary,Near,No,fail
+2024,1,bsft,female,19,95.11,12000,95,GAS,Public,Post-Graduate,Moderate,Yes,fail
+2024,1,bsee,male,17,82.52,35000,87,STEM,Private,College Graduate,Near,No,pass
+2024,1,bshm,male,18,86.28,8000,91,HUMSS,Public,Post-Graduate,Moderate,No,fail
+2024,1,bscrim,male,18,93.7,8000,100,STEM,Private,High School,Near,No,fail
+2024,1,bit,male,18,97.07,25000,100,TVL,Public,Elementary,Far,No,pass
+2024,1,bsee,female,18,93.2,25000,78,GAS,Public,High School,Near,Yes,pass
+2024,1,btled,male,20,96.23,25000,86,ABM,Public,High School,Far,Yes,pass
+2024,1,bscome,female,18,82.02,25000,77,STEM,Public,Elementary,Moderate,No,fail
+2024,1,bsed,female,18,96.61,12000,76,STEM,Public,High School,Moderate,No,pass
+2024,1,bit,female,18,81.38,12000,83,ABM,Public,College Graduate,Moderate,Yes,fail
+2024,1,bstm,female,20,81.6,18000,99,STEM,Public,College Graduate,Near,No,fail
+2024,1,bit,female,18,86.73,25000,83,TVL,Public,Elementary,Near,Yes,pass
+2024,1,bshm,male,19,97.61,25000,93,STEM,Public,Elementary,Near,Yes,pass
+2024,1,bsit,female,18,91.11,50000,90,STEM,Public,High School,Moderate,No,pass
+2024,1,bsme,male,19,88.37,8000,94,ABM,Public,High School,Moderate,Yes,pass
+2024,1,bscrim,female,18,88.75,8000,85,HUMSS,Private,Post-Graduate,Far,No,pass
+2024,1,bsft,male,19,83.53,50000,96,ABM,Private,High School,Near,No,pass
+2024,1,bshm,female,18,82.43,50000,73,STEM,Private,High School,Moderate,Yes,pass
+2024,1,bscrim,female,19,82.83,18000,87,GAS,Public,Post-Graduate,Far,Yes,fail
+2024,1,bscome,male,17,96.25,50000,83,GAS,Private,Post-Graduate,Near,Yes,pass
+2024,1,bstm,male,19,93.54,12000,85,TVL,Public,College Graduate,Moderate,Yes,fail
+2024,1,bsme,female,18,90.86,35000,80,TVL,Public,Elementary,Near,Yes,pass
+2024,1,btled,female,19,82.92,12000,93,GAS,Private,College Graduate,Far,No,pass
+2024,1,bit,male,18,80.66,35000,85,GAS,Private,High School,Near,No,pass
+2024,1,bsed,female,18,97.71,25000,96,ABM,Public,Elementary,Far,No,fail
+2024,1,bsce,female,20,84.88,35000,72,TVL,Public,Elementary,Far,Yes,fail
+2024,1,bshm,male,20,80.71,25000,100,GAS,Private,College Graduate,Near,No,pass
+2024,1,bsme,male,18,80.95,12000,68,STEM,Private,High School,Moderate,No,pass
+2024,1,bsed,female,18,90.2,12000,86,STEM,Public,Elementary,Moderate,No,pass
+2024,1,bshm,male,17,85.4,12000,69,HUMSS,Private,College Graduate,Moderate,Yes,pass
+2024,1,bsce,male,18,83.06,12000,69,GAS,Public,High School,Near,No,pass
+2024,1,bshm,female,18,94.18,25000,76,HUMSS,Public,Elementary,Moderate,No,fail
+2024,1,bsit,male,19,89.5,18000,97,ABM,Public,Post-Graduate,Moderate,Yes,pass
+2024,1,bscrim,male,18,93.29,25000,90,STEM,Public,Post-Graduate,Near,No,pass
+2024,1,bsme,female,17,86.43,8000,70,STEM,Public,High School,Near,No,pass
+2024,1,bsce,male,19,91.9,35000,92,TVL,Public,College Graduate,Moderate,Yes,pass
+2024,1,btled,male,20,86.19,35000,77,TVL,Public,Elementary,Near,Yes,fail
+2024,1,bsce,female,19,90.39,8000,94,TVL,Public,College Graduate,Moderate,No,pass
+2024,1,btled,male,20,90.88,35000,65,STEM,Private,Elementary,Far,Yes,pass
+2024,1,btled,male,17,80.99,35000,83,HUMSS,Public,High School,Near,No,fail
+2024,1,bsme,male,19,80.57,18000,96,STEM,Public,College Graduate,Moderate,No,pass
+2024,1,bsit,male,21,87.07,18000,91,ABM,Public,High School,Far,Yes,fail
+2024,1,bshm,female,18,91.86,12000,77,HUMSS,Public,College Graduate,Far,Yes,fail
+2024,1,bshm,female,19,87.25,35000,99,ABM,Public,Elementary,Far,No,pass
+2024,1,bit,male,21,87.66,12000,81,ABM,Public,College Graduate,Near,No,pass
+2024,1,bsft,male,18,88.07,8000,81,GAS,Public,High School,Moderate,No,pass
+2024,1,btled,female,18,84.45,12000,71,HUMSS,Private,Elementary,Moderate,No,pass
+2024,1,bsed,male,19,89.09,12000,91,STEM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bscrim,male,18,96.18,25000,100,ABM,Public,High School,Far,No,pass
+2024,1,btled,female,19,81.75,35000,82,ABM,Private,College Graduate,Near,No,pass
+2024,1,bsed,female,18,86.77,18000,90,TVL,Public,College Graduate,Moderate,No,fail
+2024,1,bit,male,19,81.02,18000,75,TVL,Private,Elementary,Near,No,pass
+2024,1,bsce,female,20,86.34,50000,99,TVL,Public,Elementary,Moderate,Yes,pass
+2024,1,bsee,female,18,87.14,25000,76,STEM,Public,Post-Graduate,Far,Yes,pass
+2024,1,bsee,female,19,92.77,12000,68,GAS,Public,College Graduate,Near,Yes,pass
+2024,1,bscrim,female,19,96.67,25000,98,HUMSS,Public,High School,Near,No,fail
+2024,1,bit,male,18,83.74,25000,84,TVL,Public,Elementary,Far,Yes,pass
+2024,1,bsme,female,18,85.76,8000,88,ABM,Private,College Graduate,Moderate,Yes,pass
+2024,1,bsft,female,19,91.39,50000,100,GAS,Private,College Graduate,Near,No,pass
+2024,1,bscome,female,21,92.71,12000,93,GAS,Public,High School,Far,Yes,fail
+2024,1,bsit,female,18,82.25,18000,69,GAS,Public,High School,Near,No,pass
+2024,1,bscrim,female,19,81.2,12000,76,HUMSS,Public,High School,Far,No,pass
+2024,1,bsed,male,18,88.95,35000,100,ABM,Public,High School,Moderate,No,pass
+2024,1,bsft,female,18,87.73,18000,72,TVL,Private,High School,Far,Yes,pass
+2024,1,bscome,male,19,93.71,35000,66,ABM,Public,Elementary,Moderate,Yes,pass
+2024,1,bscrim,female,20,81.62,12000,77,GAS,Public,Elementary,Near,No,fail
+2024,1,bscome,male,19,96.62,12000,70,TVL,Public,High School,Moderate,No,fail
+2024,1,bscrim,female,21,94.85,8000,80,GAS,Public,College Graduate,Near,Yes,pass
+2024,1,bsed,female,18,89.17,18000,88,ABM,Public,College Graduate,Near,No,fail
+2024,1,bit,female,18,82.55,12000,74,HUMSS,Public,High School,Far,No,pass
+2024,1,bscome,female,19,90.3,12000,66,TVL,Public,High School,Far,No,pass
+2024,1,bshm,male,18,92.47,18000,70,HUMSS,Public,High School,Far,No,pass
+2024,1,bscrim,male,19,87.72,8000,83,GAS,Private,High School,Near,No,fail
+2024,1,bit,female,20,90.91,25000,99,ABM,Public,Elementary,Near,Yes,fail
+2024,1,bscome,female,19,96.18,8000,76,TVL,Public,College Graduate,Near,No,fail
+2024,1,bsee,female,18,96.54,25000,95,GAS,Public,High School,Near,No,pass
+2024,1,bsce,male,18,87.75,8000,74,TVL,Private,Elementary,Near,No,fail
+2024,1,bscome,female,18,88.64,18000,80,GAS,Public,Elementary,Far,No,fail
+2024,1,bsit,female,20,97.24,8000,74,STEM,Public,College Graduate,Moderate,Yes,pass
+2024,1,bit,female,19,97.09,18000,93,ABM,Public,Elementary,Near,No,pass
+2024,1,bsed,female,19,81.39,35000,66,GAS,Private,High School,Moderate,No,pass
+2024,1,bsme,male,20,90.23,25000,70,GAS,Public,High School,Far,No,fail
+2024,1,bsft,female,18,90.28,18000,74,GAS,Public,College Graduate,Near,No,fail
+2024,1,bshm,male,20,93.85,18000,76,HUMSS,Private,Elementary,Near,No,pass
+2024,1,btled,male,18,81.33,8000,67,STEM,Public,High School,Moderate,Yes,fail
+2024,1,bit,male,19,80.39,18000,95,STEM,Private,Post-Graduate,Moderate,Yes,fail
+2024,1,bsee,male,19,81.93,12000,75,GAS,Public,College Graduate,Far,No,fail
+2024,1,bsit,male,18,81.59,12000,92,TVL,Private,Elementary,Near,No,fail
+2024,1,bsft,male,18,88.27,50000,99,GAS,Public,Elementary,Moderate,No,pass
+2024,1,bsce,female,17,69.92,12000,53,HUMSS,Private,Elementary,Far,No,fail
+2024,1,bit,male,20,68.78,25000,45,TVL,Private,High School,Near,Yes,fail
+2024,1,bsee,female,18,77.55,35000,47,STEM,Private,High School,Moderate,No,pass
+2024,1,bshm,male,17,73.86,12000,59,GAS,Private,High School,Near,No,fail
+2024,1,bsft,female,18,76,8000,53,ABM,Private,High School,Moderate,Yes,fail
+2024,1,bstm,male,17,73.82,18000,41,STEM,Private,College Graduate,Far,Yes,fail
+2024,1,bsme,male,18,73.75,25000,42,TVL,Public,Elementary,Moderate,No,fail
+2024,1,bstm,female,17,70.8,18000,64,ABM,Public,College Graduate,Far,Yes,fail
+2024,1,bsed,female,18,72.02,18000,44,TVL,Private,Elementary,Near,No,fail
+2024,1,bshm,male,19,75.58,25000,52,STEM,Private,Elementary,Moderate,Yes,fail
+2024,1,bsee,female,19,77.7,18000,61,HUMSS,Public,High School,Near,No,fail
+2024,1,bsed,female,19,76.65,12000,46,ABM,Private,Post-Graduate,Moderate,No,fail
+2024,1,bstm,male,19,71.09,25000,47,STEM,Public,High School,Moderate,No,fail
+2024,1,bsee,female,19,76.62,50000,51,STEM,Public,Elementary,Moderate,Yes,fail
+2024,1,bsee,female,19,75.12,35000,58,STEM,Public,High School,Near,Yes,fail
+2025,1,btled,male,19,94.89,50000,78,HUMSS,Public,High School,Near,No,pass
+2025,1,btled,female,20,95.03,12000,73,GAS,Public,High School,Near,Yes,pass
+2025,1,bstm,male,21,93.41,50000,70,HUMSS,Public,High School,Far,No,fail
+2025,1,bsme,male,18,80.45,12000,77,TVL,Private,High School,Near,No,pass
+2025,1,bshm,female,17,96.93,18000,69,HUMSS,Public,Elementary,Moderate,No,pass
+2025,1,bsit,female,18,92.82,18000,81,GAS,Public,High School,Far,No,pass
+2025,1,bsee,female,19,93.61,12000,85,ABM,Public,Elementary,Near,No,fail
+2025,1,bscrim,male,20,90.71,35000,87,GAS,Public,College Graduate,Near,Yes,pass
+2025,1,bsme,female,21,95.18,25000,83,STEM,Public,High School,Moderate,No,fail
+2025,1,bsee,male,19,81.24,35000,65,GAS,Public,High School,Far,Yes,fail
+2025,1,bsee,male,19,82.11,25000,84,TVL,Public,Post-Graduate,Near,No,pass
+2025,1,bit,female,18,94.86,8000,65,TVL,Public,High School,Far,No,pass
+2025,1,bscome,male,19,92.2,50000,73,HUMSS,Public,College Graduate,Moderate,Yes,pass
+2025,1,bsft,male,19,83.51,18000,95,TVL,Public,High School,Moderate,Yes,fail
+2025,1,bscrim,female,19,82.23,8000,69,HUMSS,Private,High School,Near,Yes,pass
+2025,1,bsed,female,19,88.17,18000,75,STEM,Public,Post-Graduate,Far,No,pass
+2025,1,bsee,male,20,95.36,18000,83,HUMSS,Public,Elementary,Near,Yes,pass
+2025,1,bsme,female,19,90.85,12000,84,ABM,Private,High School,Near,No,pass
+2025,1,bscrim,male,20,92.95,25000,81,STEM,Public,High School,Moderate,Yes,pass
+2025,1,bscrim,male,19,92.87,35000,99,TVL,Private,High School,Moderate,Yes,fail
+2025,1,bsme,female,20,84.7,18000,70,TVL,Public,Post-Graduate,Near,No,fail
+2025,1,bit,male,19,83.4,18000,86,HUMSS,Public,Elementary,Near,No,pass
+2025,1,bshm,male,19,84.1,12000,69,GAS,Public,High School,Moderate,No,fail
+2025,1,bsce,female,19,93,8000,81,HUMSS,Public,Elementary,Far,Yes,pass
+2025,1,bsit,male,18,86.96,18000,98,HUMSS,Public,High School,Far,No,pass
+2025,1,bsit,female,18,97.83,18000,68,ABM,Public,High School,Far,No,fail
+2025,1,bscome,female,19,93.56,8000,88,GAS,Public,High School,Near,Yes,pass
+2025,1,bshm,female,19,81.89,18000,73,GAS,Public,Post-Graduate,Moderate,No,fail
+2025,1,bsft,female,17,96.17,12000,90,HUMSS,Public,High School,Near,No,pass
+2025,1,bstm,male,18,93.57,8000,71,HUMSS,Private,College Graduate,Moderate,No,pass
+2025,1,bstm,female,20,84.27,12000,98,STEM,Public,High School,Moderate,No,fail
+2025,1,bscrim,female,17,92.43,12000,81,GAS,Public,High School,Near,No,pass
+2025,1,btled,female,19,82.17,25000,87,HUMSS,Public,High School,Far,No,fail
+2025,1,bshm,female,20,83.9,35000,81,ABM,Public,High School,Moderate,Yes,fail
+2025,1,bstm,female,19,92.03,35000,86,GAS,Public,High School,Moderate,No,pass
+2025,1,bshm,male,18,97.88,35000,100,HUMSS,Public,College Graduate,Moderate,No,pass
+2025,1,bsit,male,17,90.08,25000,99,ABM,Public,High School,Near,No,pass
+2025,1,bsce,female,18,89.66,12000,68,HUMSS,Public,Elementary,Moderate,No,fail
+2025,1,bit,male,18,95.06,8000,74,GAS,Public,High School,Moderate,No,pass
+2025,1,bsit,male,17,97.78,12000,82,TVL,Public,High School,Far,No,pass
+2025,1,bsit,female,19,91.14,35000,97,GAS,Public,High School,Moderate,No,fail
+2025,1,bsee,female,18,94.08,18000,91,HUMSS,Public,High School,Moderate,No,pass
+2025,1,bit,male,20,93.06,25000,99,GAS,Private,High School,Near,No,fail
+2025,1,bscome,female,18,94.53,35000,94,TVL,Public,College Graduate,Near,Yes,fail
+2025,1,bit,female,18,89.55,12000,82,TVL,Private,High School,Near,Yes,pass
+2025,1,bscrim,male,18,90.84,8000,65,ABM,Public,College Graduate,Far,No,fail
+2025,1,bsce,female,17,87.96,18000,84,TVL,Private,Elementary,Far,Yes,fail
+2025,1,bsft,female,19,84.59,18000,83,HUMSS,Public,High School,Near,No,pass
+2025,1,bsce,male,18,93.24,8000,99,TVL,Public,College Graduate,Moderate,Yes,pass
+2025,1,bsft,male,18,94.83,8000,92,HUMSS,Private,Post-Graduate,Near,No,pass
+2025,1,bsft,female,20,83.83,25000,84,GAS,Public,High School,Near,No,pass
+2025,1,bsed,female,19,87.82,25000,74,GAS,Public,High School,Far,No,pass
+2025,1,bstm,male,18,80.53,25000,90,STEM,Public,High School,Near,Yes,pass
+2025,1,bsee,female,18,83.63,25000,99,STEM,Public,High School,Moderate,No,pass
+2025,1,bsed,male,18,88.77,12000,90,GAS,Public,College Graduate,Far,Yes,pass
+2025,1,bsed,male,19,97.89,8000,68,TVL,Public,High School,Near,No,pass
+2025,1,bsed,female,19,94.53,12000,76,ABM,Private,College Graduate,Far,Yes,fail
+2025,1,bit,female,20,88.82,8000,92,ABM,Private,Elementary,Moderate,Yes,pass
+2025,1,bsft,female,18,95.08,18000,82,ABM,Public,High School,Moderate,Yes,pass
+2025,1,bsce,female,19,91.17,12000,92,HUMSS,Public,High School,Near,Yes,pass
+2025,1,bsee,female,18,96.77,8000,78,TVL,Public,High School,Moderate,No,fail
+2025,1,bsed,female,19,86.25,35000,97,GAS,Private,College Graduate,Far,No,pass
+2025,1,bstm,male,18,88.95,18000,93,HUMSS,Private,College Graduate,Far,Yes,pass
+2025,1,bsed,male,19,96.13,50000,90,HUMSS,Public,College Graduate,Near,Yes,pass
+2025,1,bit,female,20,87.1,25000,71,STEM,Private,Elementary,Far,No,fail
+2025,1,bshm,male,18,85.38,35000,75,ABM,Public,College Graduate,Moderate,Yes,pass
+2025,1,bsed,male,19,95.42,18000,81,STEM,Private,College Graduate,Moderate,Yes,pass
+2025,1,bsit,male,18,88.85,12000,88,GAS,Private,High School,Far,No,fail
+2025,1,btled,male,20,87.25,35000,94,TVL,Public,Elementary,Near,Yes,fail
+2025,1,bscome,female,17,90.83,12000,82,HUMSS,Public,College Graduate,Near,No,fail
+2025,1,btled,female,21,83.25,12000,70,GAS,Public,High School,Near,Yes,fail
+2025,1,btled,male,18,82.33,18000,78,GAS,Public,Elementary,Near,Yes,fail
+2025,1,bshm,male,19,95.17,12000,93,ABM,Public,College Graduate,Moderate,No,pass
+2025,1,btled,male,18,97.07,12000,99,TVL,Public,College Graduate,Far,No,pass
+2025,1,bscrim,male,18,93.83,18000,77,ABM,Private,High School,Moderate,Yes,fail
+2025,1,bsme,female,20,90.42,12000,99,HUMSS,Public,Post-Graduate,Near,No,pass
+2025,1,bsee,female,17,93.98,18000,71,STEM,Public,Elementary,Near,No,pass
+2025,1,bscrim,male,18,95.59,35000,81,STEM,Private,High School,Moderate,No,pass
+2025,1,bshm,male,19,89.81,12000,91,TVL,Private,High School,Far,No,pass
+2025,1,bit,female,17,84.25,18000,81,ABM,Public,College Graduate,Near,Yes,fail
+2025,1,bit,male,17,82.31,35000,91,HUMSS,Private,College Graduate,Far,No,pass
+2025,1,bsee,female,19,86.05,35000,99,STEM,Public,Post-Graduate,Near,Yes,pass
+2025,1,bsme,female,20,81.44,25000,66,ABM,Public,Elementary,Near,No,fail
+2025,1,bsft,male,19,90.3,25000,89,ABM,Public,Post-Graduate,Moderate,Yes,pass
+2025,1,btled,male,17,82.44,50000,91,ABM,Public,High School,Near,No,pass
+2025,1,btled,female,18,83.99,25000,79,GAS,Private,Post-Graduate,Near,No,pass
+2025,1,bsft,female,17,91.51,12000,78,TVL,Private,High School,Near,Yes,pass
+2025,1,bsce,female,19,91.91,35000,78,ABM,Private,College Graduate,Moderate,No,pass
+2025,1,bshm,female,18,84.32,25000,76,ABM,Public,Elementary,Near,No,fail
+2025,1,bshm,male,19,80.13,18000,85,ABM,Public,High School,Near,No,pass
+2025,1,bstm,female,17,95.04,50000,81,HUMSS,Public,High School,Moderate,No,pass
+2025,1,bscome,female,18,88.96,18000,77,STEM,Public,Post-Graduate,Moderate,Yes,pass
+2025,1,bsft,male,18,97.62,8000,90,ABM,Public,High School,Far,Yes,pass
+2025,1,bsme,female,19,90.96,50000,89,GAS,Public,Post-Graduate,Near,No,pass
+2025,1,bscome,male,21,85.58,18000,65,TVL,Public,College Graduate,Near,Yes,fail
+2025,1,bscome,female,20,95.82,12000,97,STEM,Public,College Graduate,Moderate,No,fail
+2025,1,bit,female,18,94.63,12000,75,HUMSS,Public,High School,Moderate,No,pass
+2025,1,bsit,male,18,94.93,18000,97,TVL,Public,Elementary,Far,No,pass
+2025,1,bsft,male,18,96.55,8000,81,HUMSS,Public,High School,Far,No,pass
+2025,1,btled,female,20,96.49,25000,81,GAS,Public,College Graduate,Near,Yes,pass
+2025,1,bsft,female,19,80.87,25000,67,HUMSS,Public,Elementary,Moderate,No,fail
+2025,1,bscome,female,17,85.78,18000,69,TVL,Public,High School,Moderate,No,fail
+2025,1,bsft,female,18,88.69,8000,99,STEM,Private,Elementary,Near,No,pass
+2025,1,bsee,female,20,87.78,25000,97,ABM,Private,High School,Moderate,Yes,pass
+2025,1,bstm,male,19,93.4,35000,74,GAS,Public,High School,Near,Yes,pass
+2025,1,btled,male,17,92.45,35000,84,STEM,Public,Elementary,Moderate,No,pass
+2025,1,bsit,male,20,80.74,12000,74,TVL,Public,College Graduate,Near,Yes,fail
+2025,1,bsce,female,19,94.94,8000,85,STEM,Public,Elementary,Moderate,No,pass
+2025,1,bscome,female,20,91.06,8000,70,HUMSS,Public,High School,Moderate,Yes,pass
+2025,1,bscome,male,20,95.7,12000,65,ABM,Private,Elementary,Near,No,pass
+2025,1,bit,male,18,89.14,35000,77,HUMSS,Private,Post-Graduate,Moderate,No,pass
+2025,1,bsce,male,19,91.72,12000,88,HUMSS,Private,Elementary,Moderate,No,pass
+2025,1,btled,female,19,90.14,12000,74,STEM,Public,College Graduate,Far,No,fail
+2025,1,bsft,male,18,88.37,8000,86,TVL,Private,Elementary,Near,No,pass
+2025,1,bscome,male,19,94.36,35000,66,ABM,Public,Post-Graduate,Near,No,pass
+2025,1,bsit,male,18,82.62,25000,99,TVL,Public,High School,Moderate,No,pass
+2025,1,bsce,female,19,92.34,8000,66,ABM,Public,College Graduate,Moderate,No,fail
+2025,1,bsme,male,17,95.49,35000,99,GAS,Public,High School,Moderate,No,pass
+2025,1,bscome,male,20,85.16,12000,84,TVL,Public,High School,Moderate,Yes,fail
+2025,1,bstm,male,19,89.51,12000,96,GAS,Public,Post-Graduate,Near,No,pass
+2025,1,bsce,female,18,85.27,18000,90,HUMSS,Public,High School,Moderate,No,fail
+2025,1,bscrim,male,18,83.28,18000,86,TVL,Public,High School,Far,No,fail
+2025,1,bsft,female,20,89.13,12000,82,HUMSS,Private,High School,Near,Yes,fail
+2025,1,bsft,female,18,93.01,12000,68,TVL,Public,College Graduate,Near,No,pass
+2025,1,bsce,female,19,97.06,25000,93,ABM,Public,High School,Far,No,fail
+2025,1,bsed,female,18,81.22,12000,95,HUMSS,Public,College Graduate,Near,No,fail
+2025,1,bsed,female,21,81.79,12000,76,STEM,Public,High School,Near,No,fail
+2025,1,bsce,male,18,84.07,12000,75,GAS,Private,High School,Moderate,No,fail
+2025,1,bsft,female,21,92.96,8000,91,ABM,Public,Post-Graduate,Far,No,pass
+2025,1,bsee,male,19,87.3,8000,98,ABM,Public,Elementary,Near,No,fail
+2025,1,bstm,male,17,86.87,18000,88,GAS,Public,Elementary,Near,No,pass
+2025,1,bit,male,18,95.38,25000,69,GAS,Public,Elementary,Near,No,fail
+2025,1,bsft,female,18,90.34,18000,100,HUMSS,Public,Post-Graduate,Moderate,No,fail
+2025,1,bscome,male,18,87.88,8000,90,ABM,Public,Elementary,Moderate,Yes,pass
+2025,1,btled,female,17,85.25,25000,89,STEM,Public,High School,Near,No,fail
+2025,1,bsce,male,19,84.94,50000,84,TVL,Public,Post-Graduate,Near,Yes,fail
+2025,1,bshm,male,20,87.56,18000,88,GAS,Public,High School,Moderate,Yes,pass
+2025,1,bshm,male,18,82.18,8000,99,TVL,Public,College Graduate,Near,No,fail
+2025,1,bsme,female,19,95.09,12000,90,ABM,Private,College Graduate,Far,Yes,pass
+2025,1,btled,female,20,85.65,12000,88,ABM,Public,College Graduate,Moderate,Yes,pass
+2025,1,bsft,female,19,94.39,12000,74,ABM,Public,High School,Moderate,No,fail
+2025,1,bscrim,male,19,84.92,35000,67,STEM,Public,Elementary,Far,No,fail
+2025,1,bsit,male,18,91.61,25000,97,TVL,Public,College Graduate,Near,No,pass
+2025,1,bstm,female,20,83.69,18000,76,HUMSS,Private,College Graduate,Moderate,No,pass
+2025,1,bsit,male,19,88.01,18000,73,TVL,Public,Elementary,Far,No,fail
+2025,1,bsed,male,18,89.62,18000,74,GAS,Public,High School,Moderate,No,pass
+2025,1,bsce,male,18,95.25,25000,88,ABM,Public,Elementary,Moderate,No,pass
+2025,1,bstm,female,19,95.25,8000,68,GAS,Private,College Graduate,Near,No,pass
+2025,1,bsft,male,20,91.54,12000,79,STEM,Private,College Graduate,Far,Yes,pass
+2025,1,bsed,female,19,84.02,25000,75,TVL,Public,Post-Graduate,Moderate,Yes,pass
+2025,1,bscome,female,18,93.75,18000,93,HUMSS,Public,High School,Near,Yes,pass
+2025,1,btled,male,19,91.1,25000,70,ABM,Public,High School,Moderate,Yes,pass
+2025,1,bshm,female,18,90.22,18000,99,TVL,Public,Elementary,Near,Yes,fail
+2025,1,bsce,male,19,81.24,12000,74,GAS,Public,High School,Far,Yes,fail
+2025,1,bstm,male,18,95.56,35000,77,STEM,Public,Elementary,Near,Yes,pass
+2025,1,bsee,female,19,94.85,35000,96,ABM,Private,High School,Moderate,No,pass
+2025,1,bsee,male,19,88.31,12000,93,TVL,Public,College Graduate,Near,Yes,fail
+2025,1,bsce,male,18,96.74,12000,67,TVL,Public,High School,Near,Yes,pass
+2025,1,bsed,female,19,96.82,18000,81,GAS,Public,College Graduate,Moderate,Yes,pass
+2025,1,bscrim,male,18,80.15,35000,85,TVL,Public,Elementary,Near,Yes,pass
+2025,1,bsed,male,18,85.23,25000,97,HUMSS,Public,College Graduate,Near,Yes,pass
+2025,1,bscrim,female,18,85.36,18000,97,ABM,Public,High School,Moderate,No,pass
+2025,1,btled,female,19,94.91,18000,96,TVL,Public,High School,Moderate,Yes,fail
+2025,1,bshm,male,19,93.54,18000,86,TVL,Private,Post-Graduate,Near,No,pass
+2025,1,bsit,male,19,81.24,8000,66,TVL,Public,High School,Near,Yes,fail
+2025,1,bstm,male,18,81.67,12000,65,STEM,Public,High School,Far,No,fail
+2025,1,bsce,male,18,97.01,8000,98,HUMSS,Public,College Graduate,Moderate,No,pass
+2025,1,bsme,male,19,85.68,25000,92,HUMSS,Public,High School,Moderate,No,pass
+2025,1,bshm,male,19,85.66,25000,100,TVL,Private,Elementary,Moderate,Yes,fail
+2025,1,bscrim,female,18,80.08,25000,69,GAS,Private,High School,Far,Yes,pass
+2025,1,bit,male,18,85.63,35000,100,TVL,Public,College Graduate,Moderate,No,pass
+2025,1,bit,female,20,85.53,18000,83,TVL,Public,College Graduate,Near,No,pass
+2025,1,bshm,female,19,94.98,35000,81,GAS,Public,College Graduate,Moderate,No,pass
+2025,1,bit,male,18,80.83,12000,74,HUMSS,Private,High School,Moderate,Yes,pass
+2025,1,bsme,female,20,96.86,8000,70,HUMSS,Public,College Graduate,Moderate,No,pass
+2025,1,bsft,female,18,86.24,25000,66,TVL,Public,College Graduate,Far,Yes,fail
+2025,1,btled,female,20,86.72,25000,69,HUMSS,Private,High School,Near,No,fail
+2025,1,bsce,male,19,94.38,35000,73,ABM,Private,Post-Graduate,Moderate,Yes,pass
+2025,1,bshm,male,19,84.96,8000,90,GAS,Public,High School,Near,Yes,fail
+2025,1,bit,male,19,90.35,18000,98,HUMSS,Public,High School,Near,No,pass
+2025,1,bsit,female,18,80.48,18000,100,ABM,Private,College Graduate,Near,Yes,pass
+2025,1,bsce,male,18,92.9,18000,90,HUMSS,Private,High School,Moderate,Yes,pass
+2025,1,bshm,female,18,92.42,12000,97,HUMSS,Public,High School,Near,No,pass
+2025,1,bsme,female,19,91.21,18000,73,HUMSS,Public,College Graduate,Near,Yes,pass
+2025,1,bit,female,19,88.01,12000,85,HUMSS,Private,High School,Moderate,Yes,pass
+2025,1,bsit,male,17,91.78,8000,66,TVL,Private,Post-Graduate,Moderate,Yes,fail
+2025,1,bsit,female,19,96.57,18000,100,STEM,Public,College Graduate,Near,Yes,pass
+2025,1,bsee,female,19,89.37,12000,82,GAS,Public,High School,Near,No,fail
+2025,1,bsee,female,19,91.57,8000,97,HUMSS,Private,College Graduate,Far,No,fail
+2025,1,bscome,female,19,92.45,25000,93,ABM,Private,College Graduate,Near,No,pass
+2025,1,bsee,male,18,90.47,12000,69,STEM,Private,College Graduate,Far,No,fail
+2025,1,bstm,female,17,92.63,12000,74,STEM,Private,College Graduate,Near,Yes,pass
+2025,1,bsed,male,19,94.04,12000,89,HUMSS,Private,Elementary,Moderate,No,pass
+2025,1,bscome,male,19,85.34,12000,86,HUMSS,Public,High School,Moderate,No,pass
+2025,1,bsft,female,18,97.1,18000,71,HUMSS,Public,Elementary,Far,Yes,pass
+2025,1,bstm,male,17,97.88,8000,89,HUMSS,Public,Elementary,Near,No,pass
+2025,1,bsce,female,19,95.13,8000,100,GAS,Public,College Graduate,Moderate,No,pass
+2025,1,bstm,male,17,95.68,8000,82,STEM,Public,College Graduate,Moderate,Yes,pass
+2025,1,bsft,male,18,97.32,18000,85,STEM,Public,High School,Moderate,No,pass
+2025,1,bsee,female,17,92.2,12000,71,GAS,Public,Elementary,Moderate,No,fail
+2025,1,bscome,female,20,95.83,18000,88,HUMSS,Private,Post-Graduate,Far,Yes,pass
+2025,1,bsit,male,18,92.4,25000,82,STEM,Private,High School,Far,Yes,pass
+2025,1,bsme,female,18,83.1,12000,70,GAS,Public,Post-Graduate,Near,No,pass
+2025,1,bit,male,19,90.93,12000,70,ABM,Public,College Graduate,Moderate,No,fail
+2025,1,bsit,male,18,96.24,25000,87,GAS,Public,College Graduate,Far,Yes,fail
+2025,1,btled,female,19,82.23,25000,78,ABM,Public,College Graduate,Near,No,fail
+2025,1,bshm,female,18,86.62,12000,87,GAS,Public,High School,Far,Yes,pass
+2025,1,bshm,male,18,85.7,18000,66,TVL,Private,College Graduate,Moderate,No,fail
+2025,1,bshm,female,20,80.52,25000,88,ABM,Public,High School,Near,No,pass
+2025,1,bsed,female,19,91.9,18000,70,STEM,Private,High School,Near,No,pass
+2025,1,bsit,female,18,90.11,8000,83,TVL,Public,High School,Moderate,No,pass
+2025,1,bsft,female,18,88.56,25000,77,GAS,Private,Elementary,Near,No,pass
+2025,1,bshm,female,18,81.59,8000,71,STEM,Public,High School,Moderate,No,fail
+2025,1,bsit,male,18,91.19,18000,100,ABM,Private,High School,Near,No,pass
+2025,1,bscrim,female,18,95.26,18000,74,ABM,Private,High School,Near,No,pass
+2025,1,bsee,male,20,89.56,18000,82,GAS,Public,High School,Near,No,pass
+2025,1,btled,male,18,83.48,25000,70,HUMSS,Private,Post-Graduate,Near,No,fail
+2025,1,bsft,male,19,91.49,12000,75,ABM,Private,College Graduate,Near,No,pass
+2025,1,bstm,male,18,91.93,18000,75,GAS,Public,Elementary,Far,Yes,fail
+2025,1,bsit,female,19,87.07,18000,76,GAS,Public,Post-Graduate,Far,No,fail
+2025,1,bsft,male,18,85.22,12000,65,HUMSS,Public,High School,Near,No,fail
+2025,1,bit,male,19,96.73,25000,96,GAS,Private,High School,Moderate,No,fail
+2025,1,bsed,female,17,80.07,12000,92,STEM,Public,College Graduate,Moderate,No,fail
+2025,1,bstm,female,19,96.23,25000,74,ABM,Public,College Graduate,Near,No,pass
+2025,1,bit,male,18,84.14,35000,81,STEM,Public,High School,Moderate,No,pass
+2025,1,bit,female,19,89.19,12000,100,HUMSS,Public,High School,Moderate,No,fail
+2025,1,bsee,male,19,87.1,18000,80,GAS,Public,College Graduate,Moderate,No,pass
+2025,1,bsee,female,20,93.31,35000,77,HUMSS,Public,High School,Near,No,fail
+2025,1,bsme,female,19,83.35,25000,85,ABM,Public,High School,Near,Yes,pass
+2025,1,bscome,male,18,87.32,12000,79,TVL,Public,Elementary,Near,No,fail
+2025,1,bsed,male,18,93.16,12000,91,STEM,Public,High School,Far,No,pass
+2025,1,bsit,male,20,93.6,12000,72,ABM,Public,Post-Graduate,Near,Yes,pass
+2025,1,bsme,male,18,87.6,12000,74,HUMSS,Public,High School,Near,Yes,fail
+2025,1,bsce,male,19,95.46,8000,91,ABM,Private,Elementary,Moderate,Yes,pass
+2025,1,bit,male,18,83.48,25000,96,ABM,Public,College Graduate,Near,Yes,pass
+2025,1,bsee,male,21,81.99,12000,73,TVL,Public,High School,Moderate,No,fail
+2025,1,bscrim,female,18,92.18,18000,86,STEM,Private,Post-Graduate,Near,Yes,pass
+2025,1,bsit,male,21,84.88,12000,68,STEM,Public,High School,Moderate,No,pass
+2025,1,bstm,female,21,90.81,18000,70,HUMSS,Private,Elementary,Near,No,pass
+2025,1,bsme,male,19,86.09,18000,92,HUMSS,Public,High School,Near,Yes,pass
+2025,1,btled,female,17,89.22,35000,87,STEM,Public,High School,Moderate,No,pass
+2025,1,bsft,female,17,96.05,8000,91,ABM,Public,High School,Far,No,pass
+2025,1,bsme,male,19,90.77,8000,82,ABM,Public,Post-Graduate,Near,No,fail
+2025,1,bshm,female,19,86.69,25000,76,TVL,Public,Post-Graduate,Moderate,Yes,pass
+2025,1,bshm,female,20,91.1,35000,93,STEM,Private,College Graduate,Near,No,pass
+2025,1,bscome,female,19,96.68,35000,98,GAS,Public,College Graduate,Near,Yes,pass
+2025,1,bsit,male,20,80.35,12000,98,ABM,Public,High School,Moderate,No,pass
+2025,1,bsce,female,19,85.04,12000,83,TVL,Public,High School,Moderate,No,fail
+2025,1,bscrim,male,20,97.55,18000,91,HUMSS,Public,College Graduate,Moderate,Yes,fail
+2025,1,bsce,male,18,82.58,12000,66,TVL,Public,College Graduate,Moderate,Yes,fail
+2025,1,bsit,male,18,81.89,25000,94,STEM,Public,Elementary,Near,No,pass
+2025,1,bscrim,female,20,85.31,8000,95,HUMSS,Public,High School,Near,No,pass
+2025,1,bsce,female,20,83.34,12000,85,GAS,Public,College Graduate,Near,No,fail
+2025,1,bscome,male,18,82.2,25000,68,STEM,Public,High School,Far,Yes,pass
+2025,1,bsce,female,19,94.4,50000,78,TVL,Public,Elementary,Moderate,Yes,pass
+2025,1,bsit,female,17,90.77,25000,65,STEM,Public,College Graduate,Far,No,pass
+2025,1,bscome,female,18,94.18,12000,97,HUMSS,Private,College Graduate,Moderate,Yes,pass
+2025,1,bshm,male,18,93.9,12000,89,ABM,Public,College Graduate,Near,No,pass
+2025,1,bscome,female,19,85.06,12000,85,ABM,Private,High School,Moderate,No,fail
+2025,1,btled,male,18,92.04,25000,71,STEM,Private,College Graduate,Far,No,pass
+2025,1,bsft,male,19,82.58,25000,69,ABM,Public,Elementary,Moderate,Yes,fail
+2025,1,bscome,female,21,88.39,18000,83,TVL,Public,High School,Near,Yes,pass
+2025,1,bscome,male,20,92.36,12000,71,ABM,Private,College Graduate,Far,No,pass
+2025,1,bsit,male,18,83.95,25000,89,HUMSS,Public,Elementary,Far,No,fail
+2025,1,bit,male,18,83.71,18000,77,ABM,Public,Post-Graduate,Far,No,pass
+2025,1,bsit,female,20,81.12,18000,67,HUMSS,Public,College Graduate,Moderate,No,fail
+2025,1,bstm,female,19,91.5,8000,99,STEM,Public,Elementary,Far,Yes,fail
+2025,1,bit,female,17,80.42,8000,80,HUMSS,Private,Elementary,Moderate,No,pass
+2025,1,bsit,female,19,97.65,25000,84,ABM,Private,High School,Near,No,pass
+2025,1,bsme,female,20,90.33,25000,74,GAS,Public,College Graduate,Moderate,No,fail
+2025,1,btled,male,21,94.58,12000,74,GAS,Public,Elementary,Near,No,pass
+2025,1,bscrim,male,18,92.53,8000,97,HUMSS,Private,High School,Near,Yes,pass
+2025,1,bstm,female,18,91.15,25000,78,HUMSS,Public,Post-Graduate,Moderate,Yes,fail
+2025,1,bscome,male,19,81.74,18000,98,STEM,Public,High School,Moderate,Yes,pass
+2025,1,bsee,female,19,92.22,35000,73,HUMSS,Private,Post-Graduate,Near,No,pass
+2025,1,bscome,male,19,91.19,12000,74,STEM,Public,Elementary,Moderate,No,pass
+2025,1,bsme,female,18,84.79,18000,69,ABM,Public,High School,Moderate,Yes,pass
+2025,1,btled,female,18,81.37,35000,72,STEM,Public,Elementary,Moderate,Yes,pass
+2025,1,bsit,male,19,94.81,8000,70,GAS,Private,Elementary,Near,No,pass
+2025,1,bsed,female,18,97.45,18000,90,TVL,Private,High School,Moderate,No,pass
+2025,1,btled,male,18,84.23,12000,71,GAS,Private,College Graduate,Near,Yes,pass
+2025,1,bscrim,male,18,96.17,18000,88,GAS,Private,College Graduate,Near,Yes,pass
+2025,1,bit,female,20,95.5,25000,79,HUMSS,Private,College Graduate,Moderate,No,pass
+2025,1,bsft,female,18,94.45,25000,70,HUMSS,Public,Elementary,Moderate,No,pass
+2025,1,bit,male,18,87.89,18000,82,ABM,Private,College Graduate,Far,No,pass
+2025,1,bsme,female,19,96.23,50000,94,STEM,Public,Post-Graduate,Near,Yes,pass
+2025,1,bsme,male,19,94.24,12000,82,TVL,Public,College Graduate,Far,No,pass
+2025,1,bscome,male,17,85.78,25000,84,GAS,Private,Elementary,Moderate,No,pass
+2025,1,bsed,female,18,97.89,8000,78,STEM,Public,Elementary,Moderate,Yes,pass
+2025,1,bit,female,17,89.27,8000,96,GAS,Private,College Graduate,Near,No,pass
+2025,1,bscome,male,20,96.21,18000,67,GAS,Private,High School,Moderate,No,pass
+2025,1,bsit,female,18,82.56,12000,79,STEM,Public,Post-Graduate,Moderate,Yes,fail
+2025,1,bscrim,male,21,93.72,12000,75,GAS,Public,College Graduate,Moderate,No,pass
+2025,1,bshm,female,18,90.45,25000,66,GAS,Public,High School,Moderate,Yes,fail
+2025,1,bstm,female,18,96.21,18000,72,ABM,Public,Elementary,Moderate,No,pass
+2025,1,btled,female,18,95.7,18000,71,GAS,Public,High School,Far,No,pass
+2025,1,bstm,male,19,91.56,25000,82,TVL,Public,High School,Near,Yes,pass
+2025,1,bit,male,19,88.01,50000,80,STEM,Private,College Graduate,Far,Yes,pass
+2025,1,bit,female,19,87.65,12000,99,ABM,Public,High School,Near,Yes,pass
+2025,1,bsme,male,18,81.84,25000,97,GAS,Public,High School,Far,No,fail
+2025,1,bsed,male,19,86.99,18000,68,ABM,Public,High School,Near,No,pass
+2025,1,bshm,male,17,80.75,8000,98,ABM,Private,High School,Moderate,No,pass
+2025,1,bsed,female,18,86.6,25000,93,STEM,Private,High School,Moderate,Yes,pass
+2025,1,bscome,female,18,82.42,25000,98,STEM,Public,High School,Moderate,No,pass
+2025,1,bsee,female,19,97.98,12000,77,STEM,Public,High School,Far,Yes,fail
+2025,1,bit,male,19,86.96,25000,66,STEM,Private,High School,Near,Yes,pass
+2025,1,bit,female,20,91.41,12000,88,HUMSS,Private,High School,Moderate,Yes,pass
+2025,1,bsme,female,20,89.29,12000,87,STEM,Public,Post-Graduate,Near,No,fail
+2025,1,bscome,male,18,89.73,8000,81,STEM,Public,College Graduate,Near,No,pass
+2025,1,bscrim,male,18,81.03,18000,72,ABM,Public,College Graduate,Near,No,pass
+2025,1,bscome,female,18,80.47,25000,94,GAS,Public,Elementary,Moderate,No,fail
+2025,1,bsce,male,19,93.27,50000,80,HUMSS,Public,High School,Far,No,pass
+2025,1,bstm,female,19,81.15,18000,97,ABM,Public,College Graduate,Moderate,No,fail
+2025,1,bstm,male,18,84.15,12000,94,STEM,Public,College Graduate,Moderate,No,pass
+2025,1,bsce,female,18,92.11,25000,74,STEM,Private,High School,Near,Yes,pass
+2025,1,bsme,female,19,89.34,50000,89,TVL,Private,College Graduate,Near,Yes,pass
+2025,1,bstm,female,19,95.95,8000,75,TVL,Public,Elementary,Moderate,Yes,fail
+2025,1,bscrim,female,19,95.41,12000,82,GAS,Public,High School,Moderate,No,pass
+2025,1,bscrim,female,18,92.34,18000,95,STEM,Private,College Graduate,Moderate,Yes,pass
+2025,1,bstm,male,20,91.54,12000,76,TVL,Public,High School,Moderate,Yes,fail
+2025,1,bsme,female,19,96.08,35000,84,ABM,Private,College Graduate,Near,No,pass
+2025,1,bstm,male,18,85.41,18000,68,GAS,Public,Elementary,Near,No,pass
+2025,1,btled,male,19,94.75,25000,91,TVL,Private,Elementary,Moderate,Yes,pass
+2025,1,bsit,female,18,82.63,25000,81,STEM,Public,High School,Far,Yes,pass
+2025,1,bshm,male,18,93.87,12000,79,STEM,Private,College Graduate,Near,No,pass
+2025,1,bscrim,male,20,89.49,18000,68,TVL,Private,Elementary,Moderate,No,pass
+2025,1,bsme,female,18,90.16,25000,92,GAS,Public,High School,Near,No,fail
+2025,1,bsit,female,19,89.39,18000,68,GAS,Public,High School,Far,No,fail
+2025,1,bscrim,female,18,89.55,12000,96,STEM,Private,College Graduate,Far,Yes,fail
+2025,1,bsit,female,19,88.14,18000,96,HUMSS,Public,College Graduate,Far,No,pass
+2025,1,bstm,female,18,94.94,25000,91,ABM,Private,High School,Moderate,No,pass
+2025,1,btled,female,19,80.83,25000,65,ABM,Public,Post-Graduate,Far,No,fail
+2025,1,btled,male,20,85.19,12000,73,TVL,Public,High School,Moderate,No,pass
+2025,1,bsft,male,18,83.28,12000,92,ABM,Private,Post-Graduate,Far,No,fail
+2025,1,bsft,female,19,96.97,8000,88,ABM,Public,Elementary,Moderate,Yes,pass
+2025,1,bsit,female,19,97.92,12000,84,ABM,Public,Elementary,Near,No,pass
+2025,1,bsit,male,18,85.7,25000,70,TVL,Private,High School,Moderate,No,fail
+2025,1,bstm,female,18,83.18,25000,72,TVL,Public,High School,Near,No,pass
+2025,1,bit,male,19,86.36,12000,88,STEM,Public,College Graduate,Near,Yes,fail
+2025,1,bsed,female,20,95.11,12000,67,HUMSS,Public,High School,Near,No,fail
+2025,1,bscrim,female,19,87.26,50000,97,ABM,Public,High School,Near,No,pass
+2025,1,bscome,male,18,89.48,35000,93,ABM,Private,Post-Graduate,Near,No,pass
+2025,1,bshm,female,18,92.9,35000,70,GAS,Public,College Graduate,Moderate,Yes,fail
+2025,1,bsed,male,18,88.99,25000,79,ABM,Public,Elementary,Near,Yes,fail
+2025,1,bit,male,19,93.69,18000,65,STEM,Public,Elementary,Moderate,Yes,pass
+2025,1,bsme,male,18,85.69,25000,86,STEM,Private,High School,Far,Yes,pass
+2025,1,bsit,male,17,84.93,8000,91,TVL,Private,High School,Moderate,No,pass
+2025,1,bsit,male,20,91.82,25000,68,TVL,Public,College Graduate,Near,No,fail
+2025,1,bsme,male,17,70.2,35000,46,GAS,Public,High School,Near,No,fail
+2025,1,bsed,female,20,69.41,25000,43,STEM,Public,College Graduate,Moderate,No,fail
+2025,1,bscrim,female,19,77.73,12000,58,STEM,Public,High School,Moderate,Yes,fail
+2025,1,bshm,female,19,71.14,12000,57,HUMSS,Public,College Graduate,Far,No,fail
+2025,1,bscrim,female,17,69.23,18000,55,GAS,Private,Elementary,Far,Yes,fail
+2025,1,bsee,male,18,68,12000,44,STEM,Public,College Graduate,Near,Yes,fail
+2025,1,bstm,male,19,74.26,35000,57,GAS,Public,Post-Graduate,Moderate,Yes,fail
+2025,1,bsee,female,18,73.21,18000,47,GAS,Public,College Graduate,Moderate,No,fail
+2025,1,bshm,female,18,68.59,25000,46,ABM,Private,Post-Graduate,Near,Yes,fail
+2025,1,bstm,male,19,76.34,25000,59,STEM,Public,College Graduate,Moderate,No,fail
+2025,1,bit,female,18,72.1,12000,59,GAS,Public,Elementary,Moderate,No,fail
+2025,1,bscome,male,18,74.97,8000,44,ABM,Public,High School,Moderate,No,fail
+2025,1,bsit,male,18,74.07,18000,62,STEM,Private,High School,Far,No,fail
