@@ -12,7 +12,7 @@ library(tidyverse)
 
 set.seed(42)
 
-NUM_STUDENTS <- 1500
+NUM_STUDENTS <- 1000
 ACADEMIC_YEARS <- c(2022, 2023, 2024, 2025)
 SEMESTERS <- c(1, 2)
 
@@ -20,6 +20,10 @@ PROGRAMS <- c(
     "bsed", "bit", "btled", "bsce", "bscome", "bscrim",
     "bsee", "bsme", "bsft", "bshm", "bstm", "bsit"
 )
+
+# Output directory for organization
+EXPORT_DIR <- "sasps_data_export"
+if (!dir.exists(EXPORT_DIR)) dir.create(EXPORT_DIR)
 
 # ============================================================
 # HELPER: Generate unique student IDs
@@ -56,8 +60,9 @@ students_master <- data.frame(
     ),
     study_load = sample(c("full_time", "part_time"), NUM_STUDENTS, replace = TRUE, prob = c(0.85, 0.15)),
     scholarship_status = sample(c("scholar", "non_scholar"), NUM_STUDENTS, replace = TRUE, prob = c(0.3, 0.7)),
-    # Each student enters in a specific year → progresses 1st → 2nd → 3rd
-    entry_year = sample(ACADEMIC_YEARS, NUM_STUDENTS, replace = TRUE, prob = c(0.25, 0.25, 0.25, 0.25)),
+    # Ensure everyone enters in 2022 so they have FULL history by 2025
+    # This makes Model 1 and Model 2 counts consistent (1000 each)
+    entry_year = 2022,
     # Assign a GWA trend tendency (hidden driver for realistic progression)
     gwa_tendency = sample(c("improving", "declining", "stable", "volatile"), NUM_STUDENTS, replace = TRUE, prob = c(0.25, 0.20, 0.35, 0.20)),
 
@@ -108,7 +113,9 @@ for (i in 1:NUM_STUDENTS) {
     student_state[[i]] <- list(
         prev_gwa = students_master$initial_gwa[i],
         cumulative_failures = 0,
-        is_irregular = "no"
+        is_irregular = "no",
+        current_year_level = 1, # Start at 1st year
+        semesters_in_current_level = 0
     )
 }
 
@@ -120,16 +127,24 @@ for (year in ACADEMIC_YEARS) {
             s <- students_master[i, ]
             state <- student_state[[i]]
 
-            # Calculate current year level based on entry year
-            years_since_entry <- year - s$entry_year
-            year_level <- years_since_entry + 1
+            # Only generate data if student has already entered
+            if (year < s$entry_year) next
 
-            # Only generate data for students in Year 1-3 range
-            if (year_level < 1 || year_level > 3) next
+            # --- IRREGULAR STOP-OUT LOGIC ---
+            # If irregular, 15% chance to miss a semester (Stop-out)
+            # This creates the "inconsistent years" / gaps in history requested
+            if (state$is_irregular == "yes" && runif(1) < 0.15) next
+
+            # --- YEAR LEVEL PROGRESSION LOGIC ---
+            # Students progress after 2 semesters in a level,
+            # UNLESS they have too many cumulative failures (Irregularity)
+            year_level <- state$current_year_level
+
+            # Max 4th year in this simulation (though mostly 1st-3rd)
+            if (year_level > 4) next
 
             # ---- DYNAMIC ATTRIBUTES (evolve each semester) ----
-
-            # GWA progression based on tendency
+            # ... (keep GWA/Attendance logic similar but stable)
             prev_gwa <- state$prev_gwa
             gwa_change <- switch(s$gwa_tendency,
                 "improving" = runif(1, 0.02, 0.12),
@@ -138,74 +153,34 @@ for (year in ACADEMIC_YEARS) {
                 "volatile" = runif(1, -0.20, 0.20)
             )
 
-            # Extra penalty for students with many failures
-            if (state$cumulative_failures >= 3) {
-                gwa_change <- gwa_change - runif(1, 0.02, 0.08)
-            }
-
-            # Part-time students have slightly worse trajectory
-            if (s$study_load == "part_time") {
-                gwa_change <- gwa_change - runif(1, 0.01, 0.05)
-            }
+            if (state$cumulative_failures >= 3) gwa_change <- gwa_change - runif(1, 0.05, 0.10)
 
             current_gwa <- max(1.0, min(3.0, prev_gwa + gwa_change))
 
-            # GWA trend (compared to previous semester)
-            actual_change <- current_gwa - prev_gwa
-            gwa_trend <- if (actual_change > 0.05) {
-                "declining" # Higher GWA number = worse in Philippine system
-            } else if (actual_change < -0.05) {
-                "improving"
-            } else {
-                "stable"
-            }
+            # Attendance rate - correlated with GWA and failures
+            base_attendance <- runif(1, 80, 99)
+            if (current_gwa > 2.5) base_attendance <- base_attendance - runif(1, 10, 20)
+            attendance_rate <- max(40, min(100, round(base_attendance, 1)))
 
-            # Attendance rate — correlated with GWA and failures
-            base_attendance <- runif(1, 78, 98)
-            if (current_gwa > 2.4) base_attendance <- base_attendance - runif(1, 10, 25)
-            if (s$shs_grade < 75) base_attendance <- base_attendance - runif(1, 5, 15)
-            if (s$study_load == "part_time") base_attendance <- base_attendance - runif(1, 3, 10)
-            if (s$commute_distance == "Far") base_attendance <- base_attendance - runif(1, 8, 20)
-            if (state$cumulative_failures >= 2) base_attendance <- base_attendance - runif(1, 3, 8)
-            attendance_rate <- max(35, min(100, round(base_attendance, 1)))
+            # Failed subjects - correlated with low GWA
+            fail_prob <- 0.05
+            if (current_gwa > 2.2) fail_prob <- fail_prob + 0.20
+            if (current_gwa > 2.7) fail_prob <- fail_prob + 0.40
 
-            # Failed subjects — correlated with low GWA and attendance
-            fail_prob <- 0
-            if (current_gwa > 2.0) fail_prob <- fail_prob + 0.15
-            if (current_gwa > 2.4) fail_prob <- fail_prob + 0.30
-            if (current_gwa > 2.7) fail_prob <- fail_prob + 0.25
-            if (attendance_rate < 80) fail_prob <- fail_prob + 0.20
-            if (attendance_rate < 65) fail_prob <- fail_prob + 0.20
-
-            # Direct entry risk (Model 1 factors)
-            if (year_level == 1 && s$shs_grade < 75) fail_prob <- fail_prob + 0.25
-            if (year_level == 1 && s$admission_test_result < 60) fail_prob <- fail_prob + 0.15
-
-            if (s$family_income <= 12000) fail_prob <- fail_prob + 0.05
-
-            # Generate number of failed subjects (0-5)
+            failed_subjects <- 0
             if (runif(1) < fail_prob) {
-                failed_subjects <- sample(1:5, 1, prob = c(0.40, 0.30, 0.15, 0.10, 0.05))
-            } else {
-                # Small chance of failure even without high risk
-                failed_subjects <- if (runif(1) < 0.05) 1 else 0
+                failed_subjects <- sample(1:4, 1, prob = c(0.5, 0.3, 0.15, 0.05))
             }
 
-            # Update cumulative failures
+            # Update cumulative state
             new_cumulative <- state$cumulative_failures + failed_subjects
-
-            # Is irregular? (if they have cumulative failures >= 3, or became irregular before)
             is_irregular <- if (new_cumulative >= 3 || state$is_irregular == "yes") "yes" else "no"
 
-            # Adjust GWA change based on parent education (High education -> more stability)
-            stability_bonus <- if (s$parent_education %in% c("College Graduate", "Post-Graduate")) 0.02 else 0
-            if (s$is_first_gen == "Yes") stability_bonus <- stability_bonus - 0.02
-
-            # Determine academic success for this semester
-            # A student fails if they have ANY failures OR GWA > 2.4 (at-risk)
+            # Determine success
             academic_success <- if (current_gwa < 2.4 && failed_subjects == 0) "pass" else "fail"
 
-            # Age = entry age + years since entry
+            # Years since entry for age calculation
+            years_since_entry <- year - s$entry_year
             current_age <- s$age_at_entry + years_since_entry
 
             # Build record
@@ -225,8 +200,7 @@ for (year in ACADEMIC_YEARS) {
                 attendance_rate = attendance_rate,
                 failed_subjects = failed_subjects,
                 cumulative_failures = new_cumulative,
-                gwa_trend = gwa_trend,
-                gwa_change = round(actual_change, 3),
+                gwa_trend = if (current_gwa < prev_gwa) "improving" else if (current_gwa > prev_gwa) "declining" else "stable",
                 study_load = s$study_load,
                 is_irregular = is_irregular,
                 scholarship_status = s$scholarship_status,
@@ -239,10 +213,25 @@ for (year in ACADEMIC_YEARS) {
                 stringsAsFactors = FALSE
             )
 
-            # Update state for next semester
+            # --- UPDATE STATE FOR NEXT SEMESTER ---
             student_state[[i]]$prev_gwa <- current_gwa
             student_state[[i]]$cumulative_failures <- new_cumulative
             student_state[[i]]$is_irregular <- is_irregular
+
+            # Progress year level every 2 semesters
+            student_state[[i]]$semesters_in_current_level <- state$semesters_in_current_level + 1
+            if (student_state[[i]]$semesters_in_current_level >= 2) {
+                # Stricter progression check for irregular students
+                fail_threshold <- if (is_irregular == "yes") 4 else 6
+
+                if (new_cumulative < fail_threshold) {
+                    student_state[[i]]$current_year_level <- state$current_year_level + 1
+                    student_state[[i]]$semesters_in_current_level <- 0
+                } else {
+                    # Stay in same level for another 2 semesters (Repeating)
+                    student_state[[i]]$semesters_in_current_level <- 0
+                }
+            }
         }
 
         if (length(semester_records) > 0) {
@@ -263,8 +252,8 @@ for (year in ACADEMIC_YEARS) {
                 ifelse(sem == 1, "1st", "2nd"),
                 "_", year, ".csv"
             )
-            write.csv(stripped_df, csv_filename, row.names = FALSE)
-            cat("✅ Exported:", csv_filename, "-", nrow(stripped_df), "records\n")
+            write.csv(stripped_df, file.path(EXPORT_DIR, csv_filename), row.names = FALSE)
+            cat("✅ Exported:", file.path(EXPORT_DIR, csv_filename), "-", nrow(stripped_df), "records\n")
         }
     }
 }
@@ -277,8 +266,8 @@ cat("\n📦 Creating combined datasets...\n")
 combined_df <- bind_rows(all_records)
 
 # 1. Full history (for dashboard simulation)
-write.csv(combined_df, "student_data_history_combined.csv", row.names = FALSE)
-cat("✅ Exported: student_data_history_combined.csv (Full history)\n")
+write.csv(combined_df, file.path(EXPORT_DIR, "student_data_history_combined.csv"), row.names = FALSE)
+cat("✅ Exported:", file.path(EXPORT_DIR, "student_data_history_combined.csv"), "(Full history)\n")
 
 # 2. Clean training dataset — Model 2 (Continuing - Includes GWA)
 # Strictly excludes entry-only attributes (covered in Model 1)
@@ -302,16 +291,19 @@ training_model2 <- combined_df %>%
         academic_success
     )
 
-write.csv(training_model2, "student_training_clean_model2.csv", row.names = FALSE)
-cat("✅ Exported: student_training_clean_model2.csv (Model 2 features)\n")
+write.csv(training_model2, file.path(EXPORT_DIR, "student_training_clean_model2.csv"), row.names = FALSE)
+cat("✅ Exported:", file.path(EXPORT_DIR, "student_training_clean_model2.csv"), "(Model 2 features)\n")
 
 # 3. Clean training dataset — Model 1 (Incoming - No GWA)
 # Only uses attributes available AT ENTRY
 training_model1 <- combined_df %>%
-    filter(year_level == 1, semester == 1) %>% # Use 1st-year, 1st-sem records
+    filter(year_level == 1, semester == 1) %>%
+    group_by(student_id) %>%
+    slice(1) %>%
+    ungroup() %>%
     select(
-        # student_id,
-        # academic_year,
+        student_id,
+        academic_year,
         semester,
         program,
         gender,
@@ -327,24 +319,19 @@ training_model1 <- combined_df %>%
         academic_success
     )
 
-write.csv(training_model1, "student_model1_training_clean.csv", row.names = FALSE)
-cat("✅ Exported: student_model1_training_clean.csv (Model 1 features)\n")
+# Export clean training data (Exclude IDs for Model Training)
+write.csv(training_model1 %>% select(-student_id, -academic_year),
+    file.path(EXPORT_DIR, "student_model1_training_clean.csv"),
+    row.names = FALSE
+)
+cat("✅ Exported:", file.path(EXPORT_DIR, "student_model1_training_clean.csv"), "(Model 1 features)\n")
 cat("   Distribution:\n")
 print(table(training_model1$academic_success))
 
-# 4. Sample Prediction File for Model 1 (No target, No GWA)
-# ENSURE A MIX OF PASS AND FAIL CASES (Stratified sampling)
-fails <- training_model1[training_model1$academic_success == "fail", ]
-passes <- training_model1[training_model1$academic_success == "pass", ]
-
-num_fails <- min(nrow(fails), 200) # 20% risk ratio for testing
-num_passes <- 1000 - num_fails
-
+# 4. Sample Prediction File for Model 1
+# Use the UNIQUE student population to ensure consistency with Model 2
 set.seed(123)
-model1_prediction_sample <- bind_rows(
-    fails[sample(nrow(fails), num_fails), ],
-    passes[sample(nrow(passes), num_passes), ]
-)
+model1_prediction_sample <- training_model1
 
 # Shuffle the sample
 model1_prediction_sample <- model1_prediction_sample[sample(nrow(model1_prediction_sample)), ]
@@ -356,16 +343,12 @@ model1_prediction_sample <- model1_prediction_sample %>%
     ) %>%
     select(
         student_id, academic_year, semester, program, gender, age,
-        shs_grade, admission_test_result, family_income,
+        shs_grade, family_income, admission_test_result,
         shs_strand, shs_type, parent_education, commute_distance, is_first_gen
     )
 
-# Re-assign student IDs from the pool but keep them unique within the sample
-# Ensure they are realistic and consistent with the master list format
-model1_prediction_sample$student_id <- sample(unique_ids, 1000)
-
-write.csv(model1_prediction_sample, "student_model1_incoming_sample.csv", row.names = FALSE)
-cat("✅ Exported: student_model1_incoming_sample.csv (Balanced mix: ", num_fails, " risky cases in 1000 rows)\n")
+write.csv(model1_prediction_sample, file.path(EXPORT_DIR, "student_model1_sample.csv"), row.names = FALSE)
+cat("✅ Exported:", file.path(EXPORT_DIR, "student_model1_sample.csv"), "(Full cohort of", nrow(model1_prediction_sample), "students)\n")
 
 
 # ============================================================
@@ -377,8 +360,8 @@ cat("=====================================\n")
 cat("Total Unique Students:", NUM_STUDENTS, "\n")
 cat("Academic Years: 2022-2025\n")
 cat("Semesters per Year: 2 (1st & 2nd)\n")
-cat("Year Level Range: 1st to 3rd\n")
-cat("Total CSV Files Created: 8 (2 per year)\n")
+cat("Year Level Range: 1st to 4th\n")
+cat("Total CSV Files Created: 12 (8 yearly + 2 training + 1 history + 1 sample)\n")
 cat("\nNew attributes added:\n")
 cat("  - attendance_rate (40-100%)\n")
 cat("  - failed_subjects (0-4 per semester)\n")

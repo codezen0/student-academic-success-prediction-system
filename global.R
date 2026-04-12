@@ -5,9 +5,39 @@
 library(shiny)
 library(shinydashboard)
 library(shinyjs)
+library(shinyalert)
 library(pool)
 library(DBI)
 library(RMariaDB)
+library(dplyr)
+library(ggplot2)
+library(DT)
+library(scales)
+library(grid)
+library(gridExtra)
+library(tidyverse)
+library(RWeka)
+library(digest)
+library(bcrypt)
+library(shinycssloaders)
+
+# ====================================================================
+# Shared Utilities
+# ====================================================================
+source("R/utils/data_transforms.R")
+source("R/utils/db_helpers.R")
+source("R/utils/ml_helpers.R")
+
+# ====================================================================
+# Audit Logging Utility
+# ====================================================================
+log_event <- function(level = "INFO", message) {
+  log_dir <- file.path(getwd(), "logs")
+  if (!dir.exists(log_dir)) dir.create(log_dir, recursive = TRUE)
+  log_file <- file.path(log_dir, "audit.log")
+  entry <- paste0("[", Sys.time(), "] [", level, "] ", message, "\n")
+  cat(entry, file = log_file, append = TRUE)
+}
 
 # ====================================================================
 # 1. DATABASE CONNECTION
@@ -49,17 +79,17 @@ get_user_by_email <- function(email) {
 
   email <- trimws(tolower(email))
 
-  sql <- paste0("
+  sql <- "
     SELECT
       u.*,
       d.department_name
     FROM users u
     LEFT JOIN departments d ON u.department_id = d.department_id
-    WHERE LOWER(u.email) = ", qs(email), "
-    LIMIT 1;
-  ")
+    WHERE LOWER(u.email) = ?
+    LIMIT 1
+  "
 
-  res <- dbGetQuery(db_pool, sql)
+  res <- dbGetQuery(db_pool, sql, params = list(email))
   if (nrow(res) == 0) {
     return(NULL)
   }
@@ -97,20 +127,26 @@ verify_password <- function(stored, input) {
 # ====================================================================
 
 authenticate_user <- function(email, password) {
-  sql <- paste0(
-    "SELECT u.*, d.department_name
-     FROM users u
-     LEFT JOIN departments d ON u.department_id = d.department_id
-     WHERE LOWER(u.email) = ", qs(email), " LIMIT 1;"
-  )
+  sql <- "
+    SELECT u.*, d.department_name
+    FROM users u
+    LEFT JOIN departments d ON u.department_id = d.department_id
+    WHERE LOWER(u.email) = ?
+    LIMIT 1
+  "
 
-  user <- dbGetQuery(db_pool, sql)
+  user <- dbGetQuery(db_pool, sql, params = list(trimws(tolower(email))))
 
   if (nrow(user) == 0) {
     return(list(success = FALSE, reason = "not_found"))
   }
 
-  # now check password
+  # Block inactive accounts
+  if (user$is_active[1] != 1) {
+    return(list(success = FALSE, reason = "inactive"))
+  }
+
+  # Check password
   if (!verify_password(user$password[1], password)) {
     return(list(success = FALSE, reason = "bad_password"))
   }
@@ -162,9 +198,11 @@ get_dept_code <- function(dept_id) {
     return("UNKNOWN")
   }
 
-  # Query department table
-  sql <- paste0("SELECT dept_code FROM departments WHERE department_id = ", dept_id, " LIMIT 1;")
-  res <- dbGetQuery(db_pool, sql)
+  # Query department table (parameterized)
+  res <- dbGetQuery(db_pool,
+    "SELECT dept_code FROM departments WHERE department_id = ? LIMIT 1",
+    params = list(dept_id)
+  )
 
   # If not found
   if (nrow(res) == 0) {
